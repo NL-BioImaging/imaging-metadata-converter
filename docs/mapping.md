@@ -111,6 +111,16 @@ source wrote it, `{Source, SourceValue}`:
 "Stage.Y.value": {"target": "Plane.PositionY", "factor": -1}
 ```
 
+A factor may hold only from a software version on, read from a field at a path
+from where the rules are matched (inside a vendor wrapper, from its contents);
+an older version, or none, leaves the value as written. Ciqtek's x position and
+scan rotation are inverted from 3.2.9:
+
+```json
+"Stage.StagePosX": {"target": "Plane.PositionX", "unit": "mm", "factor": -1,
+                    "factor_since": {"System.SoftwareVersion": "3.2.9"}}
+```
+
 **An item of a value list** - `[n]` in a source path:
 
 ```json

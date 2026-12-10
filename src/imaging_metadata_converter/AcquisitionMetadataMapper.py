@@ -89,6 +89,10 @@ class AcquisitionMetadataMapper:
         # and a factor its numbers are multiplied by: -1 for a stage axis pointing against the image's (Fibics' y)
         self.factors = {source: rule['factor'] for source, rule in rules.items()
                         if isinstance(rule, dict) and 'factor' in rule}
+        # a factor may hold only from a software version on, read from a field beside its source: Ciqtek's
+        # x and scan rotation turned with 3.2.9 ({"factor_since": {"System.SoftwareVersion": "3.2.9"}})
+        self.factors_since = {source: rule['factor_since'] for source, rule in rules.items()
+                              if isinstance(rule, dict) and 'factor_since' in rule}
         # a rule naming a field of each item a "Prefix.*": "Target[]" rule collapses ("Detectors.*.DetectorName":
         # "GenericDetector[].Name") renames inside those items only, so it takes no part in resolving other paths
         self.item_fields = {source: target for source, target in self.mappings.items()
@@ -436,8 +440,8 @@ class AcquisitionMetadataMapper:
         if origin is None:
             origin = rule_path
         if root is None:
-            root = (result, provenance, [])
-        root_result, root_provenance, _ = root
+            root = (result, provenance, [], metadata)
+        root_result, root_provenance, _, _ = root
         for key, value in metadata.items():
             source_path = f'{path}.{key}' if path else str(key)
             rule_source_path = f'{rule_path}.{key}' if rule_path else str(key)
@@ -518,7 +522,7 @@ class AcquisitionMetadataMapper:
                 candidates, copies = self._candidates(rule_source_path, source_path, min_rule_segments, result,
                                                       provenance, root, origin_path)
                 # a rule's factor applies at its target only: a value kept at its own path stays as written
-                factor = self.factors.get(rule_source_path)
+                factor = self.factors.get(rule_source_path) if self._factor_holds(rule_source_path, root) else None
                 to_target = len(candidates) == 2 and is_free_path(candidates[0][0], candidates[0][1])
                 scales = factor is not None and to_target and is_number(value)
                 mapped = (float(value) if isinstance(value, str) else value) * factor if scales else value
@@ -534,6 +538,14 @@ class AcquisitionMetadataMapper:
                         if scales:
                             root_provenance[copy_target] = {'Source': origin_path, 'SourceValue': value}
         return result
+
+    def _factor_holds(self, rule_source_path, root):
+        """Whether the factor of the rule for `rule_source_path` holds: always, unless the rule names a software
+        version from which on it does, and the version field (a path from the root rules are matched from) is
+        older, or missing."""
+        since = self.factors_since.get(rule_source_path, {})
+        return all(version_at_least(value_at_path(root[3], version_path), minimum)
+                   for version_path, minimum in since.items())
 
     def _name_item_fields(self, item, item_provenance, rule_source_path, target_path):
         """Move the fields of `item`, which the "Target[]" `target_path` collapsed from `rule_source_path`, to the
@@ -562,7 +574,7 @@ class AcquisitionMetadataMapper:
         """Place a value list some of whose items a rule names ("PixelSpacing[0]", one of a row and column spacing):
         each such item goes to its rule's target where that is free, and the others stay in a list at the list's
         own place, their provenance naming the item each came from."""
-        root_result, root_provenance, _ = root
+        root_result, root_provenance, _, _ = root
         rest = []
         for index, item in enumerate(items):
             item_rule_path = f'{rule_source_path}[{index}]'
@@ -647,7 +659,6 @@ class AcquisitionMetadataMapper:
         provenance = {}
         result = {}
         implied_units = []
-        root = (result, provenance, implied_units)
         for key, value in metadata.items():
             wrapper = self._vendor_wrapper(key, value)
             if wrapper is not None:
@@ -655,9 +666,10 @@ class AcquisitionMetadataMapper:
                 # wrapper and the SourceMap keeps the full source path.
                 prefix, contents = wrapper
                 self._apply_mappings(contents, result, path=prefix, rule_path='', provenance=provenance,
-                                     origin=prefix, root=root)
+                                     origin=prefix, root=(result, provenance, implied_units, contents))
             else:
-                self._apply_mappings({key: value}, result, provenance=provenance, root=root)
+                self._apply_mappings({key: value}, result, provenance=provenance,
+                                     root=(result, provenance, implied_units, metadata))
         # an implied unit is derived from the value it qualifies, recorded as a combination is from its parts
         for unit_path, unit, origin in implied_units:
             if is_free_path(result, unit_path):
@@ -1286,6 +1298,15 @@ def combination_unit(text, value_format):
         return 's'
     match = QUANTITY.fullmatch(text.strip()) if value_format == 'quantity' else None
     return match.group(2) if match else None
+
+
+def version_at_least(text, minimum):
+    """Whether the version `text` ("3.2.9.417") is `minimum` ("3.2.9") or later, compared number by number; a
+    version that is missing or not all numbers is not."""
+    parts = str(text).split('.') if text is not None else []
+    if not parts or not all(part.strip().isdigit() for part in parts):
+        return False
+    return tuple(int(part) for part in parts) >= tuple(int(part) for part in minimum.split('.'))
 
 
 def is_number(value):

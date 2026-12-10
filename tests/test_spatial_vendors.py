@@ -26,6 +26,20 @@ class SpatialVendorTest(unittest.TestCase):
         spatial = self.spatial({'FEI_HELIOS': {'Stage': {'StagePosX': 1.5, 'StagePosY': 2.5}}})
         self.assertEqual(spatial['position'], {'x': 1500.0, 'y': -2500.0})
 
+    def test_ciqtek_from_3_2_9_inverts_x_and_rotation(self):
+        """From software 3.2.9 (STEM-BF grid) Ciqtek's x position and scan rotation are inverted too."""
+        metadata = {'FEI_HELIOS': {'System': {'SoftwareVersion': '3.2.9.417'}, 'Beam': {'ElectricRotate': 27.0},
+                                   'Stage': {'StagePosX': 1.5, 'StagePosY': 2.5}}}
+        spatial = self.spatial(metadata)
+        self.assertEqual((spatial['position'], spatial['rotation']), ({'x': -1500.0, 'y': -2500.0}, -27.0))
+
+    def test_ciqtek_before_3_2_9_keeps_x_and_rotation(self):
+        """Before software 3.2.9 (Automap row) only Ciqtek's y position is inverted."""
+        metadata = {'FEI_HELIOS': {'System': {'SoftwareVersion': '3.2.3.300'}, 'Beam': {'ElectricRotate': -135.0},
+                                   'Stage': {'StagePosX': 1.5, 'StagePosY': 2.5}}}
+        spatial = self.spatial(metadata)
+        self.assertEqual((spatial['position'], spatial['rotation']), ({'x': 1500.0, 'y': -2500.0}, -135.0))
+
     def test_inverted_value_keeps_source_value(self):
         """The SourceMap of a value scaled by its rule's factor keeps the value as the source wrote it."""
         converted = self.mapper.convert_metadata({'FEI_HELIOS': {'Stage': {'StagePosY': 2.5}}})

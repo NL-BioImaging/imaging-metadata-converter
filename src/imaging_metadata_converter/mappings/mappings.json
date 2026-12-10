@@ -17,7 +17,9 @@
     "Beam.ShiftY": "Image.ElectronBeamSettings.Shift.Y",
     "Beam.ElectricRotate": {
         "target": "Image.BeamScanSettings.Rotation",
-        "unit": "deg"
+        "unit": "deg",
+        "factor": -1,
+        "factor_since": {"System.SoftwareVersion": "3.2.9"}
     },
     "Beam.ScanRotation": {
         "target": "Image.BeamScanSettings.Rotation",
@@ -39,7 +41,9 @@
     "Scan.ResolutionY": "Pixels.SizeY",
     "Stage.StagePosX": {
         "target": "Plane.PositionX",
-        "unit": "mm"
+        "unit": "mm",
+        "factor": -1,
+        "factor_since": {"System.SoftwareVersion": "3.2.9"}
     },
     "Stage.StagePosY": {
         "target": "Plane.PositionY",

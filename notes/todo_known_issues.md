@@ -223,6 +223,14 @@ Ciqtek (Stage.StagePosY): -Y (2026-11-27), checked on a row of SEM4000X Automap 
 Automap): with -Y each tile joins its neighbour on the right (overlap correlation ~0.70, under 1 um off), without it
 they did not overlap. The row steps diagonally, so a rotation of +135 instead of -Y fits it equally; -Y was chosen as
 for the other FEI-format stages. Helios and Phenom have no tile grid to check against yet.
+Ciqtek from software 3.2.9 (2026-12-10, user's choice to go by version for now): -X, -Y and ElectricRotate inverted,
+by a rule's `factor_since`. A 21x21 STEM-BF grid (C:/Project/slides/STEM-BF, 3.2.9.417, ElectricRotate 27) is
+mirrored with -Y alone: each next row overlaps a tile's bottom edge, each next column its left edge, which only -X
+with -Y (or neither) explains, and the user's viewer needed the rotation inverted too. The same rule puts the
+Automap row (3.2.3.300) 180 degrees off (its next column overlaps the right edge), so before 3.2.9 it stays -Y with
+the rotation as written. No header field besides the version (and the rotations) differs; versions between 3.2.3
+and 3.2.9 are unseen and taken as the older. A snake recording order does not matter: positions and overlaps are
+compared per pair of tiles.
 Overview: docs/positioning.md.
 
 ## The model and the pipeline
