@@ -43,13 +43,14 @@ config:
       top: 12
       bottom: 24
 ---
-flowchart LR
+flowchart TB
     %% The box titles get a margin below them, or the boxes inside overlap them; they are
     %% markdown strings, so they are sized as bold, and carry no icon, which is sized late.
-    %% A subgraph's direction is ignored once one of its nodes links outside it:
-    %% MADE's nodes link out, so it runs left to right as the chart does, and the
-    %% links into RUN go to the subgraph as a whole, so it keeps its own direction.
+    %% A subgraph's direction is ignored once one of its nodes links outside it, so the
+    %% links from MADE to RUN go from subgraph to subgraph: both then keep their own
+    %% left-to-right direction, one above the other.
     subgraph MADE["`**Model creation**`"]
+        direction LR
         XSD[("<i class='fa fa-file-code fa-2x'></i><br/>LiMi schema,<br/>OME schema")]
         CONVERT["<i class='fa fa-gears fa-2x'></i><br/>convert to LinkML,<br/>extend for EM<br/>and provenance"]
         MODEL[("<i class='fa fa-sitemap fa-2x'></i><br/>imaging model")]
@@ -60,7 +61,7 @@ flowchart LR
     end
 
     subgraph RUN["`**Conversion**`"]
-        direction TB
+        direction LR
         IN[("<i class='fa fa-microscope fa-2x'></i><br/>vendor metadata")]
         UNWRAP["<i class='fa fa-box-open fa-2x'></i><br/>see through vendor wrappers"]
         PLACE["<i class='fa fa-arrows-to-dot fa-2x'></i><br/>place each value<br/>by rule, else by name"]
@@ -76,8 +77,8 @@ flowchart LR
     MODEL -- "model paths" --> WRITE
     EXAMPLES --> WRITE
     WRITE --> RULES
-    INDEX -- "paths,<br/>spellings" --> RUN
-    RULES -- "rules" --> RUN
+    MADE -- "paths,<br/>spellings" --> RUN
+    MADE -- "rules" --> RUN
     IN --> UNWRAP
     UNWRAP --> PLACE
     PLACE --> JOIN
