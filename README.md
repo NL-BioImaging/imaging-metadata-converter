@@ -14,6 +14,13 @@ which this repository replaces.
 Documentation, with a browser for the whole model and a map of what the
 converter produces: <https://nl-bioimaging.github.io/imaging-metadata-converter/>
 
+## How it fits together
+
+![The model and mapping rules, made once from the LiMi and OME schemas and vendor example files, and the
+conversion of vendor metadata to common metadata and its SourceMap that reads them](docs/images/how_it_fits.png)
+
+The diagram's source is in [docs/index.md](docs/index.md).
+
 ## Installation
 
 ```bash
