@@ -37,6 +37,8 @@ hooks:
 
 extra_css:
   - stylesheets/model-tree.css
+  # Font Awesome, for the icons in the mermaid diagrams
+  - https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css
 
 extra_javascript:
   - javascripts/model-tree.js

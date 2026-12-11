@@ -91,9 +91,12 @@ and provenance schemas. A field reaches a path through every subclass of its
 class and every place that class is nested, so they give {{ model.paths }}
 paths, {{ model.field_paths }} of them fields: the targets a mapping rule can name.
 
-`AcquisitionMetadataMapper` reads `imaging.yaml` unless you pass
-`schema_file`, and uses its paths twice: as the set of valid mapping targets,
-and as the suffix-matched fallback for source paths no rule names.
+`AcquisitionMetadataMapper` reads the model's paths from its index,
+`models/model_index.json`, generated from `imaging.yaml` by
+`scripts/model_index.py`, so mapping needs no LinkML; pass `schema_file` to
+read another index or a LinkML model (with the `model` extra). It uses the
+paths twice: as the set of valid mapping targets, and as the suffix-matched
+fallback for source paths no rule names.
 
 ## From LiMi to LinkML
 
