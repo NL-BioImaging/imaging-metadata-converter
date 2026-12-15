@@ -2,6 +2,25 @@
 
 Convert custom (vendor-specific) imaging acquisition metadata to common metadata.
 
+## Highlights
+
+**Model creation**
+- LiMi and OME schemas combined into one LinkML model
+- Extended for electron microscopy (EM) and provenance
+- Index of every model path, with its spellings and units
+- Mapping rules for each vendor, written from example files
+- Model can be browsed online, with each field's source paths
+
+**Conversion**
+- Reads through vendor-specific wrappers to the values inside
+- Maps each value onto its place in the model, by rule
+- Joins related vendor structures into single model entries
+- Combines separate parts into dates and quantities
+- Writes field names in the model's own spelling
+- Records the source path of every converted value
+
+## Overview
+
 The target is the imaging model,
 a LinkML model built from LiMi and extended with electron-microscopy and other imaging metadata.
 Dict in, dict out. Pure Python with no dependencies: the mapper reads the model from its packaged index.
