@@ -24,6 +24,9 @@ Generated, not yet published (2026-10-09): profile `imaging` 2.0 = `profile/imag
 2.0.0. It takes in 1.2 (generated 2026-10-01, never published), which added Pixels.TimePoints (a QuantityRange:
 a source's first and last time-point index) compatibly with 1.1; the immersion aliases DRY, OIL and WATER
 are the model's, not the profile's. 2.0 moves the stage off the hardware (see "Profile versions").
+Generated, not yet published (2026-12-17): profile 2.1 = model 2.1.0, compatible with 2.0 (metaseed's
+compare_specs: required bump minor): EM values for five enumerations, ElectronBeamSettings.LandingEnergy and
+Image.IonBeamSettings (Aperture, AccelerationVoltage, Current).
 
 imaging-metadata-consolidator stays archived, read-only and public (user, 2026-09-30): profile 1.0 and
 model 1.0.0 name its URL, and the retired pieces (schema.json, schema.extended.json, ProfileConverter)
@@ -198,7 +201,10 @@ with `core.autocrlf` Windows checked six of them out with CRLF, so the committed
 
 ## In progress
 
-Nothing.
+Wider search for the open points of the EM ontology gaps (user, 2026-12-17), from the draft list's references,
+their papers and datasets: xT's beam deceleration when off, the ion a FIB uses (an xT IBeam section), a negative
+Beam.Spot, charge compensation, slice depth and thickness, registration accuracy (done, in the TODO), Cikteq's and
+the Phenom's software names. Three research agents; findings go into the TODO, "Gaps in the EM ontologies".
 
 ## Spatial metadata
 
@@ -268,7 +274,7 @@ See docs/model.md and docs/maintaining.md for the full account.
   (`FEI_TITAN.FeiImage`, `FibicsXML.Fibics`) or the root of an OME document is left out of the paths the
   rules see.
 - metaseed profile: `python scripts/metaseed_generator.py` -> `profile/imaging.metaseed.yaml` (profile
-  `imaging` 1.0, 228 entities, 3667 fields), inherited fields written out, references as ID strings,
+  `imaging` 2.1, 230 entities, 3728 fields), inherited fields written out, references as ID strings,
   constraints from enums, patterns and bounds, LiMi tiers as metaseed tiers. The exporter
   (`scripts/dataset_exporter.py` -> `export/`) places a record by name only at a class a model path starts
   at (or an abstract class, into its default subtype), never at a component; a unit alias is stored as the
@@ -412,3 +418,67 @@ structure, for common fields in the source data"). A value is only a candidate i
       nA cannot be told apart). Its point time is in us (2026-10-01): in all 13 Cikteq files the frame time
       over the pixels (and line/frame adds) is 1.19-1.21 x PointTime in us (3.0 -> 3.58-3.62 us, 5.0 -> 5.92
       us), the rest being line overhead; in ns or ms it would be off a thousandfold.
+
+### Gaps in the EM ontologies, seen from the model (2026-12-17)
+
+A draft list (outside this repository) of what FBbi and EDAM-Bioimaging, the ontologies the BioImage Archive uses,
+lack for volume EM and correlative light and electron microscopy (CLEM): imaging methods, sample preparation,
+labels, analysis steps and acquisition parameters. Most of it is for the ontologies alone; this model was checked
+for the parts it holds: acquisition values, and the lists people fill in. A new field still needs a source that
+states it ("How new model fields are decided", 3); where none does, the user chose to wait for one. Vendors'
+detector names are kept as they are, not translated into signal terms (user).
+
+Done in model 2.1.0 (no ontology changed, user):
+- EM values for five lists people fill in: imaging methods (ImagingMethodList, the range of
+  Channel.IlluminationType, recorded per channel as LiMi and OME record it: SEM, TEM, STEM, STEM-in-SEM, multibeam
+  SEM, electron tomography, cryo-ET, EDS, EELS, and the volume-EM methods SBF-SEM, FIB-SEM, array tomography, ssTEM,
+  ssET), EM stains (HystochemistryType), resins and vitreous ice (MountingMediumType), CLEM, ultrastructure and
+  connectomics (ExperimentPurpose), grids, tape, wafers, ITO glass and SEM stubs (SampleHolderType).
+- ElectronBeamSettings.LandingEnergy, from TFS xT's EBeamDeceleration (Aquilos example).
+- Image.IonBeamSettings (Aperture, AccelerationVoltage, Current), for the ion beam of a FIB-SEM, from Fibics Atlas
+  3D's ATLAS3D.Slice.FIBAperture ("30kV:700pA", kept whole as the Aperture, split by pattern combinations for kV and
+  pA or nA).
+- The SEM's aperture: Fibics Image.Aperture ("1.5 kV | 1.5 nA [An]", a Zeiss aperture named after the voltage and
+  current it gives, split the same way) and xT's EBeam.Aperture ("AVA", with its ApertureDiameter), both as
+  ElectronOpticsSettings.Aperture[0] (a literal index, which without_selectors strips for the tests). A Preset
+  field was tried and dropped (user): Fibics' strings are apertures, and the Phenom's spotPresetName ("Image")
+  alone would not make a field.
+- xT's Scan.Integrate as Integration[Unit=Frame,Method=Sum] (the user: several frames captured, then summed or
+  averaged); Scan.Average stays a Property (user): xT writes 0 for no averaging, and Integration.Number is at
+  least 1.
+- xT's Beam.Spot (Aquilos 7, PFIB -7) as ElectronBeamSettings.SpotSize, as the Phenom's spotSize: xT's spot number,
+  a beam-current preset at the voltage chosen (the current itself is EBeam.BeamCurrent). A negative value is
+  unexplained.
+- xT's System.Software ("14.5.1.432") stays a Property (Instrument.Software), and its numeric part gives
+  AcquisitionSoftware.Version by a pattern combination: a rule would send the name Software to two fields (TIFF's
+  Software tag goes to .Name), which tests/test_redundancy.py rejects; a combination is no rule.
+  AcquisitionSoftware.Name is "xT" wherever System.Software is there (a constant combination: the user's default
+  name for software a format implies, only where the source names none).
+
+Open:
+- [ ] Which ion a FIB uses (gallium, xenon, argon, ...): no source; the TFS PFIB and Aquilos examples are SEM
+      images, without an IBeam section.
+- [ ] A slice's milled depth in a FIB-SEM stack (Fibics ZPos / NominalZPos, um by the file name, not the stage's
+      Z) has no field yet; nor has the slice thickness.
+- [ ] Charge compensation (gas blown at the sample against charging): no example states it; Vacuum.VacuumMode and
+      SampleVacuum cover low-vacuum mode.
+- [ ] How accurately a light image is registered onto an EM image (CLEM): no example. Research (2026-12-17): REMBI's
+      "Image correlation" has three free-text fields (alignment method, fiducials used, transformation matrix,
+      "filename if present"); the BioImage Archive stores them as strings (S-BIAD2993 pastes a 3x4 affine,
+      S-BIAD4355 names a BigWarp landmarks file, for EM04468_2_8T, the HeLa sample of the Crossbeam example);
+      EMPIAR has no such fields. No standard (REMBI, OME-XML, OME-Zarr 0.6) has a field for the registration's
+      error; of the CLEM tools only 3DCT writes one ("rms error (in 2d pixels)"). OME-Zarr 0.6 (RFC-5) holds
+      transforms between images in a scene (input, output, type: affine, displacements, ...).
+      PlaneTransformationMatrix relates an image to the stage, not one image to another. A class for a
+      registration between two images would need: source and target image, transform type, matrix (or a file for
+      a non-linear one), method, fiducials, software, and an error with its unit and metric.
+- [ ] xT's EBeamDeceleration.LandingEnergy and StageBias are mapped whatever its ModeOn says (code review): if xT
+      keeps a stale value while ModeOn is Off, the output states a deceleration not used. The one example (Aquilos)
+      has ModeOn Off, LandingEnergy = HV and StageBias 0, so it cannot tell.
+- [ ] xT's Beam section repeats the EBeam values for the active beam (HV, Spot, Stigmator, BeamShift): kept as
+      Properties under ElectronBeamSettings, the EBeam ones mapped. For an ion-beam image Beam would describe the
+      ion beam, so Beam.* -> ElectronBeamSettings (Cikteq's rule) would be wrong there; no such file at hand.
+- [ ] Cikteq and the Phenom state a software version but no name, and their programs' names are not known for
+      certain, so they have no default name yet.
+- Not mapped, meaning unclear (criteria 4): xT's Specimen.SpecimenCurrent (one vendor), Fibics Image.Machine
+  ("Crossbeam 540-47-62": the model plus what may be a serial), Fibics BeamInfo items ("BeamI 1500.0 pA").

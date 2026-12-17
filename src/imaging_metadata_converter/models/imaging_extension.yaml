@@ -113,6 +113,9 @@ classes:
       ElectronOpticsSettings:
         range: ElectronOpticsSettings
         inlined: true
+      IonBeamSettings:
+        range: IonBeamSettings
+        inlined: true
       BeamScanSettings:
         range: BeamScanSettings
         inlined: true
@@ -367,6 +370,11 @@ classes:
       AccelerationVoltage:
         range: Quantity
         inlined: true
+      LandingEnergy:
+        description: The energy of the beam's electrons as they reach the specimen, the AccelerationVoltage less what a
+          stage bias decelerates them by (SamplePositioningSettings.Bias).
+        range: Quantity
+        inlined: true
       Current:
         range: Quantity
         inlined: true
@@ -390,6 +398,19 @@ classes:
         inlined: true
       HighVoltage:
         range: HighVoltage
+        inlined: true
+  IonBeamSettings:
+    description: The focused ion beam as set for the acquisition of this image, as a FIB-SEM sets it to mill the
+      specimen between its images.
+    attributes:
+      Aperture:
+        description: The ion beam's aperture as the source names it, often after the voltage and current it gives
+          (Fibics' "30kV:700pA").
+      AccelerationVoltage:
+        range: Quantity
+        inlined: true
+      Current:
+        range: Quantity
         inlined: true
   HighVoltage:
     description: High-voltage readings of the electron gun, as the source names them.

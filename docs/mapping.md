@@ -66,6 +66,9 @@ Three marks address list items:
 - `[]` - one item per child of a collapsed subtree (below).
 - `[Field=Value,...]` - the item whose fields have those values, made with
   them where there is none (below).
+- `[0]` - the first item, for a source naming the one item of a list:
+  Thermo Fisher xT's `EBeam.Aperture` (`AVA`) and Fibics' `Image.Aperture`
+  (`1.5 kV | 1.5 nA [An]`) are `Image.ElectronOpticsSettings.Aperture[0].Name`.
 
 ## Rules
 
@@ -254,7 +257,7 @@ The derived value takes its parts' place, as it holds what they did.
 | `product` | the parts multiplied | Aperio's exposure 109 × 0.000001 |
 | `ratio` | the first part divided by the second | EXIF's `[41, 5000]`: 0.0082 |
 | `join` (with `separator`) | the parts joined | LMD7's 8, 5, 9136: `8.5.9136` |
-| `pattern` | the first group of a regular expression | `63.0` from `HCX APO L U-V-I  63.0x0.90 WATER  UV` |
+| `pattern` | the first group of a regular expression | `63.0` from `HCX APO L U-V-I  63.0x0.90 WATER  UV`; with `unit`, Fibics' FIB aperture `30kV:700pA`: 30 kV and 700 pA |
 | `constant` (with `value`) | the value, where its source is there | FEI Titan tiles' rotation: 90°, where the stage is |
 
 `constant` writes what a format implies but never writes, its source only saying it applies (and staying where it
@@ -284,7 +287,16 @@ preference, and a combination is also a fallback: DICOM's
 `SpacingBetweenSlices` gives `PhysicalSizeZ` before `SliceThickness` does,
 each only as a positive number (a scout's spacing of -10 says nothing of a
 stack), and EXIF's `DateTimeDigitized` gives the acquisition date only where
-no vendor field does.
+no vendor field does. Thermo Fisher xT's `PrivateFei.TimeOfCreation`
+(`04.08.2020 17:04:39`) comes before its `User.Date` and `User.Time`, which
+are written in the microscope PC's regional format. A combination is also
+how a source name keeps one meaning across rules: xT's `System.Software`
+holds a version (`14.5.1.432`) where the TIFF `Software` tag holds a name,
+so a `pattern` takes its numeric part as `AcquisitionSoftware.Version`, and
+the name stays a Property. A software name a format implies but never writes
+is a `constant`: wherever `System.Software` is there, the program is xT
+(Thermo Fisher's SEM and DualBeam software), written only where the source
+names no software itself.
 
 ## Vendor steps
 

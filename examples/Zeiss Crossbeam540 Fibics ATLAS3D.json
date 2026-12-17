@@ -1,0 +1,207 @@
+{
+  "ImageWidth": 12032,
+  "ImageLength": 12032,
+  "BitsPerSample": 16,
+  "PhotometricInterpretation": "MINISBLACK",
+  "Orientation": "TOPLEFT",
+  "SamplesPerPixel": 1,
+  "ResolutionUnit": "NONE",
+  "Software": "Fibics AtlasEngine 5.3.2.9",
+  "DateTime": "2020:11:12 22:07:30",
+  "SampleFormat": "UINT",
+  "FibicsXML": {
+    "Fibics": {
+      "Application": {
+        "Version": "AtlasEngine v5.3.2",
+        "Date": "2020-11-12T22:07:30.638Z",
+        "SupportsTransparency": true,
+        "TransparentPixelValue": 0
+      },
+      "Image": {
+        "Width": 12032,
+        "Height": 12032,
+        "BoundingBox.Left": 2403,
+        "BoundingBox.Right": 9700,
+        "BoundingBox.Top": 5447,
+        "BoundingBox.Bottom": 6809,
+        "Machine": "Crossbeam 540-47-62",
+        "Beam": "SEM",
+        "Aperture": "1.5 kV | 1.5 nA [An]",
+        "Detector": "ESB",
+        "Contrast": 38,
+        "Brightness": 50,
+        "InvertedSignal": false
+      },
+      "Scan": {
+        "Dwell": {
+          "units": "ns",
+          "value": 2600
+        },
+        "LineAvg": 1,
+        "FOV_X": {
+          "units": "um",
+          "value": 60.1707668324875
+        },
+        "FOV_Y": {
+          "units": "um",
+          "value": 60.1707668324875
+        },
+        "ScanRot": {
+          "units": "deg",
+          "value": 0
+        },
+        "Ux": 0.00500089484977456,
+        "Uy": 0,
+        "Vx": 0,
+        "Vy": -0.00500089484977456,
+        "Focus": 0.00507969548925757,
+        "StigX": -4.04057216644287,
+        "StigY": 0.315335392951965,
+        "AppliedScaleCorrection": 1,
+        "ShiftX": -1.36441016197205,
+        "ShiftY": 1.28224658966064
+      },
+      "StageBias": {
+        "BiasType": "None",
+        "Mode": null,
+        "Volts": 0
+      },
+      "Stage": {
+        "X": {
+          "units": "um",
+          "value": -70068.1223048889
+        },
+        "Y": {
+          "units": "um",
+          "value": -48776.7052257951
+        },
+        "Z": {
+          "units": "um",
+          "value": 41816.659812881
+        },
+        "Tilt": {
+          "units": "deg",
+          "value": 89.9999964005376
+        },
+        "Rot": {
+          "units": "deg",
+          "value": 48.78552308075
+        },
+        "M": {
+          "units": "mm",
+          "value": 9.77187154931899
+        }
+      },
+      "RawStage": {
+        "X": {
+          "units": "um",
+          "value": -70066.7578946934
+        },
+        "Y": {
+          "units": "um",
+          "value": -48778.8867137483
+        },
+        "Z": {
+          "units": "um",
+          "value": 41816.659812881
+        },
+        "Tilt": {
+          "units": "deg",
+          "value": 53.9999964005376
+        },
+        "Rot": {
+          "units": "deg",
+          "value": 48.78552308075
+        },
+        "M": {
+          "units": "mm",
+          "value": 9.77187154931899
+        }
+      },
+      "BeamInfo": {
+        "item": [
+          {
+            "name": "Ext V",
+            "value": "4.09 kV"
+          },
+          {
+            "name": "Ext I",
+            "value": "284.7 ?A"
+          },
+          {
+            "name": "Fil I",
+            "value": "2.329 A"
+          },
+          {
+            "name": "BeamI",
+            "value": "1500.0 pA"
+          },
+          {
+            "name": "BeamShift.X",
+            "value": "-1.3644 um"
+          },
+          {
+            "name": "BeamShift.Y",
+            "value": "1.2822 um"
+          }
+        ]
+      },
+      "DetectorInfo": {
+        "item": {
+          "name": "ESB Grid",
+          "value": "1200 V"
+        }
+      },
+      "ScanInfo": {
+        "item": {
+          "name": "Tilt Corrn. Angle",
+          "value": "= -36.0°"
+        }
+      },
+      "ImageCorrections": {
+        "Invert": false,
+        "Brightness": 0,
+        "Contrast": 1,
+        "XBrightSlope": 0,
+        "YBrightSlope": 0,
+        "RBrightSlope": 0
+      },
+      "Microscope": {
+        "SystemVacuum": 0.000128382802358828
+      },
+      "ATLAS3D": {
+        "Stack": {
+          "ID": 1539337264,
+          "Name": "MP014_EM04468_2_8T_Run1"
+        },
+        "Slice": {
+          "KeyFrame": false,
+          "FIBAperture": "30kV:700pA",
+          "ZIndex": 1,
+          "FIBLineNo": 0,
+          "EndFIBLineNo": -1,
+          "NominalZPos": 0.020134396338976,
+          "FIBLineSpacing": 0,
+          "ZPos": 0.0415243581249126,
+          "FIBDriftX": 0,
+          "FIBDriftY": 0.0213899617859366,
+          "FIBDriftConfidence": 0,
+          "FIBPreemptiveDrift": 0,
+          "FIBPreemptiveDriftRate": 0,
+          "SEMCorrectionX": -0.00678003253415227,
+          "SEMCorrectionY": -0.00425689594513169,
+          "MillingSoftShift": -0.0874999854713678,
+          "ScanShiftY": 50.7499943649765,
+          "CalculatedOffsetX": 0,
+          "CalculatedOffsetY": 0,
+          "CalculatedOffsetZ": 0,
+          "DACAbsX": 22423,
+          "DACAbsY": 32338,
+          "IsZMeasured": true,
+          "InterpolatedZ": 0
+        }
+      },
+      "version": 1.2
+    }
+  }
+}

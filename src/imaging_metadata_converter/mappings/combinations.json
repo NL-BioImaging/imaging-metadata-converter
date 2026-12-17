@@ -11,6 +11,21 @@
     {
         "target": "Image.AcquisitionDate",
         "sources": [
+            "FEI_HELIOS.PrivateFei.TimeOfCreation"
+        ],
+        "format": "%d.%m.%Y %H:%M:%S"
+    },
+    {
+        "target": "Image.AcquisitionDate",
+        "sources": [
+            "FEI_HELIOS.User.Date",
+            "FEI_HELIOS.User.Time"
+        ],
+        "format": "%m/%d/%Y %I:%M:%S %p"
+    },
+    {
+        "target": "Image.AcquisitionDate",
+        "sources": [
             "Acquisition.AcquisitionDatetime.DateTime"
         ],
         "format": "unix"
@@ -383,5 +398,75 @@
         "format": "constant",
         "value": 90,
         "unit": "deg"
+    },
+    {
+        "target": "Image.IonBeamSettings.AccelerationVoltage.Value",
+        "sources": [
+            "FibicsXML.Fibics.ATLAS3D.Slice.FIBAperture"
+        ],
+        "format": "pattern",
+        "pattern": "^\\s*(\\d+(?:\\.\\d+)?)\\s*kV\\b",
+        "unit": "kV"
+    },
+    {
+        "target": "Image.IonBeamSettings.Current.Value",
+        "sources": [
+            "FibicsXML.Fibics.ATLAS3D.Slice.FIBAperture"
+        ],
+        "format": "pattern",
+        "pattern": ":\\s*(\\d+(?:\\.\\d+)?)\\s*pA\\b",
+        "unit": "pA"
+    },
+    {
+        "target": "Image.IonBeamSettings.Current.Value",
+        "sources": [
+            "FibicsXML.Fibics.ATLAS3D.Slice.FIBAperture"
+        ],
+        "format": "pattern",
+        "pattern": ":\\s*(\\d+(?:\\.\\d+)?)\\s*nA\\b",
+        "unit": "nA"
+    },
+    {
+        "target": "Image.ElectronBeamSettings.AccelerationVoltage.Value",
+        "sources": [
+            "FibicsXML.Fibics.Image.Aperture"
+        ],
+        "format": "pattern",
+        "pattern": "^\\s*(\\d+(?:\\.\\d+)?)\\s*kV\\b",
+        "unit": "kV"
+    },
+    {
+        "target": "Image.ElectronBeamSettings.Current.Value",
+        "sources": [
+            "FibicsXML.Fibics.Image.Aperture"
+        ],
+        "format": "pattern",
+        "pattern": "\\|\\s*(\\d+(?:\\.\\d+)?)\\s*pA\\b",
+        "unit": "pA"
+    },
+    {
+        "target": "Image.ElectronBeamSettings.Current.Value",
+        "sources": [
+            "FibicsXML.Fibics.Image.Aperture"
+        ],
+        "format": "pattern",
+        "pattern": "\\|\\s*(\\d+(?:\\.\\d+)?)\\s*nA\\b",
+        "unit": "nA"
+    },
+    {
+        "target": "AcquisitionSoftware.Version",
+        "sources": [
+            "FEI_HELIOS.System.Software"
+        ],
+        "format": "pattern",
+        "pattern": "^\\s*(\\d+(?:\\.\\d+)+)"
+    },
+    {
+        "target": "AcquisitionSoftware.Name",
+        "sources": [
+            "FEI_HELIOS.System.Software"
+        ],
+        "format": "constant",
+        "value": "xT"
     }
 ]

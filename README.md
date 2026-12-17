@@ -154,7 +154,10 @@ by `tests/test_examples.py` and handy as input while extending the mappings:
 | `EMSIS Xarosa.json` | EMSIS Xarosa |
 | `TFS Phenom Pharos.json` | Thermo Fisher Phenom Pharos |
 | `TFS TALOSF.json`, `TFS TALOSF 2.json` | Thermo Fisher Talos F |
+| `TFS Aquilos.json` | Thermo Fisher Aquilos cryo-FIB/SEM ([EMPIAR-10847](https://www.ebi.ac.uk/empiar/EMPIAR-10847/)) |
+| `TFS Helios G4 PFIB.json` | Thermo Fisher Helios G4 PFIB, cryo plasma FIB/SEM ([EMPIAR-11414](https://www.ebi.ac.uk/empiar/EMPIAR-11414/)) |
 | `Zeiss Supra55 Fibics ATLAS.json` | Zeiss Supra55 (Fibics ATLAS) |
+| `Zeiss Crossbeam540 Fibics ATLAS3D.json` | Zeiss Crossbeam 540 FIB-SEM (Fibics Atlas 3D; [EMPIAR-10819](https://www.ebi.ac.uk/empiar/EMPIAR-10819/)) |
 | `ome-tiff.json` | OME-TIFF derived metadata |
 | `dicom.json` | DICOM (dummy patient data) |
 | `lif_metadata.json`, `lif_tilescan_metadata.json` | Leica LIF (LAS X) |
@@ -239,7 +242,7 @@ in the documentation describes them in full.
   (`src/imaging_metadata_converter/models/model_index.json`), what the mapper
   uses of the model; rerun it after a change to the model.
 - `scripts/metaseed_generator.py` - generates the metaseed profile
-  `profile/imaging.metaseed.yaml` (`imaging` 2.0; 1.1 is published on the
+  `profile/imaging.metaseed.yaml` (`imaging` 2.1; 1.1 is published on the
   metaseed Hub) from the model; rerun it after a change to the model.
 - `scripts/dataset_exporter.py` - exports each example as a metaseed dataset
   of the profile into `export/`, with every value the model has no field for

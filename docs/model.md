@@ -136,7 +136,7 @@ the tree next to LiMi's fields; new groups are classes of their own.
 
 | Where | What |
 | --- | --- |
-| `Image` | `ElectronBeamSettings` (type, mode, focus, spot size, working distance, acceleration voltage, currents, convergence angle, defocus, shift, source tilt, stigmator, high-voltage readings, and the electron source it applies to), `ElectronOpticsSettings` (camera length, operating and projector modes, gun lens, the two condenser lenses' settings, and each `Aperture` with its name, number, shape, mechanism, diameter, whether it is in the beam and its position offset), `BeamScanSettings` (an electron beam's scan: field of view, line interlacing) and `SlideScanSettings` (a slide scanner's: stripe width, line-camera skew and offsets, focus offset) |
+| `Image` | `ElectronBeamSettings` (type, mode, focus, spot size, working distance, acceleration voltage, landing energy, currents, convergence angle, defocus, shift, source tilt, stigmator, high-voltage readings, and the electron source it applies to), `ElectronOpticsSettings` (camera length, operating and projector modes, gun lens, the two condenser lenses' settings, and each `Aperture` with its name, number, shape, mechanism, diameter, whether it is in the beam and its position offset), `IonBeamSettings` (a FIB-SEM's focused ion beam, as set while it mills between images: aperture, acceleration voltage, current), `BeamScanSettings` (an electron beam's scan: field of view, line interlacing) and `SlideScanSettings` (a slide scanner's: stripe width, line-camera skew and offsets, focus offset) |
 | `Image` | `Type`, `CropHint`, `Corrections` (contrast, brightness, gamma, black and white level) |
 | `Instrument` | the instrument as a whole: `Manufacturer`, `Model`, `CatalogNumber`, `Type` (its kind, such as DICOM's modality), `ComputerName`, `Vacuum` (buffer, gun, sample and system vacuum, mode), `ElectronSource` |
 | `Detector` | `Type`, `Channel`, and for an analytical (X-ray) detector where it sits: its collection (solid) angle, elevation and azimuth |
@@ -188,6 +188,19 @@ objective's immersions (OME's, for an oil of a kind the source does not state),
 and `Microdissection` to the lasers' roles (a laser that cuts the specimen, as a
 Leica LMD7's, rather than lighting the image). LiMi shares the latter list with
 arc lamps and multi-laser engines, so they accept it too.
+
+Five more of LiMi's lists, filled in by people rather than read from
+instruments, get electron-microscopy values: `ImagingMethodList`, the range of `Channel.IlluminationType`, now
+the imaging method of light or electron microscopy (SEM, TEM, STEM,
+STEM-in-SEM, multibeam SEM, electron tomography and cryo-ET, EDS, EELS, and
+the volume-EM methods SBF-SEM, FIB-SEM, array tomography, ssTEM and ssET),
+recorded per channel as LiMi and OME record it; `HystochemistryType` (EM
+contrasting: en bloc heavy-metal staining, rOTO, osmium tetroxide, uranyl
+acetate, lanthanide salts, lead citrate and aspartate, tannic acid);
+`MountingMediumType` (epoxy and acrylic resin, vitreous ice);
+`ExperimentPurpose` (CLEM, ultrastructure, connectomics); and
+`SampleHolderType` (EM, slot and finder grids, gridded coverslips, section
+collection tape, silicon wafers, ITO-coated glass, SEM stubs).
 
 ## Provenance
 

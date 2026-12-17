@@ -339,6 +339,86 @@
         "target": "Image.SamplePositioningSettings.Bias",
         "unit": "V"
     },
+    "EBeamDeceleration.StageBias": {
+        "target": "Image.SamplePositioningSettings.Bias",
+        "unit": "V"
+    },
+    "EBeamDeceleration.LandingEnergy": {
+        "target": "Image.ElectronBeamSettings.LandingEnergy.Value",
+        "unit": "eV"
+    },
+    "System.SystemType": "Instrument.Model",
+    "System.Dnumber": "Instrument.CatalogNumber",
+    "System.Source": "ElectronSource.Type",
+    "User.User": "Experimenter.UserName",
+    "Beam.Spot": "Image.ElectronBeamSettings.SpotSize",
+    "EBeam.HV": {
+        "target": "Image.ElectronBeamSettings.AccelerationVoltage.Value",
+        "unit": "V"
+    },
+    "EBeam.BeamCurrent": {
+        "target": "Image.ElectronBeamSettings.Current.Value",
+        "unit": "A"
+    },
+    "EBeam.EmissionCurrent": {
+        "target": "Image.ElectronBeamSettings.EmissionCurrent.Value",
+        "unit": "A"
+    },
+    "EBeam.WD": {
+        "target": "Image.ElectronBeamSettings.WorkingDistance.Value",
+        "unit": "m"
+    },
+    "EBeam.SourceTiltX": "Image.ElectronBeamSettings.SourceTilt.X",
+    "EBeam.SourceTiltY": "Image.ElectronBeamSettings.SourceTilt.Y",
+    "EBeam.StigmatorX": "Image.ElectronBeamSettings.Stigmator.X",
+    "EBeam.StigmatorY": "Image.ElectronBeamSettings.Stigmator.Y",
+    "EBeam.BeamShiftX": "Image.ElectronBeamSettings.Shift.X",
+    "EBeam.BeamShiftY": "Image.ElectronBeamSettings.Shift.Y",
+    "Scan.Dwelltime": {
+        "target": "Plane.PixelDwellTime",
+        "unit": "s"
+    },
+    "Scan.HorFieldsize": {
+        "target": "Image.BeamScanSettings.FieldOfView.X.Value",
+        "unit": "m"
+    },
+    "Scan.VerFieldsize": {
+        "target": "Image.BeamScanSettings.FieldOfView.Y.Value",
+        "unit": "m"
+    },
+    "EScan.LineTime": {
+        "target": "Image.BeamScanSettings.LineTime",
+        "unit": "s"
+    },
+    "EScan.LineIntegration": "Image.BeamScanSettings.Integration[Unit=Line].Number",
+    "EScan.ScanInterlacing": "Image.BeamScanSettings.LineInterlacing",
+    "Image.ResolutionX": "Pixels.SizeX",
+    "Image.ResolutionY": "Pixels.SizeY",
+    "Image.DigitalContrast": "Image.Corrections.Contrast",
+    "Image.DigitalBrightness": "Image.Corrections.Brightness",
+    "Image.DigitalGamma": "Image.Corrections.Gamma",
+    "Detectors.Name": "GenericDetector.Name",
+    "ETD.Contrast": "LightPath.GenericDetectorSettings.Contrast",
+    "ETD.Brightness": "LightPath.GenericDetectorSettings.Brightness",
+    "TLD.Contrast": "LightPath.GenericDetectorSettings.Contrast",
+    "TLD.Brightness": "LightPath.GenericDetectorSettings.Brightness",
+    "Vacuum.ChPressure": "Instrument.Vacuum.SampleVacuum",
+    "Vacuum.UserMode": "Instrument.Vacuum.VacuumMode",
+    "Stage.StageTb": {
+        "target": "Plane.TiltBeta",
+        "unit": "rad"
+    },
+    "Scan.Dwell.value": "Plane.PixelDwellTime",
+    "Scan.Dwell.units": "Plane.PixelDwellTimeUnit",
+    "Image.Detector": "GenericDetector.Name",
+    "Image.Aperture": "Image.ElectronOpticsSettings.Aperture[0].Name",
+    "ATLAS3D.Slice.FIBAperture": "Image.IonBeamSettings.Aperture",
+    "EBeam.Aperture": "Image.ElectronOpticsSettings.Aperture[0].Name",
+    "EBeam.ApertureDiameter": {
+        "target": "Image.ElectronOpticsSettings.Aperture[0].Diameter.Value",
+        "unit": "m"
+    },
+    "Scan.Integrate": "Image.BeamScanSettings.Integration[Unit=Frame,Method=Sum].Number",
     "multiStage.sampleHeight.unit": "Image.SamplePositioningSettings.SampleHeightUnit",
     "multiStage.sampleHeight.value": "Image.SamplePositioningSettings.SampleHeight",
     "multiStage.sampleRadius.unit": "Image.SamplePositioningSettings.SampleRadiusUnit",

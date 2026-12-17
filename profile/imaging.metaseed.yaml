@@ -1,6 +1,6 @@
 name: imaging
-version: '2.0'
-description: 'Generated from imaging 2.0.0 (https://github.com/NL-BioImaging/imaging-metadata-converter/models/imaging). Microscopy
+version: '2.1'
+description: 'Generated from imaging 2.1.0 (https://github.com/NL-BioImaging/imaging-metadata-converter/models/imaging). Microscopy
   imaging metadata, based on the LiMi (4DN-BINA-OME) model 2.01.1, as its JSON schemas state: converted from reference/LiMi_XMLSchema.xsd
   (schema version 02.00, namespace http://www.NamespaceTest.org/Schemas/NBO/2020-11).'
 root_entity: OME
@@ -381,6 +381,9 @@ entities:
         - PhotoAblation
         - Single Molecule Imaging (SMI)
         - TimeLapse
+        - Correlative Light and Electron Microscopy (CLEM)
+        - Ultrastructure
+        - Connectomics
         - Other
     - name: LabellingMethod
       type: string
@@ -437,6 +440,14 @@ entities:
         - Sudan Black and osmium
         - Toluidine blue
         - van Gieson
+        - En bloc heavy-metal staining
+        - rOTO (reduced Osmium-Thiocarbohydrazide-Osmium)
+        - Osmium tetroxide
+        - Uranyl acetate
+        - Lanthanide salts
+        - Lead citrate
+        - Lead aspartate (Walton's)
+        - Tannic acid
         - Other
   Plate:
     description: This element identifies microtiter plates within a screen. A plate can belong to more than one screen. The
@@ -1875,6 +1886,12 @@ entities:
       required: false
       tier: required
       items: ElectronOpticsSettings
+      owns: true
+    - name: IonBeamSettings
+      type: entity
+      required: false
+      tier: required
+      items: IonBeamSettings
       owns: true
     - name: BeamScanSettings
       type: entity
@@ -7342,6 +7359,14 @@ entities:
         - Microscope Slide
         - Multiwell Plate
         - Petri Dish
+        - EM grid
+        - Slot grid
+        - Finder grid
+        - Gridded coverslip
+        - Section collection tape
+        - Silicon wafer
+        - ITO-coated glass
+        - SEM stub
         - Other
     - name: TemperatureControlled
       type: boolean
@@ -28211,6 +28236,13 @@ entities:
       required: false
       items: Quantity
       owns: true
+    - name: LandingEnergy
+      type: entity
+      required: false
+      description: The energy of the beam's electrons as they reach the specimen, the AccelerationVoltage less what a stage
+        bias decelerates them by (SamplePositioningSettings.Bias).
+      items: Quantity
+      owns: true
     - name: Current
       type: entity
       required: false
@@ -28285,6 +28317,29 @@ entities:
       required: false
       description: The apertures of the electron optics (condenser, objective, selected-area, ...) as set for this acquisition.
       items: ElectronAperture
+      owns: true
+  IonBeamSettings:
+    description: The focused ion beam as set for the acquisition of this image, as a FIB-SEM sets it to mill the specimen
+      between its images.
+    fields:
+    - name: ID
+      type: string
+      required: false
+      is_identifier: true
+      description: An identifier for this record; the model defines none.
+    - name: Aperture
+      type: string
+      required: false
+      description: The ion beam's aperture as the source names it, often after the voltage and current it gives (Fibics' "30kV:700pA").
+    - name: AccelerationVoltage
+      type: entity
+      required: false
+      items: Quantity
+      owns: true
+    - name: Current
+      type: entity
+      required: false
+      items: Quantity
       owns: true
   BeamScanSettings:
     description: The scan of an electron beam (SEM, STEM), as set for the acquisition of this image, for all the detectors
@@ -28953,6 +29008,9 @@ entities:
         - Glycerol based
         - Growth medium
         - Impregnating resin
+        - Epoxy resin
+        - Acrylic resin
+        - Vitreous ice
         - Other
     - name: RefractiveIndex
       type: float
@@ -31603,9 +31661,9 @@ entities:
     - name: IlluminationType
       type: string
       required: true
-      description: This field describes the Light Microscopy Illumination method performed in this case. Allowable terms were
-        obtained from the Biological Imaging Methods Ontology (Fbbi; https://www.ebi.ac.uk/ols/ontologies/fbbi) Light Microscopy
-        term (http://purl.obolibrary.org/obo/FBbi_00000345).
+      description: This field describes the imaging method (light or electron microscopy) performed in this case. Allowable
+        terms were obtained from the Biological Imaging Methods Ontology (Fbbi; https://www.ebi.ac.uk/ols/ontologies/fbbi)
+        Light Microscopy term (http://purl.obolibrary.org/obo/FBbi_00000345); the electron microscopy terms are the extension's.
       tier: required
       constraints:
         enum:
@@ -31650,12 +31708,27 @@ entities:
         - Widefield_Fluorescence_FRET (Förster Resonance Energy Transfer)
         - Widefield_Fluorescence_SPIM (Selective or Single Plane Illumination Microscopy)
         - Widefield_Fluorescence_TIRF (Total Internal Reflection Fluorescence)
+        - Electron microscopy_SEM (Scanning Electron Microscopy)
+        - Electron microscopy_TEM (Transmission Electron Microscopy)
+        - Electron microscopy_STEM (Scanning Transmission Electron Microscopy)
+        - Electron microscopy_STEM-in-SEM
+        - Electron microscopy_Multibeam SEM (mSEM)
+        - Electron microscopy_Electron tomography (ET)
+        - Electron microscopy_Cryo-electron tomography (cryo-ET)
+        - Electron microscopy_EDS (Energy-Dispersive X-ray Spectroscopy)
+        - Electron microscopy_EELS (Electron Energy Loss Spectroscopy)
+        - Volume EM_SBF-SEM (Serial Block-Face SEM)
+        - Volume EM_FIB-SEM (Focused Ion Beam SEM)
+        - Volume EM_Array tomography (AT)
+        - Volume EM_ssTEM (Serial Section TEM)
+        - Volume EM_ssET (Serial Section Electron Tomography)
         - Other
     - name: IlluminationTypeTermAcession
       type: uri
       required: false
       description: This field records the Accession ID for the term used to describe the Illumination Type. A sub-classes
-        of Light Microscopy term (http://purl.obolibrary.org/obo/FBbi_00000345) is recommended.
+        of Light Microscopy term (http://purl.obolibrary.org/obo/FBbi_00000345), or of Electron Microscopy (http://purl.obolibrary.org/obo/FBbi_00000256),
+        is recommended.
       tier: required
     - name: ContrastMethod
       type: string

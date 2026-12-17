@@ -1,0 +1,342 @@
+ImageWidth: 12032
+ImageLength: 12032
+BitsPerSample: 16
+PhotometricInterpretation: MINISBLACK
+Orientation: TOPLEFT
+Channel:
+  SamplesPerPixel: 1
+ResolutionUnit: NONE
+AcquisitionSoftware:
+  Name: Fibics AtlasEngine 5.3.2.9
+  Version: AtlasEngine v5.3.2
+  Date: '2020-11-12T22:07:30.638Z'
+  SupportsTransparency: true
+  TransparentPixelValue: 0
+DateTime: 2020:11:12 22:07:30
+SampleFormat: UINT
+Pixels:
+  SizeX: 12032
+  SizeY: 12032
+Image:
+  CropHint:
+    Left: 2403
+    Right: 9700
+    Top: 5447
+    Bottom: 6809
+  Machine: Crossbeam 540-47-62
+  Beam: SEM
+  ElectronOpticsSettings:
+    Aperture:
+    - Name: 1.5 kV | 1.5 nA [An]
+  InvertedSignal: false
+  BeamScanSettings:
+    Integration:
+    - Unit: Line
+      Method: Average
+      Number: 1
+    FieldOfView:
+      X:
+        Unit: um
+        Value: 60.1707668324875
+      Y:
+        Unit: um
+        Value: 60.1707668324875
+    RotationUnit: deg
+    Rotation: 0
+    Ux: 0.00500089484977456
+    Uy: 0
+    Vx: 0
+    Vy: -0.00500089484977456
+    AppliedScaleCorrection: 1
+  ElectronBeamSettings:
+    Focus: 0.00507969548925757
+    Stigmator:
+      X: -4.04057216644287
+      Y: 0.315335392951965
+    Shift:
+      X: -1.36441016197205
+      Y: 1.28224658966064
+    AccelerationVoltage:
+      Value: 1.5
+      Unit: kV
+    Current:
+      Value: 1.5
+      Unit: nA
+  SamplePositioningSettings:
+    BiasType: None
+    BiasMode: null
+    Bias: 0
+    BiasUnit: V
+  Corrections:
+    Invert: false
+    Brightness: 0
+    Contrast: 1
+    XBrightSlope: 0
+    YBrightSlope: 0
+    RBrightSlope: 0
+  IonBeamSettings:
+    Aperture: 30kV:700pA
+    AccelerationVoltage:
+      Value: 30
+      Unit: kV
+    Current:
+      Value: 700
+      Unit: pA
+GenericDetector:
+  Name: ESB
+  ID: Detector:0
+LightPath:
+  GenericDetectorSettings:
+    Contrast: 38
+    Brightness: 50
+    ID: Detector:0
+Plane:
+  PixelDwellTimeUnit: ns
+  PixelDwellTime: 2600
+  PositionXUnit: µm
+  PositionX: -70068.1223048889
+  PositionYUnit: µm
+  PositionY: 48776.7052257951
+  PositionZUnit: µm
+  PositionZ: 41816.659812881
+  TiltUnit: deg
+  Tilt: 89.9999964005376
+  RotationUnit: deg
+  Rotation: 48.78552308075
+  PositionMUnit: mm
+  PositionM: 9.77187154931899
+  RawStage:
+    PositionXUnit: µm
+    PositionX: -70066.7578946934
+    PositionYUnit: µm
+    PositionY: 48778.8867137483
+    PositionZUnit: µm
+    PositionZ: 41816.659812881
+    TiltUnit: deg
+    Tilt: 53.9999964005376
+    RotationUnit: deg
+    Rotation: 48.78552308075
+    PositionMUnit: mm
+    PositionM: 9.77187154931899
+FibicsXML:
+  Fibics:
+    BeamInfo:
+      item:
+      - name: Ext V
+        value: 4.09 kV
+      - name: Ext I
+        value: 284.7 ?A
+      - name: Fil I
+        value: 2.329 A
+      - name: BeamI
+        value: 1500.0 pA
+      - name: BeamShift.X
+        value: -1.3644 um
+      - name: BeamShift.Y
+        value: 1.2822 um
+    DetectorInfo:
+      item:
+        name: ESB Grid
+        value: 1200 V
+    ScanInfo:
+      item:
+        name: Tilt Corrn. Angle
+        value: = -36.0°
+    ATLAS3D:
+      Stack:
+        ID: 1539337264
+        Name: MP014_EM04468_2_8T_Run1
+      Slice:
+        KeyFrame: false
+        ZIndex: 1
+        FIBLineNo: 0
+        EndFIBLineNo: -1
+        NominalZPos: 0.020134396338976
+        FIBLineSpacing: 0
+        ZPos: 0.0415243581249126
+        FIBDriftX: 0
+        FIBDriftY: 0.0213899617859366
+        FIBDriftConfidence: 0
+        FIBPreemptiveDrift: 0
+        FIBPreemptiveDriftRate: 0
+        SEMCorrectionX: -0.00678003253415227
+        SEMCorrectionY: -0.00425689594513169
+        MillingSoftShift: -0.0874999854713678
+        ScanShiftY: 50.7499943649765
+        CalculatedOffsetX: 0
+        CalculatedOffsetY: 0
+        CalculatedOffsetZ: 0
+        DACAbsX: 22423
+        DACAbsY: 32338
+        IsZMeasured: true
+        InterpolatedZ: 0
+    version: 1.2
+Instrument:
+  Vacuum:
+    SystemVacuum: 0.000128382802358828
+SourceMap:
+  ImageWidth: ImageWidth
+  ImageLength: ImageLength
+  BitsPerSample: BitsPerSample
+  PhotometricInterpretation: PhotometricInterpretation
+  Orientation: Orientation
+  Channel.SamplesPerPixel: SamplesPerPixel
+  ResolutionUnit: ResolutionUnit
+  AcquisitionSoftware.Name: Software
+  DateTime: DateTime
+  SampleFormat: SampleFormat
+  AcquisitionSoftware.Version: FibicsXML.Fibics.Application.Version
+  AcquisitionSoftware.Date: FibicsXML.Fibics.Application.Date
+  AcquisitionSoftware.SupportsTransparency: FibicsXML.Fibics.Application.SupportsTransparency
+  AcquisitionSoftware.TransparentPixelValue: FibicsXML.Fibics.Application.TransparentPixelValue
+  Pixels.SizeX: FibicsXML.Fibics.Image.Width
+  Pixels.SizeY: FibicsXML.Fibics.Image.Height
+  Image.CropHint.Left: FibicsXML.Fibics.Image.BoundingBox.Left
+  Image.CropHint.Right: FibicsXML.Fibics.Image.BoundingBox.Right
+  Image.CropHint.Top: FibicsXML.Fibics.Image.BoundingBox.Top
+  Image.CropHint.Bottom: FibicsXML.Fibics.Image.BoundingBox.Bottom
+  Image.Machine: FibicsXML.Fibics.Image.Machine
+  Image.Beam: FibicsXML.Fibics.Image.Beam
+  Image.ElectronOpticsSettings.Aperture[0].Name: FibicsXML.Fibics.Image.Aperture
+  GenericDetector.Name: FibicsXML.Fibics.Image.Detector
+  LightPath.GenericDetectorSettings.Contrast: FibicsXML.Fibics.Image.Contrast
+  LightPath.GenericDetectorSettings.Brightness: FibicsXML.Fibics.Image.Brightness
+  Image.InvertedSignal: FibicsXML.Fibics.Image.InvertedSignal
+  Plane.PixelDwellTimeUnit: FibicsXML.Fibics.Scan.Dwell.units
+  Plane.PixelDwellTime: FibicsXML.Fibics.Scan.Dwell.value
+  Image.BeamScanSettings.Integration[0].Unit:
+  - FibicsXML.Fibics.Scan.LineAvg
+  Image.BeamScanSettings.Integration[0].Method:
+  - FibicsXML.Fibics.Scan.LineAvg
+  Image.BeamScanSettings.Integration[0].Number: FibicsXML.Fibics.Scan.LineAvg
+  Image.BeamScanSettings.FieldOfView.X.Unit: FibicsXML.Fibics.Scan.FOV_X.units
+  Image.BeamScanSettings.FieldOfView.X.Value: FibicsXML.Fibics.Scan.FOV_X.value
+  Image.BeamScanSettings.FieldOfView.Y.Unit: FibicsXML.Fibics.Scan.FOV_Y.units
+  Image.BeamScanSettings.FieldOfView.Y.Value: FibicsXML.Fibics.Scan.FOV_Y.value
+  Image.BeamScanSettings.RotationUnit: FibicsXML.Fibics.Scan.ScanRot.units
+  Image.BeamScanSettings.Rotation: FibicsXML.Fibics.Scan.ScanRot.value
+  Image.BeamScanSettings.Ux: FibicsXML.Fibics.Scan.Ux
+  Image.BeamScanSettings.Uy: FibicsXML.Fibics.Scan.Uy
+  Image.BeamScanSettings.Vx: FibicsXML.Fibics.Scan.Vx
+  Image.BeamScanSettings.Vy: FibicsXML.Fibics.Scan.Vy
+  Image.ElectronBeamSettings.Focus: FibicsXML.Fibics.Scan.Focus
+  Image.ElectronBeamSettings.Stigmator.X: FibicsXML.Fibics.Scan.StigX
+  Image.ElectronBeamSettings.Stigmator.Y: FibicsXML.Fibics.Scan.StigY
+  Image.BeamScanSettings.AppliedScaleCorrection: FibicsXML.Fibics.Scan.AppliedScaleCorrection
+  Image.ElectronBeamSettings.Shift.X: FibicsXML.Fibics.Scan.ShiftX
+  Image.ElectronBeamSettings.Shift.Y: FibicsXML.Fibics.Scan.ShiftY
+  Image.SamplePositioningSettings.BiasType: FibicsXML.Fibics.StageBias.BiasType
+  Image.SamplePositioningSettings.BiasMode: FibicsXML.Fibics.StageBias.Mode
+  Image.SamplePositioningSettings.Bias: FibicsXML.Fibics.StageBias.Volts
+  Plane.PositionXUnit:
+    Source: FibicsXML.Fibics.Stage.X.units
+    SourceValue: um
+  Plane.PositionX: FibicsXML.Fibics.Stage.X.value
+  Plane.PositionYUnit:
+    Source: FibicsXML.Fibics.Stage.Y.units
+    SourceValue: um
+  Plane.PositionY:
+    Source: FibicsXML.Fibics.Stage.Y.value
+    SourceValue: -48776.7052257951
+  Plane.PositionZUnit:
+    Source: FibicsXML.Fibics.Stage.Z.units
+    SourceValue: um
+  Plane.PositionZ: FibicsXML.Fibics.Stage.Z.value
+  Plane.TiltUnit: FibicsXML.Fibics.Stage.Tilt.units
+  Plane.Tilt: FibicsXML.Fibics.Stage.Tilt.value
+  Plane.RotationUnit: FibicsXML.Fibics.Stage.Rot.units
+  Plane.Rotation: FibicsXML.Fibics.Stage.Rot.value
+  Plane.PositionMUnit: FibicsXML.Fibics.Stage.M.units
+  Plane.PositionM: FibicsXML.Fibics.Stage.M.value
+  Plane.RawStage.PositionXUnit:
+    Source: FibicsXML.Fibics.RawStage.X.units
+    SourceValue: um
+  Plane.RawStage.PositionX: FibicsXML.Fibics.RawStage.X.value
+  Plane.RawStage.PositionYUnit:
+    Source: FibicsXML.Fibics.RawStage.Y.units
+    SourceValue: um
+  Plane.RawStage.PositionY:
+    Source: FibicsXML.Fibics.RawStage.Y.value
+    SourceValue: -48778.8867137483
+  Plane.RawStage.PositionZUnit:
+    Source: FibicsXML.Fibics.RawStage.Z.units
+    SourceValue: um
+  Plane.RawStage.PositionZ: FibicsXML.Fibics.RawStage.Z.value
+  Plane.RawStage.TiltUnit: FibicsXML.Fibics.RawStage.Tilt.units
+  Plane.RawStage.Tilt: FibicsXML.Fibics.RawStage.Tilt.value
+  Plane.RawStage.RotationUnit: FibicsXML.Fibics.RawStage.Rot.units
+  Plane.RawStage.Rotation: FibicsXML.Fibics.RawStage.Rot.value
+  Plane.RawStage.PositionMUnit: FibicsXML.Fibics.RawStage.M.units
+  Plane.RawStage.PositionM: FibicsXML.Fibics.RawStage.M.value
+  FibicsXML.Fibics.BeamInfo.item[0].name: FibicsXML.Fibics.BeamInfo.item[0].name
+  FibicsXML.Fibics.BeamInfo.item[0].value: FibicsXML.Fibics.BeamInfo.item[0].value
+  FibicsXML.Fibics.BeamInfo.item[1].name: FibicsXML.Fibics.BeamInfo.item[1].name
+  FibicsXML.Fibics.BeamInfo.item[1].value: FibicsXML.Fibics.BeamInfo.item[1].value
+  FibicsXML.Fibics.BeamInfo.item[2].name: FibicsXML.Fibics.BeamInfo.item[2].name
+  FibicsXML.Fibics.BeamInfo.item[2].value: FibicsXML.Fibics.BeamInfo.item[2].value
+  FibicsXML.Fibics.BeamInfo.item[3].name: FibicsXML.Fibics.BeamInfo.item[3].name
+  FibicsXML.Fibics.BeamInfo.item[3].value: FibicsXML.Fibics.BeamInfo.item[3].value
+  FibicsXML.Fibics.BeamInfo.item[4].name: FibicsXML.Fibics.BeamInfo.item[4].name
+  FibicsXML.Fibics.BeamInfo.item[4].value: FibicsXML.Fibics.BeamInfo.item[4].value
+  FibicsXML.Fibics.BeamInfo.item[5].name: FibicsXML.Fibics.BeamInfo.item[5].name
+  FibicsXML.Fibics.BeamInfo.item[5].value: FibicsXML.Fibics.BeamInfo.item[5].value
+  FibicsXML.Fibics.DetectorInfo.item.name: FibicsXML.Fibics.DetectorInfo.item.name
+  FibicsXML.Fibics.DetectorInfo.item.value: FibicsXML.Fibics.DetectorInfo.item.value
+  FibicsXML.Fibics.ScanInfo.item.name: FibicsXML.Fibics.ScanInfo.item.name
+  FibicsXML.Fibics.ScanInfo.item.value: FibicsXML.Fibics.ScanInfo.item.value
+  Image.Corrections.Invert: FibicsXML.Fibics.ImageCorrections.Invert
+  Image.Corrections.Brightness: FibicsXML.Fibics.ImageCorrections.Brightness
+  Image.Corrections.Contrast: FibicsXML.Fibics.ImageCorrections.Contrast
+  Image.Corrections.XBrightSlope: FibicsXML.Fibics.ImageCorrections.XBrightSlope
+  Image.Corrections.YBrightSlope: FibicsXML.Fibics.ImageCorrections.YBrightSlope
+  Image.Corrections.RBrightSlope: FibicsXML.Fibics.ImageCorrections.RBrightSlope
+  Instrument.Vacuum.SystemVacuum: FibicsXML.Fibics.Microscope.SystemVacuum
+  FibicsXML.Fibics.ATLAS3D.Stack.ID: FibicsXML.Fibics.ATLAS3D.Stack.ID
+  FibicsXML.Fibics.ATLAS3D.Stack.Name: FibicsXML.Fibics.ATLAS3D.Stack.Name
+  FibicsXML.Fibics.ATLAS3D.Slice.KeyFrame: FibicsXML.Fibics.ATLAS3D.Slice.KeyFrame
+  Image.IonBeamSettings.Aperture: FibicsXML.Fibics.ATLAS3D.Slice.FIBAperture
+  FibicsXML.Fibics.ATLAS3D.Slice.ZIndex: FibicsXML.Fibics.ATLAS3D.Slice.ZIndex
+  FibicsXML.Fibics.ATLAS3D.Slice.FIBLineNo: FibicsXML.Fibics.ATLAS3D.Slice.FIBLineNo
+  FibicsXML.Fibics.ATLAS3D.Slice.EndFIBLineNo: FibicsXML.Fibics.ATLAS3D.Slice.EndFIBLineNo
+  FibicsXML.Fibics.ATLAS3D.Slice.NominalZPos: FibicsXML.Fibics.ATLAS3D.Slice.NominalZPos
+  FibicsXML.Fibics.ATLAS3D.Slice.FIBLineSpacing: FibicsXML.Fibics.ATLAS3D.Slice.FIBLineSpacing
+  FibicsXML.Fibics.ATLAS3D.Slice.ZPos: FibicsXML.Fibics.ATLAS3D.Slice.ZPos
+  FibicsXML.Fibics.ATLAS3D.Slice.FIBDriftX: FibicsXML.Fibics.ATLAS3D.Slice.FIBDriftX
+  FibicsXML.Fibics.ATLAS3D.Slice.FIBDriftY: FibicsXML.Fibics.ATLAS3D.Slice.FIBDriftY
+  FibicsXML.Fibics.ATLAS3D.Slice.FIBDriftConfidence: FibicsXML.Fibics.ATLAS3D.Slice.FIBDriftConfidence
+  FibicsXML.Fibics.ATLAS3D.Slice.FIBPreemptiveDrift: FibicsXML.Fibics.ATLAS3D.Slice.FIBPreemptiveDrift
+  FibicsXML.Fibics.ATLAS3D.Slice.FIBPreemptiveDriftRate: FibicsXML.Fibics.ATLAS3D.Slice.FIBPreemptiveDriftRate
+  FibicsXML.Fibics.ATLAS3D.Slice.SEMCorrectionX: FibicsXML.Fibics.ATLAS3D.Slice.SEMCorrectionX
+  FibicsXML.Fibics.ATLAS3D.Slice.SEMCorrectionY: FibicsXML.Fibics.ATLAS3D.Slice.SEMCorrectionY
+  FibicsXML.Fibics.ATLAS3D.Slice.MillingSoftShift: FibicsXML.Fibics.ATLAS3D.Slice.MillingSoftShift
+  FibicsXML.Fibics.ATLAS3D.Slice.ScanShiftY: FibicsXML.Fibics.ATLAS3D.Slice.ScanShiftY
+  FibicsXML.Fibics.ATLAS3D.Slice.CalculatedOffsetX: FibicsXML.Fibics.ATLAS3D.Slice.CalculatedOffsetX
+  FibicsXML.Fibics.ATLAS3D.Slice.CalculatedOffsetY: FibicsXML.Fibics.ATLAS3D.Slice.CalculatedOffsetY
+  FibicsXML.Fibics.ATLAS3D.Slice.CalculatedOffsetZ: FibicsXML.Fibics.ATLAS3D.Slice.CalculatedOffsetZ
+  FibicsXML.Fibics.ATLAS3D.Slice.DACAbsX: FibicsXML.Fibics.ATLAS3D.Slice.DACAbsX
+  FibicsXML.Fibics.ATLAS3D.Slice.DACAbsY: FibicsXML.Fibics.ATLAS3D.Slice.DACAbsY
+  FibicsXML.Fibics.ATLAS3D.Slice.IsZMeasured: FibicsXML.Fibics.ATLAS3D.Slice.IsZMeasured
+  FibicsXML.Fibics.ATLAS3D.Slice.InterpolatedZ: FibicsXML.Fibics.ATLAS3D.Slice.InterpolatedZ
+  FibicsXML.Fibics.version: FibicsXML.Fibics.version
+  Image.SamplePositioningSettings.BiasUnit:
+  - FibicsXML.Fibics.StageBias.Volts
+  GenericDetector.ID:
+  - FibicsXML.Fibics.Image.Detector
+  LightPath.GenericDetectorSettings.ID:
+  - FibicsXML.Fibics.Image.Detector
+  Image.IonBeamSettings.AccelerationVoltage.Value:
+  - FibicsXML.Fibics.ATLAS3D.Slice.FIBAperture
+  Image.IonBeamSettings.AccelerationVoltage.Unit:
+  - FibicsXML.Fibics.ATLAS3D.Slice.FIBAperture
+  Image.IonBeamSettings.Current.Value:
+  - FibicsXML.Fibics.ATLAS3D.Slice.FIBAperture
+  Image.IonBeamSettings.Current.Unit:
+  - FibicsXML.Fibics.ATLAS3D.Slice.FIBAperture
+  Image.ElectronBeamSettings.AccelerationVoltage.Value:
+  - FibicsXML.Fibics.Image.Aperture
+  Image.ElectronBeamSettings.AccelerationVoltage.Unit:
+  - FibicsXML.Fibics.Image.Aperture
+  Image.ElectronBeamSettings.Current.Value:
+  - FibicsXML.Fibics.Image.Aperture
+  Image.ElectronBeamSettings.Current.Unit:
+  - FibicsXML.Fibics.Image.Aperture

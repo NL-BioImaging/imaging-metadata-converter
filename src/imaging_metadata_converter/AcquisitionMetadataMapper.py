@@ -47,6 +47,7 @@ LEICA_STAND_CLASSES = {'1': 'InvertedMicroscopeStand', '0': 'UprightMicroscopeSt
 # a rule target's list item named by its fields: Integration[Unit=Line,Method=Average]
 ITEM_SELECTOR = re.compile(r'(?P<name>[^.\[\]]+)\[(?P<fields>\w+=[^\]]*)\]')
 ITEM_SELECTOR_PART = re.compile(r'\[\w+=[^\]]*\]')
+ITEM_INDEX_PART = re.compile(r'\[\d+\]')
 # the own block of camera software writing EXIF (Olympus SIS, as on EMSIS cameras), where EXIF's Make and Model,
 # the recording equipment, are the camera's
 CAMERA_SOFTWARE_BLOCKS = ('OlympusSIS',)
@@ -1138,8 +1139,9 @@ def select_items(result, provenance, target, origin):
 
 
 def without_selectors(target):
-    """`target` as the model path it writes to: Integration[Unit=Line].Number as Integration.Number."""
-    return ITEM_SELECTOR_PART.sub('', target)
+    """`target` as the model path it writes to: Integration[Unit=Line].Number as Integration.Number, and
+    Aperture[0].Name, the first item of a list a source names one item of, as Aperture.Name."""
+    return ITEM_INDEX_PART.sub('', ITEM_SELECTOR_PART.sub('', target))
 
 
 def leica_detectors(metadata):

@@ -3,7 +3,7 @@ name: imaging
 title: Imaging metadata model
 description: 'Microscopy imaging metadata, based on the LiMi (4DN-BINA-OME) model 2.01.1, as its JSON schemas state:
   converted from reference/LiMi_XMLSchema.xsd (schema version 02.00, namespace http://www.NamespaceTest.org/Schemas/NBO/2020-11).'
-version: 2.0.0
+version: 2.1.0
 comments:
 - 'Descriptions annotated with description_source "OME 2016-06 ome.xsd" are from the OME Data Model (Copyright (C) 2002 -
   2016 Open Microscopy Environment), licensed under CC BY 3.0: http://www.openmicroscopy.org/info/attribution'
@@ -5002,16 +5002,17 @@ classes:
           Tier: '1'
       IlluminationType:
         range: ImagingMethodList
-        description: This field describes the Light Microscopy Illumination method performed in this case. Allowable terms
-          were obtained from the Biological Imaging Methods Ontology (Fbbi; https://www.ebi.ac.uk/ols/ontologies/fbbi) Light
-          Microscopy term (http://purl.obolibrary.org/obo/FBbi_00000345).
+        description: This field describes the imaging method (light or electron microscopy) performed in this case. Allowable
+          terms were obtained from the Biological Imaging Methods Ontology (Fbbi; https://www.ebi.ac.uk/ols/ontologies/fbbi) Light
+          Microscopy term (http://purl.obolibrary.org/obo/FBbi_00000345); the electron microscopy terms are the extension's.
         required: true
         annotations:
           Tier: '1'
       IlluminationTypeTermAcession:
         range: uri
         description: This field records the Accession ID for the term used to describe the Illumination Type. A sub-classes
-          of Light Microscopy term (http://purl.obolibrary.org/obo/FBbi_00000345) is recommended.
+          of Light Microscopy term (http://purl.obolibrary.org/obo/FBbi_00000345), or of Electron Microscopy
+          (http://purl.obolibrary.org/obo/FBbi_00000256), is recommended.
         annotations:
           Tier: '1'
       ContrastMethod:
@@ -12293,6 +12294,14 @@ enums:
       Microscope Slide: {}
       Multiwell Plate: {}
       Petri Dish: {}
+      EM grid: {}
+      Slot grid: {}
+      Finder grid: {}
+      Gridded coverslip: {}
+      Section collection tape: {}
+      Silicon wafer: {}
+      ITO-coated glass: {}
+      SEM stub: {}
       Other: {}
     description: This field describes the type of Specimen Holder this Stage Insert is designed to hold.
     annotations:
@@ -12967,6 +12976,9 @@ enums:
       PhotoAblation: {}
       Single Molecule Imaging (SMI): {}
       TimeLapse: {}
+      Correlative Light and Electron Microscopy (CLEM): {}
+      Ultrastructure: {}
+      Connectomics: {}
       Other: {}
     description: This field records a term used the general purpose of the imaging experiment performed in this case.
     annotations:
@@ -13014,6 +13026,20 @@ enums:
       Widefield_Fluorescence_FRET (Förster Resonance Energy Transfer): {}
       Widefield_Fluorescence_SPIM (Selective or Single Plane Illumination Microscopy): {}
       Widefield_Fluorescence_TIRF (Total Internal Reflection Fluorescence): {}
+      Electron microscopy_SEM (Scanning Electron Microscopy): {}
+      Electron microscopy_TEM (Transmission Electron Microscopy): {}
+      Electron microscopy_STEM (Scanning Transmission Electron Microscopy): {}
+      Electron microscopy_STEM-in-SEM: {}
+      Electron microscopy_Multibeam SEM (mSEM): {}
+      Electron microscopy_Electron tomography (ET): {}
+      Electron microscopy_Cryo-electron tomography (cryo-ET): {}
+      Electron microscopy_EDS (Energy-Dispersive X-ray Spectroscopy): {}
+      Electron microscopy_EELS (Electron Energy Loss Spectroscopy): {}
+      Volume EM_SBF-SEM (Serial Block-Face SEM): {}
+      Volume EM_FIB-SEM (Focused Ion Beam SEM): {}
+      Volume EM_Array tomography (AT): {}
+      Volume EM_ssTEM (Serial Section TEM): {}
+      Volume EM_ssET (Serial Section Electron Tomography): {}
       Other: {}
     description: The method of illumination used to capture the channel.
     annotations:
@@ -13062,6 +13088,14 @@ enums:
       Sudan Black and osmium: {}
       Toluidine blue: {}
       van Gieson: {}
+      En bloc heavy-metal staining: {}
+      rOTO (reduced Osmium-Thiocarbohydrazide-Osmium): {}
+      Osmium tetroxide: {}
+      Uranyl acetate: {}
+      Lanthanide salts: {}
+      Lead citrate: {}
+      Lead aspartate (Walton's): {}
+      Tannic acid: {}
       Other: {}
     description: This field records a term that describes the general category of Histochemistry staining used in this case.
     annotations:
@@ -13107,6 +13141,9 @@ enums:
       Glycerol based: {}
       Growth medium: {}
       Impregnating resin: {}
+      Epoxy resin: {}
+      Acrylic resin: {}
+      Vitreous ice: {}
       Other: {}
     description: This field records the general category to which this Mounting Medium belongs.
     annotations:
