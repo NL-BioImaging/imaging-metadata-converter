@@ -22,7 +22,7 @@ SCRIPTS_DIR = os.path.join(REPO_ROOT, 'scripts')
 if SCRIPTS_DIR not in sys.path:
     sys.path.insert(0, SCRIPTS_DIR)
 
-from dataset_exporter import TARGET_DIR as EXPORT_DIR, DatasetExporter, read_dataset
+from dataset_exporter import TARGET_DIR as EXPORT_DIR, default_exporter, read_dataset
 from imaging_metadata_converter import SOURCE_MAP_KEY, AcquisitionMetadataMapper
 
 
@@ -213,7 +213,7 @@ class DatasetNoDataLossTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.mapper = AcquisitionMetadataMapper()
-        cls.exporter = DatasetExporter()
+        cls.exporter = default_exporter()
         cls.source_files = sorted(glob.glob(os.path.join(EXAMPLES_DIR, '*.json')))
 
     def test_missing_from_dataset_accepts_equal_copies_only(self):

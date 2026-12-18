@@ -328,9 +328,9 @@ def analyse(dataset, metadata=None, context=None, name=''):
 
 def analyse_metadata(metadata, name='', context=None):
     """analyse() of a source `metadata` dict, converted and exported in memory as dataset_exporter.py would."""
-    from dataset_exporter import DatasetExporter
+    from dataset_exporter import default_exporter
     context = context or FitContext()
-    dataset = DatasetExporter().export(context.mapper.convert_metadata(metadata), name or 'source', '0' * 64)
+    dataset = default_exporter().export(context.mapper.convert_metadata(metadata), name or 'source', '0' * 64)
     return analyse(dataset, metadata, context, name)
 
 

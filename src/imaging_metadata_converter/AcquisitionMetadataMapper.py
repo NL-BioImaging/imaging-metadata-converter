@@ -785,11 +785,13 @@ class AcquisitionMetadataMapper:
         cameras = {}
         for info, info_path in infos:
             for camera, camera_path in _items(value_at_path(info, LEICA_CAMERAS), f'{info_path}.{LEICA_CAMERAS}'):
-                cameras.setdefault(camera.get('FullCameraName'), camera_path)
+                name = camera.get('FullCameraName') if isinstance(camera, dict) else None
+                if isinstance(name, str):
+                    cameras.setdefault(name, camera_path)
         taken = {str(record.get('ID')) for detector_class in self._detector_settings
                  for record, _ in _items(result.get(detector_class), detector_class)}
         for name, camera_path in cameras.items():
-            parts = LEICA_CAMERA_NAME.fullmatch(name) if isinstance(name, str) else None
+            parts = LEICA_CAMERA_NAME.fullmatch(name)
             if parts is not None and isinstance(result.get('GenericDetector', []), list):
                 record = f"GenericDetector[{len(result.get('GenericDetector', []))}]"
                 detector_id = next(f'Detector:{number}' for number in range(len(taken) + 1)
@@ -1327,8 +1329,12 @@ def parse_combination(text, date_format, item=None, pattern=None):
     if date_format == 'filetime':
         # Leica writes the count as digits, DM as a float ("1.3126185892382254e+17", exact to some 10 us)
         number = _number(text)
-        steps = int(number) if number is not None else 0
-        return (FILETIME_EPOCH + timedelta(microseconds=steps // 10)).isoformat() if steps > 0 else None
+        steps = int(number) if number is not None and math.isfinite(number) else 0
+        try:
+            return (FILETIME_EPOCH + timedelta(microseconds=steps // 10)).isoformat() if steps > 0 else None
+        except OverflowError:
+            # a count past the year 9999
+            return None
     if date_format == 'pattern':
         match = re.search(pattern, text)
         number = _number(match.group(1)) if match else None
@@ -1349,7 +1355,11 @@ def parse_combination(text, date_format, item=None, pattern=None):
         return _number(match.group(1)) if match else None
     if date_format == 'unix':
         seconds = int(text) if text.strip().isdigit() else 0
-        return datetime.fromtimestamp(seconds, tz=timezone.utc).isoformat() if seconds > 0 else None
+        try:
+            return datetime.fromtimestamp(seconds, tz=timezone.utc).isoformat() if seconds > 0 else None
+        except (OverflowError, OSError, ValueError):
+            # a time past what the platform's clock functions take, or the year 9999
+            return None
     try:
         return datetime.strptime(text, date_format).isoformat()
     except ValueError:

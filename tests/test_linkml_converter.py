@@ -1,3 +1,4 @@
+import glob
 import json
 import os
 import sys
@@ -231,7 +232,10 @@ class MasterModelTest(unittest.TestCase):
             cls.model = yaml.safe_load(file)
 
     def test_valid_against_the_linkml_metamodel(self):
-        self.assertEqual([problem.message for problem in Linter.validate_schema(MODEL_FILE)], [])
+        # each file: the linter reads only the file it is given, not the ones it imports (the extension, edited by hand)
+        for model_file in sorted(glob.glob(os.path.join(os.path.dirname(MODEL_FILE), '*.yaml'))):
+            with self.subTest(model=os.path.basename(model_file)):
+                self.assertEqual([problem.message for problem in Linter.validate_schema(model_file)], [])
 
     def test_keeps_everything_converted_from_the_xsd(self):
         # The model is edited by hand; an edit may add to it but must not lose what the XSD defines.

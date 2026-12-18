@@ -10,6 +10,8 @@ import yaml
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PROFILE_FILE = os.path.join(REPO_ROOT, 'profile', 'imaging.metaseed.yaml')
 EXPORT_DIR = os.path.join(REPO_ROOT, 'export')
+# copies of released profiles, named imaging-<version>.metaseed.yaml
+BASELINE_DIR = os.path.join(REPO_ROOT, 'profile', 'baseline')
 
 try:
     from metaseed.validators import validate as metaseed_validate
@@ -75,6 +77,35 @@ class MetaseedValidationTest(unittest.TestCase):
         dataset['Instrument'][0]['Manufacturer'] = 42
         errors = metaseed_validate(dataset, 'OME', self.version, self.name)
         self.assertTrue([error for error in errors if error.rule != REQUIRED_RULE])
+
+
+def version_parts(version):
+    return tuple(int(part) for part in version.split('.'))
+
+
+@unittest.skipIf(metaseed_validate is None, 'metaseed is not installed')
+class ProfileCompatibilityTest(unittest.TestCase):
+    """The profile changes from the latest released one (profile/baseline) only as its version says: a change that
+    can invalidate data valid before needs a new major version, any other change to the data a new minor one."""
+
+    @staticmethod
+    def read_profile(filename):
+        from metaseed.specs.schema import ProfileSpec
+        with open(filename, encoding='utf-8') as file:
+            return ProfileSpec.model_validate(yaml.load(file, Loader=getattr(yaml, 'CSafeLoader', yaml.SafeLoader)))
+
+    def test_the_version_is_bumped_as_the_changes_require(self):
+        from metaseed.specs.compare import compare_specs
+        baselines = glob.glob(os.path.join(BASELINE_DIR, 'imaging-*.metaseed.yaml'))
+        self.assertTrue(baselines)
+        baseline = max(baselines, key=lambda path: version_parts(os.path.basename(path).split('-')[1].rsplit('.', 2)[0]))
+        comparison = compare_specs(self.read_profile(baseline), self.read_profile(PROFILE_FILE))
+        old, new = version_parts(comparison.old_version), version_parts(comparison.new_version)
+        changes = '\n'.join(f'{change.compatibility.value}: {change.message}' for change in comparison.changes)
+        if comparison.required_bump == 'major':
+            self.assertGreater(new[0], old[0], f'breaking changes need a new major version:\n{changes}')
+        if comparison.required_bump == 'minor':
+            self.assertGreater(new[:2], old[:2], f'changes to the data need a new minor version:\n{changes}')
 
 
 if __name__ == '__main__':

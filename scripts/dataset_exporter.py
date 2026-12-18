@@ -13,6 +13,7 @@ source key is kept too.
 import argparse
 import collections
 import datetime
+import functools
 import hashlib
 import json
 import math
@@ -25,6 +26,9 @@ import yaml
 from imaging_metadata_converter.AcquisitionMetadataMapper import SOURCE_MAP_KEY, AcquisitionMetadataMapper, leaf_suffixes
 from imaging_metadata_converter.ModelPaths import DEFAULT_MODEL_FILE, ModelPaths
 from metaseed_generator import DEFAULT_PROFILE_FILE, ROOT
+
+# libyaml's loader where installed: Python's own takes about a second for the profile, seconds for the larger exports
+YAML_LOADER = getattr(yaml, 'CSafeLoader', yaml.SafeLoader)
 
 SOURCE_DIR = ROOT / 'examples'
 TARGET_DIR = ROOT / 'export'
@@ -46,7 +50,7 @@ def file_checksum(filename):
 class DatasetExporter:
     def __init__(self, profile_filename=DEFAULT_PROFILE_FILE, model_filename=DEFAULT_MODEL_FILE):
         with open(profile_filename, encoding='utf-8') as file:
-            profile = yaml.safe_load(file)
+            profile = yaml.load(file, Loader=YAML_LOADER)
         self.entities = {name: {field['name']: field for field in entity['fields']}
                          for name, entity in profile['entities'].items()}
         self.paths = self._shortest_paths()
@@ -300,10 +304,16 @@ def _parses(parse, text):
 
 
 def read_dataset(filename):
-    """A dataset YAML file export_file() wrote, read with libyaml's loader where installed: Python's own takes
-    seconds for the larger exports."""
+    """A dataset YAML file export_file() wrote."""
     with open(filename, encoding='utf-8') as file:
-        return yaml.load(file, Loader=getattr(yaml, 'CSafeLoader', yaml.SafeLoader))
+        return yaml.load(file, Loader=YAML_LOADER)
+
+
+@functools.cache
+def default_exporter():
+    """The DatasetExporter of the generated profile and the packaged model, made once: reading them takes most of a
+    second, and exporting leaves the exporter as it was."""
+    return DatasetExporter()
 
 
 def export_file(source_file, output_file, mapper, exporter):

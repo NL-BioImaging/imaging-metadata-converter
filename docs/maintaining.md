@@ -14,6 +14,7 @@ need nothing beyond the package's own dependencies (some of their tests need
 | `src/imaging_metadata_converter/models/model_index.json` | What the mapper uses of the model, generated (`scripts/model_index.py`), so mapping needs no LinkML |
 | `src/imaging_metadata_converter/mappings/mappings.json`, `combinations.json` | The mapping rules |
 | `profile/imaging.metaseed.yaml` | The metaseed profile `imaging` 2.3, generated (`scripts/metaseed_generator.py`); 1.1 is published on the metaseed Hub |
+| `profile/baseline/` | Copies of released profiles, which the profile's version is checked against |
 | `export/` | One metaseed dataset per example, generated (`scripts/dataset_exporter.py`) |
 | `reference/LiMi_XMLSchema.xsd` | The LiMi XSD the model was converted from (unchanged) |
 | `reference/ome-2016-06.xsd` | The OME 2016-06 schema, source of descriptions LiMi leaves out |
@@ -90,6 +91,10 @@ After a change to the model: regenerate the profile, compare it with the last
 published version using metaseed's own compatibility check
 (`metaseed.specs.compare.compare_specs(old, new)`, the check behind the Hub's
 "Breaking changes"), bump the version it asks for, and publish.
+`tests/test_metaseed_validation.py` makes the same comparison with the latest
+copy in `profile/baseline/` (`imaging-<version>.metaseed.yaml`): a breaking
+change needs a new major version, any other change to the data a new minor
+one. When a version is released, add a copy of its profile there.
 
 - 0.1 to 0.2: no breaking change. 0.2 added the LiMi tiers (458 fields no
   longer required through them).
@@ -156,7 +161,9 @@ nested form: `MetaseedClient(...)._facade.load_nested(document)`, then
 
 **The model**
 
-- Valid against the LinkML metamodel; `linkml lint` reports only naming style
+- Every model file valid against the LinkML metamodel, each on its own (the
+  linter does not follow imports, so the extension, units and provenance files
+  are checked themselves); `linkml lint` reports only naming style
   (LiMi's PascalCase names are kept on purpose) and missing descriptions.
 - Instance tests with the LinkML validator: an Instrument with a Laser and a
   Filament in one light-source list validates; a Laser with role Transmitted
@@ -170,6 +177,8 @@ nested form: `MetaseedClient(...)._facade.load_nested(document)`, then
 
 - metaseed `spec validate`: valid, no problems, no warnings, locally and on
   the Hub.
+- Its version is bumped as the changes since the latest baseline require (see
+  Publishing a new version).
 - Every concrete class is reachable from `OME` (except `LightSensor`), the
   entities are in containment order, and the committed profile is what the
   model generates.
@@ -189,6 +198,12 @@ nested form: `MetaseedClient(...)._facade.load_nested(document)`, then
   in the exported dataset as a typed field or a Property, both in memory and
   in the files in `export/` (which the export check holds to be what
   exporting writes today).
+- Robust to metadata unlike the examples: each example with its values
+  swapped for odd ones (null, empty, `n/a`, `NaN`, numbers out of range, text
+  where a number is expected) and with its lists cut short, as a file from an
+  unknown instrument or software version may hold them, and a few unusual
+  shapes (keys with dots, brackets or stars, deep nesting), converts and
+  exports without error and loses nothing.
 
 ## Reproducing
 

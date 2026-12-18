@@ -13,10 +13,9 @@ if SCRIPTS_DIR not in sys.path:
 
 
 from dataset_exporter import (PROVENANCE_ENTITIES, SOURCE_DIR as SOURCES_DIR, TARGET_DIR as EXPORT_DIR,
-                              DatasetExporter, export_file, fits, read_dataset)
+                              default_exporter, export_file, fits, read_dataset)
 from imaging_metadata_converter import AcquisitionMetadataMapper
 from imaging_metadata_converter.ModelPaths import ModelPaths
-from metaseed_generator import DEFAULT_PROFILE_FILE as PROFILE_FILE
 
 
 def read_json(filename):
@@ -81,7 +80,7 @@ class FitsTest(unittest.TestCase):
 class DatasetExporterTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.exporter = DatasetExporter(PROFILE_FILE)
+        cls.exporter = default_exporter()
 
     def export(self, converted):
         return self.exporter.export(converted, 'source.json', CHECKSUM)
@@ -236,7 +235,7 @@ class ExportFolderTest(unittest.TestCase):
 
     def test_export_is_up_to_date(self):
         mapper = AcquisitionMetadataMapper()
-        exporter = DatasetExporter(PROFILE_FILE)
+        exporter = default_exporter()
         with tempfile.TemporaryDirectory() as directory:
             for source_file in sorted(glob.glob(os.path.join(SOURCES_DIR, '*.json'))):
                 name = os.path.splitext(os.path.basename(source_file))[0] + '.yaml'
