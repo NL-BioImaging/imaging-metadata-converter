@@ -187,7 +187,8 @@ nested form: `MetaseedClient(...)._facade.load_nested(document)`, then
   exporter.
 - No data lost: every value of every example is found again, with its type,
   in the exported dataset as a typed field or a Property, both in memory and
-  after writing.
+  in the files in `export/` (which the export check holds to be what
+  exporting writes today).
 
 ## Reproducing
 

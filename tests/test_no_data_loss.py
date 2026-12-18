@@ -7,14 +7,13 @@ the SourceMap records for it, so both the value and its original key path
 are recoverable from the output alone, or a value derived from it names it
 (combinations.json: a date from its date and time parts holds them, so they
 go). Nulls and empty dicts and lists count as leaves. The same holds for the metaseed dataset scripts/dataset_exporter.py
-makes of the output.
+makes of the output, in memory and as written to export/.
 """
 
 import glob
 import json
 import os
 import sys
-import tempfile
 import unittest
 
 
@@ -23,7 +22,7 @@ SCRIPTS_DIR = os.path.join(REPO_ROOT, 'scripts')
 if SCRIPTS_DIR not in sys.path:
     sys.path.insert(0, SCRIPTS_DIR)
 
-from dataset_exporter import DatasetExporter, export_file, read_dataset
+from dataset_exporter import TARGET_DIR as EXPORT_DIR, DatasetExporter, read_dataset
 from imaging_metadata_converter import SOURCE_MAP_KEY, AcquisitionMetadataMapper
 
 
@@ -248,14 +247,13 @@ class DatasetNoDataLossTest(unittest.TestCase):
                 self.assertEqual(problems, [], '\n'.join(problems))
 
     def test_written_dataset_keeps_every_value_and_key(self):
-        with tempfile.TemporaryDirectory() as directory:
-            for source_file in self.source_files:
-                with self.subTest(source=os.path.basename(source_file)):
-                    source = read_json(source_file)
-                    output_file = os.path.join(directory, os.path.basename(source_file) + '.yaml')
-                    export_file(source_file, output_file, self.mapper, self.exporter)
-                    problems = missing_from_dataset(source, read_dataset(output_file))
-                    self.assertEqual(problems, [], '\n'.join(problems))
+        # the committed exports, which ExportFolderTest holds to be what exporting writes today
+        for source_file in self.source_files:
+            with self.subTest(source=os.path.basename(source_file)):
+                name = os.path.splitext(os.path.basename(source_file))[0]
+                dataset = read_dataset(os.path.join(EXPORT_DIR, f'{name}.yaml'))
+                problems = missing_from_dataset(read_json(source_file), dataset)
+                self.assertEqual(problems, [], '\n'.join(problems))
 
 
 if __name__ == '__main__':
