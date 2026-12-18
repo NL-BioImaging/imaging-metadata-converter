@@ -693,7 +693,6 @@ CZ_SEM:
   - WD
   ap_mag:
   - Mag
-  - 500
   - X
   ap_mag_comp_ampl:
   - Mag Comp. Amplitude
@@ -721,8 +720,6 @@ CZ_SEM:
   - 100
   ap_frame_time:
   - Cycle Time
-  - 1.5
-  - Mins
   ap_line_time:
   - Line Time
   ap_fcf_tilt:
@@ -2228,6 +2225,8 @@ Image:
         Unit: µm
   BeamScanSettings:
     Rotation: 0.0
+    FrameTime: 1.5
+    FrameTimeUnit: min
     LineTime: 115.86
     LineTimeUnit: ms
     Integration:
@@ -2297,6 +2296,8 @@ Instrument:
     GunVacuum: 1.36e-06
     SystemVacuum: 0.00332
     SampleVacuum: 0.0
+Objective:
+  Magnification: 500
 LightPath:
   GenericDetectorSettings:
     Brightness: 38.9
@@ -2799,9 +2800,9 @@ SourceMap:
   Image.ElectronBeamSettings.WorkingDistance.Value: CZ_SEM.ap_wd[1]
   Image.ElectronBeamSettings.WorkingDistance.Unit: CZ_SEM.ap_wd[2]
   CZ_SEM.ap_wd[0]: CZ_SEM.ap_wd[0]
+  Objective.Magnification: CZ_SEM.ap_mag[1]
   CZ_SEM.ap_mag[0]: CZ_SEM.ap_mag[0]
-  CZ_SEM.ap_mag[1]: CZ_SEM.ap_mag[1]
-  CZ_SEM.ap_mag[2]: CZ_SEM.ap_mag[2]
+  CZ_SEM.ap_mag[1]: CZ_SEM.ap_mag[2]
   CZ_SEM.ap_mag_comp_ampl[0]: CZ_SEM.ap_mag_comp_ampl[0]
   CZ_SEM.ap_mag_comp_ampl[1]: CZ_SEM.ap_mag_comp_ampl[1]
   CZ_SEM.ap_mag_comp_ampl[2]: CZ_SEM.ap_mag_comp_ampl[2]
@@ -2822,9 +2823,11 @@ SourceMap:
   CZ_SEM.ap_iprobe[0]: CZ_SEM.ap_iprobe[0]
   CZ_SEM.ap_emissionzoom[0]: CZ_SEM.ap_emissionzoom[0]
   CZ_SEM.ap_emissionzoom[1]: CZ_SEM.ap_emissionzoom[1]
+  Image.BeamScanSettings.FrameTime: CZ_SEM.ap_frame_time[1]
+  Image.BeamScanSettings.FrameTimeUnit:
+    Source: CZ_SEM.ap_frame_time[2]
+    SourceValue: Mins
   CZ_SEM.ap_frame_time[0]: CZ_SEM.ap_frame_time[0]
-  CZ_SEM.ap_frame_time[1]: CZ_SEM.ap_frame_time[1]
-  CZ_SEM.ap_frame_time[2]: CZ_SEM.ap_frame_time[2]
   Image.BeamScanSettings.LineTime: CZ_SEM.ap_line_time[1]
   Image.BeamScanSettings.LineTimeUnit: CZ_SEM.ap_line_time[2]
   CZ_SEM.ap_line_time[0]: CZ_SEM.ap_line_time[0]

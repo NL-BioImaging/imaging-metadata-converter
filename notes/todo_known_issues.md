@@ -477,6 +477,9 @@ Gatan 3View DM4; RosettaSciIO's Zeiss Merlin left out, GPL-3.0) and the user's Z
   pixel size, field of view, scan rotation, dwell and line time, the four integration counts, the stage as RawStage
   (its own readout: no axis orientation claimed), detector, brightness, contrast, user name, the date, the version's
   numeric part and SmartSEM as the default software name. Angles state deg: ZEISS writes the unit as a degree sign.
+- ZEISS's Cycle Time as FrameTime (user, 2026-12-18): one frame's time, its lines times the line time in both
+  examples; Secs and Mins are now spellings of s and min. ZEISS's Mag and Gatan's Indicated Magnification as
+  Objective.Magnification, as the Talos's STEM magnification.
 - Gatan DM's core values: the pixel size from ImageData.Calibrations.Dimension[0] and [1] (an index rule on a list of
   records, new), size, voltage, working distance, probe current, aperture size, field of view, dwell (DigiScan's
   Sample Time, us), rotation, detector, and the date from DataBar's Acquisition Time (OS), a Windows FILETIME (written
@@ -545,7 +548,7 @@ Open:
       voltage is -5 kV (it writes the gun's sign); Cikteq's Beam.RealAbsCurrent is -64.38 with no unit, its
       Beam.BeamType a code ("1"); empty xT values (EmissionCurrent '') export as an empty object.
 - [ ] Not read: HEU-MatCHMaker's Hitachi and JEOL examples keep their metadata in a .txt beside the image.
-- [ ] ZEISS left unmapped: Cycle Time (units Secs, Mins, no model spelling), Mag (X), Fil I, Beam Current (uA, the
+- [ ] ZEISS left unmapped: Fil I, Beam Current (uA, the
       gun's?), Serial No. ("Sigma 300-06-05", model and serial in one, as Fibics' Image.Machine). Gatan's chamber
       pressure is in Torr, and the Vacuum fields have no unit beside them, so it is left unmapped.
 - Not mapped, meaning unclear (criteria 4): xT's Specimen.SpecimenCurrent (one vendor), Fibics Image.Machine

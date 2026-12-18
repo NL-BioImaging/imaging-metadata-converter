@@ -78,7 +78,6 @@ ImageTags:
     HT Extrapolated: false
     Illumination Mode: SEM
     Imaging Mode: IMAGING
-    Indicated Magnification: 3115.832275390625
     Magnification Interpolated: false
     Name: Zeiss SEM COM
     Operation Mode: SCANNING
@@ -380,6 +379,8 @@ Image:
 Plane:
   PixelDwellTime: 6.0
   PixelDwellTimeUnit: µs
+Objective:
+  Magnification: 3115.832275390625
 GenericDetector:
   Name: 3VBSED
 Name: 3VBSED_roi_00_slice_0000
@@ -465,8 +466,7 @@ SourceMap:
   ImageTags.Microscope Info.Illumination Mode: ImageTags.Microscope Info.Illumination
     Mode
   ImageTags.Microscope Info.Imaging Mode: ImageTags.Microscope Info.Imaging Mode
-  ImageTags.Microscope Info.Indicated Magnification: ImageTags.Microscope Info.Indicated
-    Magnification
+  Objective.Magnification: ImageTags.Microscope Info.Indicated Magnification
   ImageTags.Microscope Info.Magnification Interpolated: ImageTags.Microscope Info.Magnification
     Interpolated
   ImageTags.Microscope Info.Name: ImageTags.Microscope Info.Name

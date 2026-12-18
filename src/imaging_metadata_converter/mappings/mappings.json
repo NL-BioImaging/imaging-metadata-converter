@@ -468,6 +468,9 @@
     "dp_dwell_time[2]": "Plane.PixelDwellTimeUnit",
     "ap_line_time[1]": "Image.BeamScanSettings.LineTime",
     "ap_line_time[2]": "Image.BeamScanSettings.LineTimeUnit",
+    "ap_frame_time[1]": "Image.BeamScanSettings.FrameTime",
+    "ap_frame_time[2]": "Image.BeamScanSettings.FrameTimeUnit",
+    "ap_mag[1]": "Objective.Magnification",
     "ap_frame_average_count[1]": {
         "target": "Image.BeamScanSettings.Integration[Unit=Frame,Method=Average].Number",
         "minimum": 1
@@ -510,6 +513,7 @@
     "ImageData.Calibrations.Dimension[0].Units": "Pixels.PhysicalSizeXUnit",
     "ImageData.Calibrations.Dimension[1].Scale": "Pixels.PhysicalSizeY",
     "ImageData.Calibrations.Dimension[1].Units": "Pixels.PhysicalSizeYUnit",
+    "ImageTags.Microscope Info.Indicated Magnification": "Objective.Magnification",
     "ImageTags.Microscope Info.Voltage": {
         "target": "Image.ElectronBeamSettings.AccelerationVoltage.Value",
         "unit": "V"

@@ -878,7 +878,6 @@ CZ_SEM:
   - nm
   ap_mag:
   - Mag
-  - 100
   - X
   ap_line_time:
   - Line Time
@@ -2505,8 +2504,6 @@ CZ_SEM:
   - ns
   ap_frame_time:
   - Cycle Time
-  - 20.3
-  - Secs
   ap_fib_gun_pressure:
   - FIB Gun Pressure
   - 0.0
@@ -2922,6 +2919,8 @@ Image:
       X:
         Value: 2.74
         Unit: mm
+    FrameTime: 20.3
+    FrameTimeUnit: s
     RotationUnit: deg
   ElectronBeamSettings:
     Stigmator:
@@ -2940,6 +2939,8 @@ Image:
       Value: 3.0
       Unit: kV
   AcquisitionDate: '2026-06-04T11:15:28'
+Objective:
+  Magnification: 100
 Pixels:
   PhysicalSizeX: 1.338
   PhysicalSizeY: 1.338
@@ -3558,9 +3559,9 @@ SourceMap:
   CZ_SEM.ap_fib_shift_correction_y[0]: CZ_SEM.ap_fib_shift_correction_y[0]
   CZ_SEM.ap_fib_shift_correction_y[1]: CZ_SEM.ap_fib_shift_correction_y[1]
   CZ_SEM.ap_fib_shift_correction_y[2]: CZ_SEM.ap_fib_shift_correction_y[2]
+  Objective.Magnification: CZ_SEM.ap_mag[1]
   CZ_SEM.ap_mag[0]: CZ_SEM.ap_mag[0]
-  CZ_SEM.ap_mag[1]: CZ_SEM.ap_mag[1]
-  CZ_SEM.ap_mag[2]: CZ_SEM.ap_mag[2]
+  CZ_SEM.ap_mag[1]: CZ_SEM.ap_mag[2]
   Image.BeamScanSettings.LineTime: CZ_SEM.ap_line_time[1]
   Image.BeamScanSettings.LineTimeUnit: CZ_SEM.ap_line_time[2]
   CZ_SEM.ap_line_time[0]: CZ_SEM.ap_line_time[0]
@@ -4780,9 +4781,11 @@ SourceMap:
   CZ_SEM.ap_hsync_delay[0]: CZ_SEM.ap_hsync_delay[0]
   CZ_SEM.ap_hsync_delay[1]: CZ_SEM.ap_hsync_delay[1]
   CZ_SEM.ap_hsync_delay[2]: CZ_SEM.ap_hsync_delay[2]
+  Image.BeamScanSettings.FrameTime: CZ_SEM.ap_frame_time[1]
+  Image.BeamScanSettings.FrameTimeUnit:
+    Source: CZ_SEM.ap_frame_time[2]
+    SourceValue: Secs
   CZ_SEM.ap_frame_time[0]: CZ_SEM.ap_frame_time[0]
-  CZ_SEM.ap_frame_time[1]: CZ_SEM.ap_frame_time[1]
-  CZ_SEM.ap_frame_time[2]: CZ_SEM.ap_frame_time[2]
   CZ_SEM.ap_fib_gun_pressure[0]: CZ_SEM.ap_fib_gun_pressure[0]
   CZ_SEM.ap_fib_gun_pressure[1]: CZ_SEM.ap_fib_gun_pressure[1]
   CZ_SEM.ap_fib_gun_pressure[2]: CZ_SEM.ap_fib_gun_pressure[2]

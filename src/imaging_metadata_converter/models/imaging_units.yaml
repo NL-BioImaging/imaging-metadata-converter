@@ -1620,6 +1620,8 @@ enums:
         aliases:
         - second
         - seconds
+        - secs
+        - Secs
         annotations:
           xsdfu_name: second
           xsdfu_plural: seconds
@@ -1731,6 +1733,8 @@ enums:
         aliases:
         - minute
         - minutes
+        - mins
+        - Mins
         annotations:
           xsdfu_name: minute
           xsdfu_plural: minutes
