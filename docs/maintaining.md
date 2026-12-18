@@ -13,7 +13,7 @@ need nothing beyond the package's own dependencies (some of their tests need
 | `src/imaging_metadata_converter/models/imaging.yaml` | The master model, edited by hand, and its three imports (see [The model](model.md)) |
 | `src/imaging_metadata_converter/models/model_index.json` | What the mapper uses of the model, generated (`scripts/model_index.py`), so mapping needs no LinkML |
 | `src/imaging_metadata_converter/mappings/mappings.json`, `combinations.json` | The mapping rules |
-| `profile/imaging.metaseed.yaml` | The metaseed profile `imaging` 2.2, generated (`scripts/metaseed_generator.py`); 1.1 is published on the metaseed Hub |
+| `profile/imaging.metaseed.yaml` | The metaseed profile `imaging` 2.3, generated (`scripts/metaseed_generator.py`); 1.1 is published on the metaseed Hub |
 | `export/` | One metaseed dataset per example, generated (`scripts/dataset_exporter.py`) |
 | `reference/LiMi_XMLSchema.xsd` | The LiMi XSD the model was converted from (unchanged) |
 | `reference/ome-2016-06.xsd` | The OME 2016-06 schema, source of descriptions LiMi leaves out |
@@ -123,6 +123,8 @@ published version using metaseed's own compatibility check
   measured and planned depth in a volume-EM stack; `Vacuum.ChargeCompensation`
   (`Enabled`, `Type`, `Pressure`, `GasInjectionChannel`); descriptions for
   `ElectronBeamSettings.SpotSize` and `SpotIndex`.
+- 2.2 to 2.3: no breaking change. `ElectronBeamSettings.FilamentCurrent`, the
+  current heating the electron source's filament or emitter.
 
 ## From examples to metaseed datasets
 
@@ -204,4 +206,4 @@ The tests of the XSD conversion need `linkml`, and the dataset validation
 
 With the metaseed CLI: `metaseed spec import <draft> profile/imaging.metaseed.yaml`,
 `metaseed spec validate <draft>`, `metaseed spec save <draft>`, then
-`metaseed validate export/<name>.yaml -p imaging -v 2.2 -e OME`.
+`metaseed validate export/<name>.yaml -p imaging -v 2.3 -e OME`.

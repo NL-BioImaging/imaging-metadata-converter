@@ -187,58 +187,70 @@ Image:
       Field: Image[0].ElectronBeamSettings.Current.Unit
       Source: CZ_SEM.ap_iprobe[2]
     - ID: SourceMapping:53
+      Field: Image[0].ElectronBeamSettings.EmissionCurrent.Value
+      Source: CZ_SEM.ap_extcurrent[1]
+    - ID: SourceMapping:54
+      Field: Image[0].ElectronBeamSettings.EmissionCurrent.Unit
+      Source: CZ_SEM.ap_extcurrent[2]
+    - ID: SourceMapping:55
       Field: Image[0].ElectronBeamSettings.WorkingDistance.Value
       Source: CZ_SEM.ap_wd[1]
-    - ID: SourceMapping:54
+    - ID: SourceMapping:56
       Field: Image[0].ElectronBeamSettings.WorkingDistance.Unit
       Source: CZ_SEM.ap_wd[2]
-    - ID: SourceMapping:55
+    - ID: SourceMapping:57
+      Field: Image[0].ElectronBeamSettings.FilamentCurrent.Value
+      Source: CZ_SEM.ap_actualcurrent[1]
+    - ID: SourceMapping:58
+      Field: Image[0].ElectronBeamSettings.FilamentCurrent.Unit
+      Source: CZ_SEM.ap_actualcurrent[2]
+    - ID: SourceMapping:59
       Field: Image[0].ElectronBeamSettings.AccelerationVoltage.Value
       Source: CZ_SEM.ap_actualkv[1]
-    - ID: SourceMapping:56
+    - ID: SourceMapping:60
       Field: Image[0].ElectronBeamSettings.AccelerationVoltage.Unit
       Source: CZ_SEM.ap_actualkv[2]
-    - ID: SourceMapping:57
+    - ID: SourceMapping:61
       Field: Image[0].AcquisitionDate
       Source: CZ_SEM.ap_date[1] + CZ_SEM.ap_time[1]
       DerivedFrom:
       - CZ_SEM.ap_date[1]
       - CZ_SEM.ap_time[1]
-    - ID: SourceMapping:58
+    - ID: SourceMapping:62
       Field: Instrument[0].Objective[0].Magnification
       Source: CZ_SEM.ap_mag[1]
-    - ID: SourceMapping:59
+    - ID: SourceMapping:63
       Field: Image[0].Pixels.PhysicalSizeX
       Source: CZ_SEM.ap_image_pixel_size[1]
-    - ID: SourceMapping:60
+    - ID: SourceMapping:64
       Field: Image[0].Pixels.PhysicalSizeY
       Source: CZ_SEM.ap_image_pixel_size[1]
-    - ID: SourceMapping:61
+    - ID: SourceMapping:65
       Field: Image[0].Pixels.PhysicalSizeXUnit
       Source: CZ_SEM.ap_image_pixel_size[2]
-    - ID: SourceMapping:62
+    - ID: SourceMapping:66
       Field: Image[0].Pixels.PhysicalSizeYUnit
       Source: CZ_SEM.ap_image_pixel_size[2]
-    - ID: SourceMapping:63
+    - ID: SourceMapping:67
       Field: Image[0].Pixels.Channel[0].LightPath.GenericDetectorSettings[0].Brightness
       Source: CZ_SEM.ap_brightness[1]
-    - ID: SourceMapping:64
+    - ID: SourceMapping:68
       Field: Image[0].Pixels.Channel[0].LightPath.GenericDetectorSettings[0].Contrast
       Source: CZ_SEM.ap_contrast[1]
-    - ID: SourceMapping:65
+    - ID: SourceMapping:69
       Field: Image[0].Pixels.Channel[0].LightPath.GenericDetectorSettings[0].ID
       Source: CZ_SEM.dp_detector_channel[1]
       DerivedFrom:
       - CZ_SEM.dp_detector_channel[1]
-    - ID: SourceMapping:66
+    - ID: SourceMapping:70
       Field: Experimenter[0].UserName
       Source: CZ_SEM.sv_user_name[1]
-    - ID: SourceMapping:67
+    - ID: SourceMapping:71
       Field: Instrument[0].AcquisitionSoftware[0].Version
       Source: CZ_SEM.sv_version[1]
       DerivedFrom:
       - CZ_SEM.sv_version[1]
-    - ID: SourceMapping:68
+    - ID: SourceMapping:72
       Field: Instrument[0].AcquisitionSoftware[0].Name
       Source: CZ_SEM.sv_version[1]
       DerivedFrom:
@@ -310,9 +322,15 @@ Image:
     Current:
       Value: 210
       Unit: pA
+    EmissionCurrent:
+      Value: 150.4
+      Unit: µA
     WorkingDistance:
       Value: 4.7
       Unit: mm
+    FilamentCurrent:
+      Value: 2.31
+      Unit: A
     AccelerationVoltage:
       Value: 3.0
       Unit: kV
@@ -7339,1143 +7357,1127 @@ CustomProperties:
   Value: '"Ext I Monitor"'
   Source: SourceFile:0
 - ID: Property:1753
-  Name: CZ_SEM.ap_extcurrent[1]
-  Value: '150.4'
-  Source: SourceFile:0
-- ID: Property:1754
-  Name: CZ_SEM.ap_extcurrent[2]
-  Value: '"µA"'
-  Source: SourceFile:0
-- ID: Property:1755
   Name: CZ_SEM.ap_aperture_x[0]
   Value: '"Aperture at X"'
   Source: SourceFile:0
-- ID: Property:1756
+- ID: Property:1754
   Name: CZ_SEM.ap_aperture_x[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1757
+- ID: Property:1755
   Name: CZ_SEM.ap_aperture_x[2]
   Value: '"%"'
   Source: SourceFile:0
-- ID: Property:1758
+- ID: Property:1756
   Name: CZ_SEM.ap_stage_low_m[0]
   Value: '"Stage low M"'
   Source: SourceFile:0
-- ID: Property:1759
+- ID: Property:1757
   Name: CZ_SEM.ap_stage_low_m[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1760
+- ID: Property:1758
   Name: CZ_SEM.ap_stage_low_m[2]
   Value: '"mm"'
   Source: SourceFile:0
-- ID: Property:1761
+- ID: Property:1759
   Name: CZ_SEM.ap_fcf_setting[0]
   Value: '"FCF Setting"'
   Source: SourceFile:0
-- ID: Property:1762
+- ID: Property:1760
   Name: CZ_SEM.ap_fcf_setting[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1763
+- ID: Property:1761
   Name: CZ_SEM.ap_fcf_setting[2]
   Value: '"%"'
   Source: SourceFile:0
-- ID: Property:1764
+- ID: Property:1762
   Name: CZ_SEM.ap_radial_area_3[0]
   Value: '"Db 4"'
   Source: SourceFile:0
-- ID: Property:1765
+- ID: Property:1763
   Name: CZ_SEM.ap_radial_area_3[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1766
+- ID: Property:1764
   Name: CZ_SEM.ap_radial_area_3[2]
   Value: '"nm²"'
   Source: SourceFile:0
-- ID: Property:1767
+- ID: Property:1765
   Name: CZ_SEM.ap_fib_stigmator_y[0]
   Value: '"FIB Stig Y"'
   Source: SourceFile:0
-- ID: Property:1768
+- ID: Property:1766
   Name: CZ_SEM.ap_fib_stigmator_y[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1769
+- ID: Property:1767
   Name: CZ_SEM.ap_fib_stigmator_y[2]
   Value: '"%"'
   Source: SourceFile:0
-- ID: Property:1770
+- ID: Property:1768
   Name: CZ_SEM.ap_frame_counter[0]
   Value: '"Frame Counter"'
   Source: SourceFile:0
-- ID: Property:1771
+- ID: Property:1769
   Name: CZ_SEM.ap_frame_counter[1]
   Value: '1688'
   Source: SourceFile:0
-- ID: Property:1772
+- ID: Property:1770
   Name: CZ_SEM.ap_fib_fg_fil_current_actual[0]
   Value: '"Flood Gun Filament Actual"'
   Source: SourceFile:0
-- ID: Property:1773
+- ID: Property:1771
   Name: CZ_SEM.ap_fib_fg_fil_current_actual[1]
   Value: '0'
   Source: SourceFile:0
-- ID: Property:1774
+- ID: Property:1772
   Name: CZ_SEM.ap_fib_fg_fil_current_actual[2]
   Value: '"µA"'
   Source: SourceFile:0
-- ID: Property:1775
+- ID: Property:1773
   Name: CZ_SEM.ap_ep_target[0]
   Value: '"EP Target"'
   Source: SourceFile:0
-- ID: Property:1776
+- ID: Property:1774
   Name: CZ_SEM.ap_ep_target[1]
   Value: '10'
   Source: SourceFile:0
-- ID: Property:1777
+- ID: Property:1775
   Name: CZ_SEM.ap_ep_target[2]
   Value: '"Pa"'
   Source: SourceFile:0
-- ID: Property:1778
+- ID: Property:1776
   Name: CZ_SEM.ap_wd[0]
   Value: '"WD"'
   Source: SourceFile:0
-- ID: Property:1779
+- ID: Property:1777
   Name: CZ_SEM.ap_hsync_delay[0]
   Value: '"HSync delay"'
   Source: SourceFile:0
-- ID: Property:1780
+- ID: Property:1778
   Name: CZ_SEM.ap_hsync_delay[1]
   Value: '0'
   Source: SourceFile:0
-- ID: Property:1781
+- ID: Property:1779
   Name: CZ_SEM.ap_hsync_delay[2]
   Value: '"ns"'
   Source: SourceFile:0
-- ID: Property:1782
+- ID: Property:1780
   Name: CZ_SEM.ap_frame_time[0]
   Value: '"Cycle Time"'
   Source: SourceFile:0
-- ID: Property:1783
+- ID: Property:1781
   Name: CZ_SEM.ap_fib_gun_pressure[0]
   Value: '"FIB Gun Pressure"'
   Source: SourceFile:0
-- ID: Property:1784
+- ID: Property:1782
   Name: CZ_SEM.ap_fib_gun_pressure[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1785
+- ID: Property:1783
   Name: CZ_SEM.ap_fib_gun_pressure[2]
   Value: '"mbar"'
   Source: SourceFile:0
-- ID: Property:1786
+- ID: Property:1784
   Name: CZ_SEM.ap_line_posn_x[0]
   Value: '"Line posn X"'
   Source: SourceFile:0
-- ID: Property:1787
+- ID: Property:1785
   Name: CZ_SEM.ap_line_posn_x[1]
   Value: '0'
   Source: SourceFile:0
-- ID: Property:1788
+- ID: Property:1786
   Name: CZ_SEM.ap_mag_shift_upper_x[0]
   Value: '"Shift Amp Upper Offset X"'
   Source: SourceFile:0
-- ID: Property:1789
+- ID: Property:1787
   Name: CZ_SEM.ap_mag_shift_upper_x[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1790
+- ID: Property:1788
   Name: CZ_SEM.ap_compu_tilt_offset[0]
   Value: '"Compu. Tilt Offset"'
   Source: SourceFile:0
-- ID: Property:1791
+- ID: Property:1789
   Name: CZ_SEM.ap_compu_tilt_offset[1]
   Value: '-0.062'
   Source: SourceFile:0
-- ID: Property:1792
+- ID: Property:1790
   Name: CZ_SEM.ap_compu_tilt_offset[2]
   Value: '"mm"'
   Source: SourceFile:0
-- ID: Property:1793
+- ID: Property:1791
   Name: CZ_SEM.ap_stage_vector_y[0]
   Value: '"Stage vector Y"'
   Source: SourceFile:0
-- ID: Property:1794
+- ID: Property:1792
   Name: CZ_SEM.ap_stage_vector_y[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1795
+- ID: Property:1793
   Name: CZ_SEM.ap_stage_vector_y[2]
   Value: '"%"'
   Source: SourceFile:0
-- ID: Property:1796
+- ID: Property:1794
   Name: CZ_SEM.ap_ar_condenser_actual[0]
   Value: '"Argon Condenser is"'
   Source: SourceFile:0
-- ID: Property:1797
+- ID: Property:1795
   Name: CZ_SEM.ap_ar_condenser_actual[1]
   Value: '0'
   Source: SourceFile:0
-- ID: Property:1798
+- ID: Property:1796
   Name: CZ_SEM.ap_ar_condenser_actual[2]
   Value: '"V"'
   Source: SourceFile:0
-- ID: Property:1799
+- ID: Property:1797
   Name: CZ_SEM.ap_frame_average_count[0]
   Value: '"Frames to average"'
   Source: SourceFile:0
-- ID: Property:1800
+- ID: Property:1798
   Name: CZ_SEM.ap_aperture_at_fisheye_y[0]
   Value: '"Aperture value at FishEye Y"'
   Source: SourceFile:0
-- ID: Property:1801
+- ID: Property:1799
   Name: CZ_SEM.ap_aperture_at_fisheye_y[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1802
+- ID: Property:1800
   Name: CZ_SEM.ap_aperture_at_fisheye_y[2]
   Value: '"%"'
   Source: SourceFile:0
-- ID: Property:1803
+- ID: Property:1801
   Name: CZ_SEM.ap_dual_mag_slope[0]
   Value: '"Dual Mag Gain X"'
   Source: SourceFile:0
-- ID: Property:1804
+- ID: Property:1802
   Name: CZ_SEM.ap_dual_mag_slope[1]
   Value: '670.0'
   Source: SourceFile:0
-- ID: Property:1805
+- ID: Property:1803
   Name: CZ_SEM.ap_stage_goto_t[0]
   Value: '"Stage goto T"'
   Source: SourceFile:0
-- ID: Property:1806
+- ID: Property:1804
   Name: CZ_SEM.ap_stage_goto_t[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1807
+- ID: Property:1805
   Name: CZ_SEM.ap_stage_goto_t[2]
   Value: '"°"'
   Source: SourceFile:0
-- ID: Property:1808
+- ID: Property:1806
   Name: CZ_SEM.ap_asap_vbe1_plus5v_analogue[0]
   Value: '"ASAP VBE1 Plus5V Analogue"'
   Source: SourceFile:0
-- ID: Property:1809
+- ID: Property:1807
   Name: CZ_SEM.ap_asap_vbe1_plus5v_analogue[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1810
+- ID: Property:1808
   Name: CZ_SEM.ap_asap_vbe1_plus5v_analogue[2]
   Value: '"V"'
   Source: SourceFile:0
-- ID: Property:1811
+- ID: Property:1809
   Name: CZ_SEM.ap_chamber_pressure[0]
   Value: '"Chamber"'
   Source: SourceFile:0
-- ID: Property:1812
+- ID: Property:1810
   Name: CZ_SEM.ap_chamber_pressure[2]
   Value: '"Pa"'
   SchemaPath: CZ_SEM.ap_chamber_pressure[1]
   Source: SourceFile:0
-- ID: Property:1813
+- ID: Property:1811
   Name: CZ_SEM.ap_eht_cal_10kv[0]
   Value: '"EHT Cal@10KV"'
   Source: SourceFile:0
-- ID: Property:1814
+- ID: Property:1812
   Name: CZ_SEM.ap_eht_cal_10kv[1]
   Value: '10.02'
   Source: SourceFile:0
-- ID: Property:1815
+- ID: Property:1813
   Name: CZ_SEM.ap_eht_cal_10kv[2]
   Value: '"kV"'
   Source: SourceFile:0
-- ID: Property:1816
+- ID: Property:1814
   Name: CZ_SEM.ap_ppa_7[0]
   Value: '"Pa 8"'
   Source: SourceFile:0
-- ID: Property:1817
+- ID: Property:1815
   Name: CZ_SEM.ap_ppa_7[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1818
+- ID: Property:1816
   Name: CZ_SEM.ap_ppa_7[2]
   Value: '"nm"'
   Source: SourceFile:0
-- ID: Property:1819
+- ID: Property:1817
   Name: CZ_SEM.ap_v_4[0]
   Value: '"V 5"'
   Source: SourceFile:0
-- ID: Property:1820
+- ID: Property:1818
   Name: CZ_SEM.ap_v_4[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1821
+- ID: Property:1819
   Name: CZ_SEM.ap_v_4[2]
   Value: '"nm"'
   Source: SourceFile:0
-- ID: Property:1822
+- ID: Property:1820
   Name: CZ_SEM.ap_stage_delta_m[0]
   Value: '"Stage Delta M"'
   Source: SourceFile:0
-- ID: Property:1823
+- ID: Property:1821
   Name: CZ_SEM.ap_stage_delta_m[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1824
+- ID: Property:1822
   Name: CZ_SEM.ap_stage_delta_m[2]
   Value: '"mm"'
   Source: SourceFile:0
-- ID: Property:1825
+- ID: Property:1823
   Name: CZ_SEM.ap_print_number[0]
   Value: '"Print No."'
   Source: SourceFile:0
-- ID: Property:1826
+- ID: Property:1824
   Name: CZ_SEM.ap_print_number[1]
   Value: '0'
   Source: SourceFile:0
-- ID: Property:1827
+- ID: Property:1825
   Name: CZ_SEM.ap_esd_excitation[0]
   Value: '"ESD Excitation"'
   Source: SourceFile:0
-- ID: Property:1828
+- ID: Property:1826
   Name: CZ_SEM.ap_esd_excitation[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1829
+- ID: Property:1827
   Name: CZ_SEM.ap_esd_excitation[2]
   Value: '"%"'
   Source: SourceFile:0
-- ID: Property:1830
+- ID: Property:1828
   Name: CZ_SEM.ap_peltier_target[0]
   Value: '"Peltier Target"'
   Source: SourceFile:0
-- ID: Property:1831
+- ID: Property:1829
   Name: CZ_SEM.ap_peltier_target[1]
   Value: '20.0'
   Source: SourceFile:0
-- ID: Property:1832
+- ID: Property:1830
   Name: CZ_SEM.ap_peltier_target[2]
   Value: '"°C"'
   Source: SourceFile:0
-- ID: Property:1833
+- ID: Property:1831
   Name: CZ_SEM.ap_esb_grid[0]
   Value: '"ESB Grid"'
   Source: SourceFile:0
-- ID: Property:1834
+- ID: Property:1832
   Name: CZ_SEM.ap_esb_grid[1]
   Value: '0'
   Source: SourceFile:0
-- ID: Property:1835
+- ID: Property:1833
   Name: CZ_SEM.ap_esb_grid[2]
   Value: '"V"'
   Source: SourceFile:0
-- ID: Property:1836
+- ID: Property:1834
   Name: CZ_SEM.ap_contrastz2[0]
   Value: '"Contrast C"'
   Source: SourceFile:0
-- ID: Property:1837
+- ID: Property:1835
   Name: CZ_SEM.ap_contrastz2[1]
   Value: '46.4'
   Source: SourceFile:0
-- ID: Property:1838
+- ID: Property:1836
   Name: CZ_SEM.ap_contrastz2[2]
   Value: '"%"'
   Source: SourceFile:0
-- ID: Property:1839
+- ID: Property:1837
   Name: CZ_SEM.ap_mill_item_total_time[0]
   Value: '"Mill Item Total Time"'
   Source: SourceFile:0
-- ID: Property:1840
+- ID: Property:1838
   Name: CZ_SEM.ap_mill_item_total_time[1]
   Value: '0'
   Source: SourceFile:0
-- ID: Property:1841
+- ID: Property:1839
   Name: CZ_SEM.ap_mill_item_total_time[2]
   Value: '"ms"'
   Source: SourceFile:0
-- ID: Property:1842
+- ID: Property:1840
   Name: CZ_SEM.ap_stig_y[0]
   Value: '"Stigmation Y"'
   Source: SourceFile:0
-- ID: Property:1843
+- ID: Property:1841
   Name: CZ_SEM.ap_stig_y[2]
   Value: '"%"'
   SchemaPath: CZ_SEM.ap_stig_y[1]
   Source: SourceFile:0
-- ID: Property:1844
+- ID: Property:1842
   Name: CZ_SEM.ap_ppb_3[0]
   Value: '"Pb 4"'
   Source: SourceFile:0
-- ID: Property:1845
+- ID: Property:1843
   Name: CZ_SEM.ap_ppb_3[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1846
+- ID: Property:1844
   Name: CZ_SEM.ap_ppb_3[2]
   Value: '"°"'
   Source: SourceFile:0
-- ID: Property:1847
+- ID: Property:1845
   Name: CZ_SEM.ap_magcal_lower_x[0]
   Value: '"Calibrate Mag Lower X"'
   Source: SourceFile:0
-- ID: Property:1848
+- ID: Property:1846
   Name: CZ_SEM.ap_magcal_lower_x[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1849
+- ID: Property:1847
   Name: CZ_SEM.ap_radial_2[0]
   Value: '"Da 3"'
   Source: SourceFile:0
-- ID: Property:1850
+- ID: Property:1848
   Name: CZ_SEM.ap_radial_2[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1851
+- ID: Property:1849
   Name: CZ_SEM.ap_radial_2[2]
   Value: '"nm"'
   Source: SourceFile:0
-- ID: Property:1852
+- ID: Property:1850
   Name: CZ_SEM.ap_system_vac[0]
   Value: '"System Vacuum"'
   Source: SourceFile:0
-- ID: Property:1853
+- ID: Property:1851
   Name: CZ_SEM.ap_system_vac[2]
   Value: '"mbar"'
   SchemaPath: CZ_SEM.ap_system_vac[1]
   Source: SourceFile:0
-- ID: Property:1854
+- ID: Property:1852
   Name: CZ_SEM.ap_ar_acc[0]
   Value: '"Argon Energy"'
   Source: SourceFile:0
-- ID: Property:1855
+- ID: Property:1853
   Name: CZ_SEM.ap_ar_acc[1]
   Value: '0'
   Source: SourceFile:0
-- ID: Property:1856
+- ID: Property:1854
   Name: CZ_SEM.ap_ar_acc[2]
   Value: '"V"'
   Source: SourceFile:0
-- ID: Property:1857
+- ID: Property:1855
   Name: CZ_SEM.ap_scan_offset_y[0]
   Value: '"Scan Y cal."'
   Source: SourceFile:0
-- ID: Property:1858
+- ID: Property:1856
   Name: CZ_SEM.ap_scan_offset_y[1]
   Value: '0'
   Source: SourceFile:0
-- ID: Property:1859
+- ID: Property:1857
   Name: CZ_SEM.ap_cryo_anticont_set_t[0]
   Value: '"Cryo anticont set T"'
   Source: SourceFile:0
-- ID: Property:1860
+- ID: Property:1858
   Name: CZ_SEM.ap_cryo_anticont_set_t[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1861
+- ID: Property:1859
   Name: CZ_SEM.ap_cryo_anticont_set_t[2]
   Value: '"°C"'
   Source: SourceFile:0
-- ID: Property:1862
+- ID: Property:1860
   Name: CZ_SEM.ap_asap_dfe3_plus5v_analogue[0]
   Value: '"ASAP DFE3 Plus5V Analogue"'
   Source: SourceFile:0
-- ID: Property:1863
+- ID: Property:1861
   Name: CZ_SEM.ap_asap_dfe3_plus5v_analogue[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1864
+- ID: Property:1862
   Name: CZ_SEM.ap_asap_dfe3_plus5v_analogue[2]
   Value: '"V"'
   Source: SourceFile:0
-- ID: Property:1865
+- ID: Property:1863
   Name: CZ_SEM.ap_stage_low_t[0]
   Value: '"Stage low T"'
   Source: SourceFile:0
-- ID: Property:1866
+- ID: Property:1864
   Name: CZ_SEM.ap_stage_low_t[1]
   Value: '-10.0'
   Source: SourceFile:0
-- ID: Property:1867
+- ID: Property:1865
   Name: CZ_SEM.ap_stage_low_t[2]
   Value: '"°"'
   Source: SourceFile:0
-- ID: Property:1868
+- ID: Property:1866
   Name: CZ_SEM.ap_mag_gain_y[0]
   Value: '"Mag Gain Cal Y"'
   Source: SourceFile:0
-- ID: Property:1869
+- ID: Property:1867
   Name: CZ_SEM.ap_mag_gain_y[1]
   Value: '710.0'
   Source: SourceFile:0
-- ID: Property:1870
+- ID: Property:1868
   Name: CZ_SEM.ap_h_8[0]
   Value: '"H 9"'
   Source: SourceFile:0
-- ID: Property:1871
+- ID: Property:1869
   Name: CZ_SEM.ap_h_8[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1872
+- ID: Property:1870
   Name: CZ_SEM.ap_h_8[2]
   Value: '"nm"'
   Source: SourceFile:0
-- ID: Property:1873
+- ID: Property:1871
   Name: CZ_SEM.ap_stage_low_r[0]
   Value: '"Stage low R"'
   Source: SourceFile:0
-- ID: Property:1874
+- ID: Property:1872
   Name: CZ_SEM.ap_stage_low_r[1]
   Value: '-380.0'
   Source: SourceFile:0
-- ID: Property:1875
+- ID: Property:1873
   Name: CZ_SEM.ap_stage_low_r[2]
   Value: '"°"'
   Source: SourceFile:0
-- ID: Property:1876
+- ID: Property:1874
   Name: CZ_SEM.ap_dc_shift_y[0]
   Value: '"Aperture Align Y"'
   Source: SourceFile:0
-- ID: Property:1877
+- ID: Property:1875
   Name: CZ_SEM.ap_dc_shift_y[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1878
+- ID: Property:1876
   Name: CZ_SEM.ap_dc_shift_y[2]
   Value: '"%"'
   Source: SourceFile:0
-- ID: Property:1879
+- ID: Property:1877
   Name: CZ_SEM.ap_fib_sem_angle[0]
   Value: '"FIB SEM Angle"'
   Source: SourceFile:0
-- ID: Property:1880
+- ID: Property:1878
   Name: CZ_SEM.ap_fib_sem_angle[1]
   Value: '54.0'
   Source: SourceFile:0
-- ID: Property:1881
+- ID: Property:1879
   Name: CZ_SEM.ap_fib_sem_angle[2]
   Value: '"°"'
   Source: SourceFile:0
-- ID: Property:1882
+- ID: Property:1880
   Name: CZ_SEM.ap_epd_high[0]
   Value: '"EPD High Limit"'
   Source: SourceFile:0
-- ID: Property:1883
+- ID: Property:1881
   Name: CZ_SEM.ap_epd_high[1]
   Value: '0'
   Source: SourceFile:0
-- ID: Property:1884
+- ID: Property:1882
   Name: CZ_SEM.ap_c2cal[0]
   Value: '"C2 Cal"'
   Source: SourceFile:0
-- ID: Property:1885
+- ID: Property:1883
   Name: CZ_SEM.ap_c2cal[1]
   Value: '1.063'
   Source: SourceFile:0
-- ID: Property:1886
+- ID: Property:1884
   Name: CZ_SEM.ap_fib_slice_height[0]
   Value: '"Slice Height"'
   Source: SourceFile:0
-- ID: Property:1887
+- ID: Property:1885
   Name: CZ_SEM.ap_fib_slice_height[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1888
+- ID: Property:1886
   Name: CZ_SEM.ap_fib_slice_height[2]
   Value: '"nm"'
   Source: SourceFile:0
-- ID: Property:1889
+- ID: Property:1887
   Name: CZ_SEM.ap_zoompos_x[0]
   Value: '"Zoom Posn X"'
   Source: SourceFile:0
-- ID: Property:1890
+- ID: Property:1888
   Name: CZ_SEM.ap_zoompos_x[1]
   Value: '128'
   Source: SourceFile:0
-- ID: Property:1891
+- ID: Property:1889
   Name: CZ_SEM.ap_ppa_1[0]
   Value: '"Pa 2"'
   Source: SourceFile:0
-- ID: Property:1892
+- ID: Property:1890
   Name: CZ_SEM.ap_ppa_1[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1893
+- ID: Property:1891
   Name: CZ_SEM.ap_ppa_1[2]
   Value: '"nm"'
   Source: SourceFile:0
-- ID: Property:1894
+- ID: Property:1892
   Name: CZ_SEM.ap_tilt_align_y[0]
   Value: '"Tilt Align Y"'
   Source: SourceFile:0
-- ID: Property:1895
+- ID: Property:1893
   Name: CZ_SEM.ap_tilt_align_y[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1896
+- ID: Property:1894
   Name: CZ_SEM.ap_tilt_align_y[2]
   Value: '"%"'
   Source: SourceFile:0
-- ID: Property:1897
+- ID: Property:1895
   Name: CZ_SEM.ap_fib_min_autoheat_current[0]
   Value: '"FIB Min. Autoheat Current"'
   Source: SourceFile:0
-- ID: Property:1898
+- ID: Property:1896
   Name: CZ_SEM.ap_fib_min_autoheat_current[1]
   Value: '0'
   Source: SourceFile:0
-- ID: Property:1899
+- ID: Property:1897
   Name: CZ_SEM.ap_fib_min_autoheat_current[2]
   Value: '"µA"'
   Source: SourceFile:0
-- ID: Property:1900
+- ID: Property:1898
   Name: CZ_SEM.ap_chamber_pressure_detailed[0]
   Value: '"Chamber Pressure Detailed"'
   Source: SourceFile:0
-- ID: Property:1901
+- ID: Property:1899
   Name: CZ_SEM.ap_chamber_pressure_detailed[1]
   Value: '7.4e-06'
   Source: SourceFile:0
-- ID: Property:1902
+- ID: Property:1900
   Name: CZ_SEM.ap_chamber_pressure_detailed[2]
   Value: '"Pa"'
   Source: SourceFile:0
-- ID: Property:1903
+- ID: Property:1901
   Name: CZ_SEM.ap_stage_high_x[0]
   Value: '"Stage high X"'
   Source: SourceFile:0
-- ID: Property:1904
+- ID: Property:1902
   Name: CZ_SEM.ap_stage_high_x[1]
   Value: '125.0'
   Source: SourceFile:0
-- ID: Property:1905
+- ID: Property:1903
   Name: CZ_SEM.ap_stage_high_x[2]
   Value: '"mm"'
   Source: SourceFile:0
-- ID: Property:1906
+- ID: Property:1904
   Name: CZ_SEM.ap_landing_energy[0]
   Value: '"Landing energy"'
   Source: SourceFile:0
-- ID: Property:1907
+- ID: Property:1905
   Name: CZ_SEM.ap_landing_energy[1]
   Value: '3.0'
   Source: SourceFile:0
-- ID: Property:1908
+- ID: Property:1906
   Name: CZ_SEM.ap_landing_energy[2]
   Value: '"kV"'
   Source: SourceFile:0
-- ID: Property:1909
+- ID: Property:1907
   Name: CZ_SEM.ap_c2dx_bias[0]
   Value: '"C2DX Bias"'
   Source: SourceFile:0
-- ID: Property:1910
+- ID: Property:1908
   Name: CZ_SEM.ap_c2dx_bias[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1911
+- ID: Property:1909
   Name: CZ_SEM.ap_c2dx_bias[2]
   Value: '"%"'
   Source: SourceFile:0
-- ID: Property:1912
+- ID: Property:1910
   Name: CZ_SEM.ap_collector_bias[0]
   Value: '"Collector Bias"'
   Source: SourceFile:0
-- ID: Property:1913
+- ID: Property:1911
   Name: CZ_SEM.ap_collector_bias[1]
   Value: '300'
   Source: SourceFile:0
-- ID: Property:1914
+- ID: Property:1912
   Name: CZ_SEM.ap_collector_bias[2]
   Value: '"V"'
   Source: SourceFile:0
-- ID: Property:1915
+- ID: Property:1913
   Name: CZ_SEM.ap_max_wd[0]
   Value: '"Focus scan max"'
   Source: SourceFile:0
-- ID: Property:1916
+- ID: Property:1914
   Name: CZ_SEM.ap_max_wd[1]
   Value: '40'
   Source: SourceFile:0
-- ID: Property:1917
+- ID: Property:1915
   Name: CZ_SEM.ap_max_wd[2]
   Value: '"mm"'
   Source: SourceFile:0
-- ID: Property:1918
+- ID: Property:1916
   Name: CZ_SEM.ap_asap_dfe1_plus5v_digital[0]
   Value: '"ASAP DFE1 Plus5V Digital"'
   Source: SourceFile:0
-- ID: Property:1919
+- ID: Property:1917
   Name: CZ_SEM.ap_asap_dfe1_plus5v_digital[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1920
+- ID: Property:1918
   Name: CZ_SEM.ap_asap_dfe1_plus5v_digital[2]
   Value: '"V"'
   Source: SourceFile:0
-- ID: Property:1921
+- ID: Property:1919
   Name: CZ_SEM.ap_test_val[0]
   Value: '"Test Val"'
   Source: SourceFile:0
-- ID: Property:1922
+- ID: Property:1920
   Name: CZ_SEM.ap_test_val[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1923
+- ID: Property:1921
   Name: CZ_SEM.ap_h_2[0]
   Value: '"H 3"'
   Source: SourceFile:0
-- ID: Property:1924
+- ID: Property:1922
   Name: CZ_SEM.ap_h_2[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1925
+- ID: Property:1923
   Name: CZ_SEM.ap_h_2[2]
   Value: '"nm"'
   Source: SourceFile:0
-- ID: Property:1926
+- ID: Property:1924
   Name: CZ_SEM.ap_radial_area_1[0]
   Value: '"Db 2"'
   Source: SourceFile:0
-- ID: Property:1927
+- ID: Property:1925
   Name: CZ_SEM.ap_radial_area_1[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1928
+- ID: Property:1926
   Name: CZ_SEM.ap_radial_area_1[2]
   Value: '"nm²"'
   Source: SourceFile:0
-- ID: Property:1929
+- ID: Property:1927
   Name: CZ_SEM.ap_fib_aperture_align_y[0]
   Value: '"FIB Aper.Align Y"'
   Source: SourceFile:0
-- ID: Property:1930
+- ID: Property:1928
   Name: CZ_SEM.ap_fib_aperture_align_y[1]
   Value: '0'
   Source: SourceFile:0
-- ID: Property:1931
+- ID: Property:1929
   Name: CZ_SEM.ap_fib_fil_v_target[0]
   Value: '"FIB Fil V target"'
   Source: SourceFile:0
-- ID: Property:1932
+- ID: Property:1930
   Name: CZ_SEM.ap_fib_fil_v_target[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1933
+- ID: Property:1931
   Name: CZ_SEM.ap_fib_fil_v_target[2]
   Value: '"V"'
   Source: SourceFile:0
-- ID: Property:1934
+- ID: Property:1932
   Name: CZ_SEM.ap_dc_min_conf[0]
   Value: '"Drift Min Conf"'
   Source: SourceFile:0
-- ID: Property:1935
+- ID: Property:1933
   Name: CZ_SEM.ap_dc_min_conf[1]
   Value: '50.0'
   Source: SourceFile:0
-- ID: Property:1936
+- ID: Property:1934
   Name: CZ_SEM.ap_dc_min_conf[2]
   Value: '"%"'
   Source: SourceFile:0
-- ID: Property:1937
+- ID: Property:1935
   Name: CZ_SEM.ap_beam_shift_align_x[0]
   Value: '"Beam Shift Align X"'
   Source: SourceFile:0
-- ID: Property:1938
+- ID: Property:1936
   Name: CZ_SEM.ap_beam_shift_align_x[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1939
+- ID: Property:1937
   Name: CZ_SEM.ap_beam_shift_align_x[2]
   Value: '"nm"'
   Source: SourceFile:0
-- ID: Property:1940
+- ID: Property:1938
   Name: CZ_SEM.ap_fisheye_orthog[0]
   Value: '"Fisheye Orthog"'
   Source: SourceFile:0
-- ID: Property:1941
+- ID: Property:1939
   Name: CZ_SEM.ap_fisheye_orthog[1]
   Value: '180.0'
   Source: SourceFile:0
-- ID: Property:1942
+- ID: Property:1940
   Name: CZ_SEM.ap_fisheye_orthog[2]
   Value: '"°"'
   Source: SourceFile:0
-- ID: Property:1943
+- ID: Property:1941
   Name: CZ_SEM.ap_gunshift_x[0]
   Value: '"Gun Shift X"'
   Source: SourceFile:0
-- ID: Property:1944
+- ID: Property:1942
   Name: CZ_SEM.ap_gunshift_x[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1945
+- ID: Property:1943
   Name: CZ_SEM.ap_gunshift_x[2]
   Value: '"%"'
   Source: SourceFile:0
-- ID: Property:1946
+- ID: Property:1944
   Name: CZ_SEM.ap_contrastz1[0]
   Value: '"Contrast B"'
   Source: SourceFile:0
-- ID: Property:1947
+- ID: Property:1945
   Name: CZ_SEM.ap_contrastz1[1]
   Value: '46.4'
   Source: SourceFile:0
-- ID: Property:1948
+- ID: Property:1946
   Name: CZ_SEM.ap_contrastz1[2]
   Value: '"%"'
   Source: SourceFile:0
-- ID: Property:1949
+- ID: Property:1947
   Name: CZ_SEM.ap_focus_rotation_comp[0]
   Value: '"Focus Rotation comp."'
   Source: SourceFile:0
-- ID: Property:1950
+- ID: Property:1948
   Name: CZ_SEM.ap_focus_rotation_comp[1]
   Value: '-0.009'
   Source: SourceFile:0
-- ID: Property:1951
+- ID: Property:1949
   Name: CZ_SEM.ap_focus_rotation_comp[2]
   Value: '"kV"'
   Source: SourceFile:0
-- ID: Property:1952
+- ID: Property:1950
   Name: CZ_SEM.ap_mag_gain_upper_y[0]
   Value: '"Shift Amp Upper Gain Y"'
   Source: SourceFile:0
-- ID: Property:1953
+- ID: Property:1951
   Name: CZ_SEM.ap_mag_gain_upper_y[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1954
+- ID: Property:1952
   Name: CZ_SEM.ap_fib_track_wd_delta[0]
   Value: '"FIB Track WD Delta"'
   Source: SourceFile:0
-- ID: Property:1955
+- ID: Property:1953
   Name: CZ_SEM.ap_fib_track_wd_delta[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1956
+- ID: Property:1954
   Name: CZ_SEM.ap_fib_track_wd_delta[2]
   Value: '"nm"'
   Source: SourceFile:0
-- ID: Property:1957
+- ID: Property:1955
   Name: CZ_SEM.ap_stage_field_size_x[0]
   Value: '"Stage field size X"'
   Source: SourceFile:0
-- ID: Property:1958
+- ID: Property:1956
   Name: CZ_SEM.ap_stage_field_size_x[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1959
+- ID: Property:1957
   Name: CZ_SEM.ap_stage_field_size_x[2]
   Value: '"mm"'
   Source: SourceFile:0
-- ID: Property:1960
+- ID: Property:1958
   Name: CZ_SEM.ap_ar_v_int[0]
   Value: '"Argon V Int"'
   Source: SourceFile:0
-- ID: Property:1961
+- ID: Property:1959
   Name: CZ_SEM.ap_ar_v_int[1]
   Value: '0'
   Source: SourceFile:0
-- ID: Property:1962
+- ID: Property:1960
   Name: CZ_SEM.ap_ar_v_int[2]
   Value: '"V"'
   Source: SourceFile:0
-- ID: Property:1963
+- ID: Property:1961
   Name: CZ_SEM.ap_offset[0]
   Value: '"Offset A"'
   Source: SourceFile:0
-- ID: Property:1964
+- ID: Property:1962
   Name: CZ_SEM.ap_offset[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1965
+- ID: Property:1963
   Name: CZ_SEM.ap_offset[2]
   Value: '"%"'
   Source: SourceFile:0
-- ID: Property:1966
+- ID: Property:1964
   Name: CZ_SEM.ap_width[0]
   Value: '"Width"'
   Source: SourceFile:0
-- ID: Property:1967
+- ID: Property:1965
   Name: CZ_SEM.ap_asap_mb_temperature[0]
   Value: '"ASAP MB Temperature"'
   Source: SourceFile:0
-- ID: Property:1968
+- ID: Property:1966
   Name: CZ_SEM.ap_asap_mb_temperature[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1969
+- ID: Property:1967
   Name: CZ_SEM.ap_asap_mb_temperature[2]
   Value: '"°C"'
   Source: SourceFile:0
-- ID: Property:1970
+- ID: Property:1968
   Name: CZ_SEM.ap_mag_shift_y[0]
   Value: '"Mag Shift Cal Y"'
   Source: SourceFile:0
-- ID: Property:1971
+- ID: Property:1969
   Name: CZ_SEM.ap_mag_shift_y[1]
   Value: '5.0'
   Source: SourceFile:0
-- ID: Property:1972
+- ID: Property:1970
   Name: CZ_SEM.ap_pirani_pressure[0]
   Value: '"Pirani Pressure"'
   Source: SourceFile:0
-- ID: Property:1973
+- ID: Property:1971
   Name: CZ_SEM.ap_pirani_pressure[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1974
+- ID: Property:1972
   Name: CZ_SEM.ap_pirani_pressure[2]
   Value: '"mbar"'
   Source: SourceFile:0
-- ID: Property:1975
+- ID: Property:1973
   Name: CZ_SEM.ap_actuallens[0]
   Value: '"Liner Tube"'
   Source: SourceFile:0
-- ID: Property:1976
+- ID: Property:1974
   Name: CZ_SEM.ap_actuallens[1]
   Value: '7.99'
   Source: SourceFile:0
-- ID: Property:1977
+- ID: Property:1975
   Name: CZ_SEM.ap_actuallens[2]
   Value: '"kV"'
   Source: SourceFile:0
-- ID: Property:1978
+- ID: Property:1976
   Name: CZ_SEM.ap_aperture_align_y[0]
   Value: '"Aperture Align Y"'
   Source: SourceFile:0
-- ID: Property:1979
+- ID: Property:1977
   Name: CZ_SEM.ap_aperture_align_y[1]
   Value: '14.5'
   Source: SourceFile:0
-- ID: Property:1980
+- ID: Property:1978
   Name: CZ_SEM.ap_aperture_align_y[2]
   Value: '"%"'
   Source: SourceFile:0
-- ID: Property:1981
+- ID: Property:1979
   Name: CZ_SEM.ap_stage_goto_m[0]
   Value: '"Stage goto M"'
   Source: SourceFile:0
-- ID: Property:1982
+- ID: Property:1980
   Name: CZ_SEM.ap_stage_goto_m[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1983
+- ID: Property:1981
   Name: CZ_SEM.ap_stage_goto_m[2]
   Value: '"mm"'
   Source: SourceFile:0
-- ID: Property:1984
+- ID: Property:1982
   Name: CZ_SEM.ap_ppb_6[0]
   Value: '"Pb 7"'
   Source: SourceFile:0
-- ID: Property:1985
+- ID: Property:1983
   Name: CZ_SEM.ap_ppb_6[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1986
+- ID: Property:1984
   Name: CZ_SEM.ap_ppb_6[2]
   Value: '"°"'
   Source: SourceFile:0
-- ID: Property:1987
+- ID: Property:1985
   Name: CZ_SEM.ap_v_9[0]
   Value: '"V 10"'
   Source: SourceFile:0
-- ID: Property:1988
+- ID: Property:1986
   Name: CZ_SEM.ap_v_9[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1989
+- ID: Property:1987
   Name: CZ_SEM.ap_v_9[2]
   Value: '"nm"'
   Source: SourceFile:0
-- ID: Property:1990
+- ID: Property:1988
   Name: CZ_SEM.ap_radial_area_2[0]
   Value: '"Db 3"'
   Source: SourceFile:0
-- ID: Property:1991
+- ID: Property:1989
   Name: CZ_SEM.ap_radial_area_2[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1992
+- ID: Property:1990
   Name: CZ_SEM.ap_radial_area_2[2]
   Value: '"nm²"'
   Source: SourceFile:0
-- ID: Property:1993
+- ID: Property:1991
   Name: CZ_SEM.ap_fib_fg_serial_number[0]
   Value: '"Flood Gun Serial Number"'
   Source: SourceFile:0
-- ID: Property:1994
+- ID: Property:1992
   Name: CZ_SEM.ap_fib_fg_serial_number[1]
   Value: '0'
   Source: SourceFile:0
-- ID: Property:1995
+- ID: Property:1993
   Name: CZ_SEM.ap_fib_stigmator_x[0]
   Value: '"FIB Stig X"'
   Source: SourceFile:0
-- ID: Property:1996
+- ID: Property:1994
   Name: CZ_SEM.ap_fib_stigmator_x[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:1997
+- ID: Property:1995
   Name: CZ_SEM.ap_fib_stigmator_x[2]
   Value: '"%"'
   Source: SourceFile:0
-- ID: Property:1998
+- ID: Property:1996
   Name: CZ_SEM.ap_stage_at_m[0]
   Value: '"Stage at M"'
   Source: SourceFile:0
-- ID: Property:1999
+- ID: Property:1997
   Name: CZ_SEM.ap_stage_at_z[0]
   Value: '"Stage at Z"'
   Source: SourceFile:0
-- ID: Property:2000
+- ID: Property:1998
   Name: CZ_SEM.ap_stage_at_y[0]
   Value: '"Stage at Y"'
   Source: SourceFile:0
-- ID: Property:2001
+- ID: Property:1999
   Name: CZ_SEM.ap_actualcurrent[0]
   Value: '"Fil I"'
   Source: SourceFile:0
-- ID: Property:2002
-  Name: CZ_SEM.ap_actualcurrent[1]
-  Value: '2.31'
-  Source: SourceFile:0
-- ID: Property:2003
-  Name: CZ_SEM.ap_actualcurrent[2]
-  Value: '"A"'
-  Source: SourceFile:0
-- ID: Property:2004
+- ID: Property:2000
   Name: CZ_SEM.ap_stage_at_x[0]
   Value: '"Stage at X"'
   Source: SourceFile:0
-- ID: Property:2005
+- ID: Property:2001
   Name: CZ_SEM.ap_actualkv[0]
   Value: '"EHT"'
   Source: SourceFile:0
-- ID: Property:2006
+- ID: Property:2002
   Name: CZ_SEM.ap_stage_at_t[0]
   Value: '"Stage at T"'
   Source: SourceFile:0
-- ID: Property:2007
+- ID: Property:2003
   Name: CZ_SEM.ap_stage_at_t[2]
   Value: '"°"'
   SchemaPath: CZ_SEM.ap_stage_at_t[1]
   Source: SourceFile:0
-- ID: Property:2008
+- ID: Property:2004
   Name: CZ_SEM.ap_sample_at_y[0]
   Value: '"Sample at Y"'
   Source: SourceFile:0
-- ID: Property:2009
+- ID: Property:2005
   Name: CZ_SEM.ap_sample_at_y[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:2010
+- ID: Property:2006
   Name: CZ_SEM.ap_stage_at_r[0]
   Value: '"Stage at R"'
   Source: SourceFile:0
-- ID: Property:2011
+- ID: Property:2007
   Name: CZ_SEM.ap_stage_at_r[2]
   Value: '"°"'
   SchemaPath: CZ_SEM.ap_stage_at_r[1]
   Source: SourceFile:0
-- ID: Property:2012
+- ID: Property:2008
   Name: CZ_SEM.ap_sample_at_x[0]
   Value: '"Sample at X"'
   Source: SourceFile:0
-- ID: Property:2013
+- ID: Property:2009
   Name: CZ_SEM.ap_sample_at_x[1]
   Value: '0.0'
   Source: SourceFile:0
-- ID: Property:2014
+- ID: Property:2010
   Name: CZ_SEM.ap_time[0]
   Value: '"Time"'
   Source: SourceFile:0
-- ID: Property:2015
+- ID: Property:2011
   Name: CZ_SEM.ap_time[1]
   Value: '"11:15:28"'
   Source: SourceFile:0
-- ID: Property:2016
+- ID: Property:2012
   Name: CZ_SEM.ap_date[0]
   Value: '"Date"'
   Source: SourceFile:0
-- ID: Property:2017
+- ID: Property:2013
   Name: CZ_SEM.ap_date[1]
   Value: '"4 Jun 2026"'
   Source: SourceFile:0
-- ID: Property:2018
+- ID: Property:2014
   Name: CZ_SEM.sv_group_id[0]
   Value: '"Group ID"'
   Source: SourceFile:0
-- ID: Property:2019
+- ID: Property:2015
   Name: CZ_SEM.sv_group_id[1]
   Value: '""'
   Source: SourceFile:0
-- ID: Property:2020
+- ID: Property:2016
   Name: CZ_SEM.sv_version[0]
   Value: '"Version"'
   Source: SourceFile:0
-- ID: Property:2021
+- ID: Property:2017
   Name: CZ_SEM.sv_version[1]
   Value: '"V07.03.00.00 : 07-Feb-23"'
   Source: SourceFile:0
-- ID: Property:2022
+- ID: Property:2018
   Name: CZ_SEM.sv_image_type[0]
   Value: '"Image Type"'
   Source: SourceFile:0
-- ID: Property:2023
+- ID: Property:2019
   Name: CZ_SEM.sv_image_type[1]
   Value: '""'
   Source: SourceFile:0
-- ID: Property:2024
+- ID: Property:2020
   Name: CZ_SEM.sv_serial_number[0]
   Value: '"Serial No."'
   Source: SourceFile:0
-- ID: Property:2025
+- ID: Property:2021
   Name: CZ_SEM.sv_serial_number[1]
   Value: '"Sigma 300-06-05"'
   Source: SourceFile:0
-- ID: Property:2026
+- ID: Property:2022
   Name: CZ_SEM.sv_user_text[0]
   Value: '"User Text"'
   Source: SourceFile:0
-- ID: Property:2027
+- ID: Property:2023
   Name: CZ_SEM.sv_user_text[1]
   Value: '""'
   Source: SourceFile:0
-- ID: Property:2028
+- ID: Property:2024
   Name: CZ_SEM.sv_operator[0]
   Value: '"Operator"'
   Source: SourceFile:0
-- ID: Property:2029
+- ID: Property:2025
   Name: CZ_SEM.sv_operator[1]
   Value: '""'
   Source: SourceFile:0
-- ID: Property:2030
+- ID: Property:2026
   Name: CZ_SEM.sv_user_name[0]
   Value: '"User Name"'
   Source: SourceFile:0
-- ID: Property:2031
+- ID: Property:2027
   Name: CZ_SEM.sv_file_name[0]
   Value: '"File Name"'
   Source: SourceFile:0
-- ID: Property:2032
+- ID: Property:2028
   Name: CZ_SEM.sv_file_name[1]
   Value: '"Control1_ 01.tif"'
   Source: SourceFile:0
-- ID: Property:2033
+- ID: Property:2029
   Name: CZ_SEM.sv_image_path[0]
   Value: '"Images"'
   Source: SourceFile:0
-- ID: Property:2034
+- ID: Property:2030
   Name: CZ_SEM.sv_image_path[1]
   Value: '"d:\\user\\ischimmel\\acta 2026\\group a\\"'
   Source: SourceFile:0
-- ID: Property:2035
+- ID: Property:2031
   Name: CZ_SEM.sv_sample_id[0]
   Value: '"Sample ID"'
   Source: SourceFile:0
-- ID: Property:2036
+- ID: Property:2032
   Name: CZ_SEM.sv_sample_id[1]
   Value: '""'
   Source: SourceFile:0

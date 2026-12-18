@@ -252,7 +252,7 @@ in the documentation describes them in full.
   (`src/imaging_metadata_converter/models/model_index.json`), what the mapper
   uses of the model; rerun it after a change to the model.
 - `scripts/metaseed_generator.py` - generates the metaseed profile
-  `profile/imaging.metaseed.yaml` (`imaging` 2.2; 1.1 is published on the
+  `profile/imaging.metaseed.yaml` (`imaging` 2.3; 1.1 is published on the
   metaseed Hub) from the model; rerun it after a change to the model.
 - `scripts/dataset_exporter.py` - exports each example as a metaseed dataset
   of the profile into `export/`, with every value the model has no field for

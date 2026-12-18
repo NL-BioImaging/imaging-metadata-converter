@@ -480,6 +480,9 @@ Gatan 3View DM4; RosettaSciIO's Zeiss Merlin left out, GPL-3.0) and the user's Z
 - ZEISS's Cycle Time as FrameTime (user, 2026-12-18): one frame's time, its lines times the line time in both
   examples; Secs and Mins are now spellings of s and min. ZEISS's Mag and Gatan's Indicated Magnification as
   Objective.Magnification, as the Talos's STEM magnification.
+- Model 2.3.0 (user, 2026-12-18): ElectronBeamSettings.FilamentCurrent from ZEISS's Fil I (measured; Fil I Target
+  stays). ZEISS's Ext I Monitor as EmissionCurrent: the current a Schottky emitter gives to its extractor, as
+  xT's EmissionCurrent (96-222 uA in its examples, ZEISS's 150.4 and 84.5 uA).
 - Gatan DM's core values: the pixel size from ImageData.Calibrations.Dimension[0] and [1] (an index rule on a list of
   records, new), size, voltage, working distance, probe current, aperture size, field of view, dwell (DigiScan's
   Sample Time, us), rotation, detector, and the date from DataBar's Acquisition Time (OS), a Windows FILETIME (written
@@ -548,8 +551,8 @@ Open:
       voltage is -5 kV (it writes the gun's sign); Cikteq's Beam.RealAbsCurrent is -64.38 with no unit, its
       Beam.BeamType a code ("1"); empty xT values (EmissionCurrent '') export as an empty object.
 - [ ] Not read: HEU-MatCHMaker's Hitachi and JEOL examples keep their metadata in a .txt beside the image.
-- [ ] ZEISS left unmapped: Fil I, Beam Current (uA, the
-      gun's?), Serial No. ("Sigma 300-06-05", model and serial in one, as Fibics' Image.Machine). Gatan's chamber
+- [ ] ZEISS left unmapped: Beam Current (80 uA in both examples, a setting whose meaning on a field-emission gun
+      is not known; user: leave it until it is), Serial No. ("Sigma 300-06-05", model and serial in one, as Fibics' Image.Machine). Gatan's chamber
       pressure is in Torr, and the Vacuum fields have no unit beside them, so it is left unmapped.
 - Not mapped, meaning unclear (criteria 4): xT's Specimen.SpecimenCurrent (one vendor), Fibics Image.Machine
   ("Crossbeam 540-47-62": the model plus what may be a serial), Fibics BeamInfo items ("BeamI 1500.0 pA").

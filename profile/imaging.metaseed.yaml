@@ -1,6 +1,6 @@
 name: imaging
-version: '2.2'
-description: 'Generated from imaging 2.2.0 (https://github.com/NL-BioImaging/imaging-metadata-converter/models/imaging). Microscopy
+version: '2.3'
+description: 'Generated from imaging 2.3.0 (https://github.com/NL-BioImaging/imaging-metadata-converter/models/imaging). Microscopy
   imaging metadata, based on the LiMi (4DN-BINA-OME) model 2.01.1, as its JSON schemas state: converted from reference/LiMi_XMLSchema.xsd
   (schema version 02.00, namespace http://www.NamespaceTest.org/Schemas/NBO/2020-11).'
 root_entity: OME
@@ -28261,6 +28261,13 @@ entities:
     - name: EmissionCurrent
       type: entity
       required: false
+      items: Quantity
+      owns: true
+    - name: FilamentCurrent
+      type: entity
+      required: false
+      description: The current heating the electron source's filament or emitter, as measured (ZEISS's Fil I); the gun's setting
+        rather than the beam's current, which is Current.
       items: Quantity
       owns: true
     - name: ConvergenceAngle

@@ -1199,8 +1199,6 @@ CZ_SEM:
   - kV
   ap_extcurrent:
   - Ext I Monitor
-  - 84.5
-  - µA
   ap_actuallens:
   - Liner Tube
   - 8.0
@@ -2181,8 +2179,6 @@ CZ_SEM:
   - °
   ap_actualcurrent:
   - Fil I
-  - 2.289
-  - A
   ap_actualkv:
   - EHT
   ap_stage_at_m:
@@ -2260,6 +2256,12 @@ Image:
     Shift:
       Y: -64.7
       X: 58.0
+    EmissionCurrent:
+      Value: 84.5
+      Unit: µA
+    FilamentCurrent:
+      Value: 2.289
+      Unit: A
     AccelerationVoltage:
       Value: 10.0
       Unit: kV
@@ -3200,9 +3202,9 @@ SourceMap:
   CZ_SEM.ap_nominalext[0]: CZ_SEM.ap_nominalext[0]
   CZ_SEM.ap_nominalext[1]: CZ_SEM.ap_nominalext[1]
   CZ_SEM.ap_nominalext[2]: CZ_SEM.ap_nominalext[2]
+  Image.ElectronBeamSettings.EmissionCurrent.Value: CZ_SEM.ap_extcurrent[1]
+  Image.ElectronBeamSettings.EmissionCurrent.Unit: CZ_SEM.ap_extcurrent[2]
   CZ_SEM.ap_extcurrent[0]: CZ_SEM.ap_extcurrent[0]
-  CZ_SEM.ap_extcurrent[1]: CZ_SEM.ap_extcurrent[1]
-  CZ_SEM.ap_extcurrent[2]: CZ_SEM.ap_extcurrent[2]
   CZ_SEM.ap_actuallens[0]: CZ_SEM.ap_actuallens[0]
   CZ_SEM.ap_actuallens[1]: CZ_SEM.ap_actuallens[1]
   CZ_SEM.ap_actuallens[2]: CZ_SEM.ap_actuallens[2]
@@ -3939,9 +3941,9 @@ SourceMap:
   Plane.RawStage.Rotation: CZ_SEM.ap_stage_at_r[1]
   CZ_SEM.ap_stage_at_r[0]: CZ_SEM.ap_stage_at_r[0]
   CZ_SEM.ap_stage_at_r[1]: CZ_SEM.ap_stage_at_r[2]
+  Image.ElectronBeamSettings.FilamentCurrent.Value: CZ_SEM.ap_actualcurrent[1]
+  Image.ElectronBeamSettings.FilamentCurrent.Unit: CZ_SEM.ap_actualcurrent[2]
   CZ_SEM.ap_actualcurrent[0]: CZ_SEM.ap_actualcurrent[0]
-  CZ_SEM.ap_actualcurrent[1]: CZ_SEM.ap_actualcurrent[1]
-  CZ_SEM.ap_actualcurrent[2]: CZ_SEM.ap_actualcurrent[2]
   Image.ElectronBeamSettings.AccelerationVoltage.Value: CZ_SEM.ap_actualkv[1]
   Image.ElectronBeamSettings.AccelerationVoltage.Unit: CZ_SEM.ap_actualkv[2]
   CZ_SEM.ap_actualkv[0]: CZ_SEM.ap_actualkv[0]

@@ -2463,8 +2463,6 @@ CZ_SEM:
   - °C
   ap_extcurrent:
   - Ext I Monitor
-  - 150.4
-  - µA
   ap_aperture_x:
   - Aperture at X
   - 0.0
@@ -2806,8 +2804,6 @@ CZ_SEM:
   - Stage at Y
   ap_actualcurrent:
   - Fil I
-  - 2.31
-  - A
   ap_stage_at_x:
   - Stage at X
   ap_actualkv:
@@ -2932,9 +2928,15 @@ Image:
     Current:
       Value: 210
       Unit: pA
+    EmissionCurrent:
+      Value: 150.4
+      Unit: µA
     WorkingDistance:
       Value: 4.7
       Unit: mm
+    FilamentCurrent:
+      Value: 2.31
+      Unit: A
     AccelerationVoltage:
       Value: 3.0
       Unit: kV
@@ -4749,9 +4751,9 @@ SourceMap:
   CZ_SEM.ap_asap_dfe4_temperature[0]: CZ_SEM.ap_asap_dfe4_temperature[0]
   CZ_SEM.ap_asap_dfe4_temperature[1]: CZ_SEM.ap_asap_dfe4_temperature[1]
   CZ_SEM.ap_asap_dfe4_temperature[2]: CZ_SEM.ap_asap_dfe4_temperature[2]
+  Image.ElectronBeamSettings.EmissionCurrent.Value: CZ_SEM.ap_extcurrent[1]
+  Image.ElectronBeamSettings.EmissionCurrent.Unit: CZ_SEM.ap_extcurrent[2]
   CZ_SEM.ap_extcurrent[0]: CZ_SEM.ap_extcurrent[0]
-  CZ_SEM.ap_extcurrent[1]: CZ_SEM.ap_extcurrent[1]
-  CZ_SEM.ap_extcurrent[2]: CZ_SEM.ap_extcurrent[2]
   CZ_SEM.ap_aperture_x[0]: CZ_SEM.ap_aperture_x[0]
   CZ_SEM.ap_aperture_x[1]: CZ_SEM.ap_aperture_x[1]
   CZ_SEM.ap_aperture_x[2]: CZ_SEM.ap_aperture_x[2]
@@ -5020,9 +5022,9 @@ SourceMap:
   Plane.RawStage.PositionY: CZ_SEM.ap_stage_at_y[1]
   Plane.RawStage.PositionYUnit: CZ_SEM.ap_stage_at_y[2]
   CZ_SEM.ap_stage_at_y[0]: CZ_SEM.ap_stage_at_y[0]
+  Image.ElectronBeamSettings.FilamentCurrent.Value: CZ_SEM.ap_actualcurrent[1]
+  Image.ElectronBeamSettings.FilamentCurrent.Unit: CZ_SEM.ap_actualcurrent[2]
   CZ_SEM.ap_actualcurrent[0]: CZ_SEM.ap_actualcurrent[0]
-  CZ_SEM.ap_actualcurrent[1]: CZ_SEM.ap_actualcurrent[1]
-  CZ_SEM.ap_actualcurrent[2]: CZ_SEM.ap_actualcurrent[2]
   Plane.RawStage.PositionX: CZ_SEM.ap_stage_at_x[1]
   Plane.RawStage.PositionXUnit: CZ_SEM.ap_stage_at_x[2]
   CZ_SEM.ap_stage_at_x[0]: CZ_SEM.ap_stage_at_x[0]

@@ -6,7 +6,7 @@ description: Metadata beyond LiMi that the source files hold, mostly electron mi
   the imaging model's classes use; each field's schema_extended_path annotation is its path in
   schema.extended.json. Values of type object in schema.extended.json are strings here (annotation
   source_type), arrays multivalued strings.
-version: 2.2.0
+version: 2.3.0
 prefixes:
   linkml: https://w3id.org/linkml/
   imaging: https://github.com/NL-BioImaging/imaging-metadata-converter/models/imaging/
@@ -417,6 +417,11 @@ classes:
         range: Quantity
         inlined: true
       EmissionCurrent:
+        range: Quantity
+        inlined: true
+      FilamentCurrent:
+        description: The current heating the electron source's filament or emitter, as measured (ZEISS's Fil I); the
+          gun's setting rather than the beam's current, which is Current.
         range: Quantity
         inlined: true
       ConvergenceAngle:
