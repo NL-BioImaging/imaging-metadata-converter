@@ -18,6 +18,8 @@ except ImportError:
 
 # the one kind of error the exports are known to have: LiMi's own required fields the sources do not state
 REQUIRED_RULE = 'required_fields'
+# metaseed reloads the profile and builds a model for every record it validates, minutes for all exports
+VALIDATE_EXPORTS = os.environ.get('VALIDATE_EXPORTS') == '1'
 
 
 @unittest.skipIf(metaseed_validate is None, 'metaseed is not installed')
@@ -48,6 +50,7 @@ class MetaseedValidationTest(unittest.TestCase):
                 os.environ[key] = value
         shutil.rmtree(cls.data_dir, ignore_errors=True)
 
+    @unittest.skipUnless(VALIDATE_EXPORTS, 'set VALIDATE_EXPORTS=1 to validate every export with metaseed')
     def test_exports_have_no_errors_but_missing_required_fields(self):
         export_files = sorted(glob.glob(os.path.join(EXPORT_DIR, '*.yaml')))
         self.assertTrue(export_files)

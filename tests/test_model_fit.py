@@ -32,6 +32,10 @@ class ModelFitTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.context = model_fit.FitContext()
+        # analysed once for all tests: each analysis of every example takes seconds
+        cls.results = model_fit.analyse_examples(cls.context)
+        cls.fits = [model_fit.ExampleFit(export.stem, yaml.safe_load(export.read_text(encoding='utf-8')), cls.context)
+                    for export in sorted(model_fit.EXPORT_DIR.glob('*.yaml'))]
 
     def test_each_value_is_placed_in_its_category(self):
         dataset = {
@@ -80,8 +84,7 @@ class ModelFitTest(unittest.TestCase):
         self.assertEqual(fit.value_categories['Date'], 'rule')
 
     def test_every_source_value_of_every_example_is_counted_once(self):
-        for export in sorted(model_fit.EXPORT_DIR.glob('*.yaml')):
-            fit = model_fit.ExampleFit(export.stem, yaml.safe_load(export.read_text(encoding='utf-8')), self.context)
+        for fit in self.fits:
             with self.subTest(example=fit.name):
                 example = model_fit.EXAMPLES_DIR / f'{fit.name}.json'
                 leaves = model_fit.source_values(example)
@@ -109,7 +112,7 @@ class ModelFitTest(unittest.TestCase):
         self.assertEqual(stats['records'], {'total': 3, 'traced': 2})
 
     def test_every_example_is_kept_and_traced_in_full(self):
-        for stats in model_fit.analyse_examples(self.context):
+        for stats in self.results:
             with self.subTest(example=stats['name']):
                 self.assertEqual((stats['kept'], stats['traced']), (1.0, 1.0))
                 self.assertEqual(stats['values']['kept'], stats['values']['input'])
@@ -117,14 +120,13 @@ class ModelFitTest(unittest.TestCase):
     def test_a_source_dict_is_analysed_as_its_export_is(self):
         name = 'EMSIS Xarosa'
         metadata = json.loads((model_fit.EXAMPLES_DIR / f'{name}.json').read_text(encoding='utf-8'))
-        exported = next(stats for stats in model_fit.analyse_examples(self.context) if stats['name'] == name)
+        exported = next(stats for stats in self.results if stats['name'] == name)
 
         self.assertEqual(model_fit.analyse_metadata(metadata, name, self.context), exported)
 
     def test_every_out_of_scope_pattern_names_a_key_of_some_example(self):
         keys = set()
-        for export in model_fit.EXPORT_DIR.glob('*.yaml'):
-            fit = model_fit.ExampleFit(export.stem, yaml.safe_load(export.read_text(encoding='utf-8')), self.context)
+        for fit in self.fits:
             keys |= set(fit.key_categories)
         for kind, patterns in self.context.out_of_scope.items():
             for pattern in patterns:
@@ -145,9 +147,9 @@ class ModelFitTest(unittest.TestCase):
     def test_page_fills_in(self):
         page = (ROOT / 'docs' / 'model-fit.md').read_text(encoding='utf-8')
         self.assertIn('{{ model.fit }}', page)
-        filled = docs_data.fill(page, {'fit': model_fit.render(self.context.data)})
+        filled = docs_data.fill(page, {'fit': model_fit.render(results=self.results)})
         self.assertNotIn('{{', filled)
-        for stats in model_fit.analyse_examples(self.context):
+        for stats in self.results:
             self.assertIn(f"| {stats['name']} |", filled)
 
 

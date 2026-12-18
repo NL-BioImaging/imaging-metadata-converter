@@ -181,10 +181,10 @@ nested form: `MetaseedClient(...)._facade.load_nested(document)`, then
   requirements (identifiers, names, pixel dimensions, objective and detector
   specifications, the Image's references to Instrument, Experiment, Sample and
   AcquisitionSoftware). No type, format, constraint or unknown-field error.
-- metaseed makes a new profile loader, with an empty cache, for every nested
-  entity it validates, and re-parses the whole profile each time (hours for a
-  TALOS file). The test shares one cache between them, which gives the same
-  result in seconds.
+  metaseed reloads the profile and builds a model for every record it
+  validates, which takes minutes over all the exports, so this check runs only
+  with `VALIDATE_EXPORTS=1` set; run it after changing the model or the
+  exporter.
 - No data lost: every value of every example is found again, with its type,
   in the exported dataset as a typed field or a Property, both in memory and
   after writing.
@@ -198,7 +198,8 @@ python scripts/metaseed_generator.py    # model -> profile/imaging.metaseed.yaml
 python scripts/convert_examples.py      # examples -> output/, as YAML
 python scripts/dataset_exporter.py      # examples -> export/, metaseed datasets
 python scripts/model_fit.py             # export/ -> how well each example fits the model
-python -m pytest tests                  # all of the checks above
+python -m pytest tests                  # all of the checks above but the exports' validation
+VALIDATE_EXPORTS=1 python -m pytest tests/test_metaseed_validation.py   # that validation too
 ```
 
 The tests of the XSD conversion need `linkml`, and the dataset validation

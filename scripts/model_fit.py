@@ -399,9 +399,9 @@ def details(result):
     return '\n\n'.join(parts) or 'Every key is covered.'
 
 
-def render(data=None, export_dir=EXPORT_DIR):
-    """The model fit page's tables, as Markdown."""
-    results = analyse_examples(FitContext(data), export_dir)
+def render(data=None, export_dir=EXPORT_DIR, results=None):
+    """The model fit page's tables, as Markdown, of `results` if analysed already."""
+    results = results if results is not None else analyse_examples(FitContext(data), export_dir)
     sections = [summary_table(results), '## Fields filled', fields_table(results), '## Per example']
     for result in results:
         sections.append(f"<details markdown>\n<summary>{result['name']}: {_percent(result['coverage']['keys'])} of "
