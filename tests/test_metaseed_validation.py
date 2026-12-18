@@ -107,6 +107,12 @@ class ProfileCompatibilityTest(unittest.TestCase):
         if comparison.required_bump == 'minor':
             self.assertGreater(new[:2], old[:2], f'changes to the data need a new minor version:\n{changes}')
 
+    def test_the_package_version_matches_the_model_version(self):
+        from imaging_metadata_converter import __version__
+        with open(PROFILE_FILE, encoding='utf-8') as file:
+            model_version = yaml.load(file, Loader=getattr(yaml, 'CSafeLoader', yaml.SafeLoader))['version']
+        self.assertEqual(version_parts(__version__)[:2], version_parts(model_version)[:2])
+
 
 if __name__ == '__main__':
     unittest.main()

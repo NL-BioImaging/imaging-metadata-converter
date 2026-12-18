@@ -96,6 +96,10 @@ copy in `profile/baseline/` (`imaging-<version>.metaseed.yaml`): a breaking
 change needs a new major version, any other change to the data a new minor
 one. When a version is released, add a copy of its profile there.
 
+The package's major and minor version are the model's: a release with a new
+model version takes that version, and a release with fixes only bumps the
+patch (2.3.1 still ships model 2.3.0).
+
 - 0.1 to 0.2: no breaking change. 0.2 added the LiMi tiers (458 fields no
   longer required through them).
 - 0.2 to 1.0: 16 breaking changes, all intended: the EM groups moved from
