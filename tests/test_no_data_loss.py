@@ -17,14 +17,13 @@ import sys
 import tempfile
 import unittest
 
-import yaml
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCRIPTS_DIR = os.path.join(REPO_ROOT, 'scripts')
 if SCRIPTS_DIR not in sys.path:
     sys.path.insert(0, SCRIPTS_DIR)
 
-from dataset_exporter import DatasetExporter, export_file
+from dataset_exporter import DatasetExporter, export_file, read_dataset
 from imaging_metadata_converter import SOURCE_MAP_KEY, AcquisitionMetadataMapper
 
 
@@ -168,7 +167,6 @@ class NoDataLossTest(unittest.TestCase):
                 self.assertEqual(problems, [], '\n'.join(problems))
 
 
-
 def recovered_from_dataset(dataset):
     """({source path: [values]}, [derived-from part lists]) as the dataset records them, from its
     SourceMappings and Properties; a combined value is derived from the parts it names."""
@@ -256,8 +254,7 @@ class DatasetNoDataLossTest(unittest.TestCase):
                     source = read_json(source_file)
                     output_file = os.path.join(directory, os.path.basename(source_file) + '.yaml')
                     export_file(source_file, output_file, self.mapper, self.exporter)
-                    with open(output_file, encoding='utf-8') as file:
-                        problems = missing_from_dataset(source, yaml.safe_load(file))
+                    problems = missing_from_dataset(source, read_dataset(output_file))
                     self.assertEqual(problems, [], '\n'.join(problems))
 
 

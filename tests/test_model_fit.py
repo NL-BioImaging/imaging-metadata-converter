@@ -4,13 +4,13 @@ import unittest
 from fnmatch import fnmatchcase
 from pathlib import Path
 
-import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'scripts'))
 
 import docs_data
 import model_fit
+from dataset_exporter import read_dataset
 
 
 def mapping(field, source, derived_from=None):
@@ -34,7 +34,7 @@ class ModelFitTest(unittest.TestCase):
         cls.context = model_fit.FitContext()
         # analysed once for all tests: each analysis of every example takes seconds
         cls.results = model_fit.analyse_examples(cls.context)
-        cls.fits = [model_fit.ExampleFit(export.stem, yaml.safe_load(export.read_text(encoding='utf-8')), cls.context)
+        cls.fits = [model_fit.ExampleFit(export.stem, read_dataset(export), cls.context)
                     for export in sorted(model_fit.EXPORT_DIR.glob('*.yaml'))]
 
     def test_each_value_is_placed_in_its_category(self):

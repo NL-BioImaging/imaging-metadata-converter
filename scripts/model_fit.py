@@ -337,7 +337,8 @@ def analyse_metadata(metadata, name='', context=None):
 def analyse_examples(context=None, export_dir=EXPORT_DIR):
     """analyse() of every dataset in `export_dir` against its example, in name order."""
     context = context or FitContext()
-    return [analyse(yaml.safe_load(path.read_text(encoding='utf-8')), _example(path.stem), context, path.stem)
+    from dataset_exporter import read_dataset
+    return [analyse(read_dataset(path), _example(path.stem), context, path.stem)
             for path in sorted(Path(export_dir).glob('*.yaml'), key=lambda path: path.stem.lower())]
 
 

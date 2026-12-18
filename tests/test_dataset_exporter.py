@@ -11,10 +11,9 @@ SCRIPTS_DIR = os.path.join(REPO_ROOT, 'scripts')
 if SCRIPTS_DIR not in sys.path:
     sys.path.insert(0, SCRIPTS_DIR)
 
-import yaml
 
 from dataset_exporter import (PROVENANCE_ENTITIES, SOURCE_DIR as SOURCES_DIR, TARGET_DIR as EXPORT_DIR,
-                              DatasetExporter, export_file, fits)
+                              DatasetExporter, export_file, fits, read_dataset)
 from imaging_metadata_converter import AcquisitionMetadataMapper
 from imaging_metadata_converter.ModelPaths import ModelPaths
 from metaseed_generator import DEFAULT_PROFILE_FILE as PROFILE_FILE
@@ -25,9 +24,9 @@ def read_json(filename):
         return json.load(file)
 
 
-def read_yaml(filename):
+def read_text(filename):
     with open(filename, encoding='utf-8') as file:
-        return yaml.safe_load(file)
+        return file.read()
 CHECKSUM = '0' * 64
 
 
@@ -244,8 +243,8 @@ class ExportFolderTest(unittest.TestCase):
                 with self.subTest(source=name):
                     fresh = os.path.join(directory, name)
                     export_file(source_file, fresh, mapper, exporter)
-                    self.assertEqual(read_yaml(os.path.join(EXPORT_DIR, name)), read_yaml(fresh),
-                                     self.REGENERATE)
+                    # as text: reading both back as YAML took most of this test's time
+                    self.assertEqual(read_text(os.path.join(EXPORT_DIR, name)), read_text(fresh), self.REGENERATE)
 
     def test_every_derived_value_fits_its_field(self):
         """A value the mapper derives for a model field must fit it: one kept as a Property instead was written in
@@ -274,7 +273,7 @@ class ExportFolderTest(unittest.TestCase):
 
         for export in sorted(glob.glob(os.path.join(EXPORT_DIR, '*.yaml'))):
             with self.subTest(export=os.path.basename(export)):
-                self.assertEqual(list(derived_properties(read_yaml(export))), [])
+                self.assertEqual(list(derived_properties(read_dataset(export))), [])
 
 
 if __name__ == '__main__':

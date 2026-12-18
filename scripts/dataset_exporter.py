@@ -299,6 +299,13 @@ def _parses(parse, text):
         return False
 
 
+def read_dataset(filename):
+    """A dataset YAML file export_file() wrote, read with libyaml's loader where installed: Python's own takes
+    seconds for the larger exports."""
+    with open(filename, encoding='utf-8') as file:
+        return yaml.load(file, Loader=getattr(yaml, 'CSafeLoader', yaml.SafeLoader))
+
+
 def export_file(source_file, output_file, mapper, exporter):
     """Convert one source JSON file and write its dataset to the YAML `output_file`; returns the dataset."""
     with open(source_file, encoding='utf-8') as file:
