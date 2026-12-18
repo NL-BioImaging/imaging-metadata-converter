@@ -1,0 +1,47 @@
+Instrument:
+  Manufacturer: Sartorius
+  Model: IncuCyte S3
+AcquisitionSoftware:
+  Version: 2020B Rev1
+GenericDetector:
+  Model: acA1920-155umEBS
+Objective:
+  Magnification: 10.0
+FLRAcqStrategy:
+  AcqChan:
+  - Index: 1
+    ExposureTimes:
+    - Time: 0.0
+    - Time: 0.0
+    FramesPerExposure:
+    - Frames: 0
+    - Frames: 0
+  - Index: 2
+    ExposureTimes:
+    - Time:
+      - 509.5
+      - 15.9
+    - Time: 0.0
+    FramesPerExposure:
+    - Frames:
+      - 1
+      - 6
+    - Frames: 0
+SourceMap:
+  Instrument.Manufacturer: manufacturer
+  Instrument.Model: model
+  AcquisitionSoftware.Version: version
+  GenericDetector.Model: cameraname
+  Objective.Magnification: magnification
+  FLRAcqStrategy.AcqChan[0].Index: FLRAcqStrategy.AcqChan[0].Index
+  FLRAcqStrategy.AcqChan[0].ExposureTimes[0].Time: FLRAcqStrategy.AcqChan[0].ExposureTimes[0].Time
+  FLRAcqStrategy.AcqChan[0].ExposureTimes[1].Time: FLRAcqStrategy.AcqChan[0].ExposureTimes[1].Time
+  FLRAcqStrategy.AcqChan[0].FramesPerExposure[0].Frames: FLRAcqStrategy.AcqChan[0].FramesPerExposure[0].Frames
+  FLRAcqStrategy.AcqChan[0].FramesPerExposure[1].Frames: FLRAcqStrategy.AcqChan[0].FramesPerExposure[1].Frames
+  FLRAcqStrategy.AcqChan[1].Index: FLRAcqStrategy.AcqChan[1].Index
+  FLRAcqStrategy.AcqChan[1].ExposureTimes[0].Time[0]: FLRAcqStrategy.AcqChan[1].ExposureTimes[0].Time[0]
+  FLRAcqStrategy.AcqChan[1].ExposureTimes[0].Time[1]: FLRAcqStrategy.AcqChan[1].ExposureTimes[0].Time[1]
+  FLRAcqStrategy.AcqChan[1].ExposureTimes[1].Time: FLRAcqStrategy.AcqChan[1].ExposureTimes[1].Time
+  FLRAcqStrategy.AcqChan[1].FramesPerExposure[0].Frames[0]: FLRAcqStrategy.AcqChan[1].FramesPerExposure[0].Frames[0]
+  FLRAcqStrategy.AcqChan[1].FramesPerExposure[0].Frames[1]: FLRAcqStrategy.AcqChan[1].FramesPerExposure[0].Frames[1]
+  FLRAcqStrategy.AcqChan[1].FramesPerExposure[1].Frames: FLRAcqStrategy.AcqChan[1].FramesPerExposure[1].Frames

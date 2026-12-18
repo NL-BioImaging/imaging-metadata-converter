@@ -1,0 +1,55 @@
+{
+    "manufacturer": "Sartorius",
+    "model": "IncuCyte S3",
+    "version": "2020B Rev1",
+    "cameraname": "acA1920-155umEBS",
+    "magnification": 10.0,
+    "FLRAcqStrategy": {
+        "AcqChan": [
+            {
+                "Index": 1,
+                "ExposureTimes": [
+                    {
+                        "Time": 0.0
+                    },
+                    {
+                        "Time": 0.0
+                    }
+                ],
+                "FramesPerExposure": [
+                    {
+                        "Frames": 0
+                    },
+                    {
+                        "Frames": 0
+                    }
+                ]
+            },
+            {
+                "Index": 2,
+                "ExposureTimes": [
+                    {
+                        "Time": [
+                            509.5,
+                            15.9
+                        ]
+                    },
+                    {
+                        "Time": 0.0
+                    }
+                ],
+                "FramesPerExposure": [
+                    {
+                        "Frames": [
+                            1,
+                            6
+                        ]
+                    },
+                    {
+                        "Frames": 0
+                    }
+                ]
+            }
+        ]
+    }
+}

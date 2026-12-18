@@ -1,0 +1,81 @@
+ID: OME:0
+Image:
+- SourceFile:
+  - ID: SourceFile:0
+    Name: Sartorius Incucyte S3.json
+    Checksum: 2484375343fad48603cab1f6b240b9fd5caaab447901cbfd268d21e1308b868a
+    Format: json
+    Mapping:
+    - ID: SourceMapping:0
+      Field: Instrument[0].Manufacturer
+      Source: manufacturer
+    - ID: SourceMapping:1
+      Field: Instrument[0].Model
+      Source: model
+    - ID: SourceMapping:2
+      Field: Instrument[0].AcquisitionSoftware[0].Version
+      Source: version
+    - ID: SourceMapping:3
+      Field: Instrument[0].GenericDetector[0].Model
+      Source: cameraname
+    - ID: SourceMapping:4
+      Field: Instrument[0].Objective[0].Magnification
+      Source: magnification
+Instrument:
+- Manufacturer: Sartorius
+  Model: IncuCyte S3
+  AcquisitionSoftware:
+  - Version: 2020B Rev1
+  GenericDetector:
+  - Model: acA1920-155umEBS
+  Objective:
+  - Magnification: 10.0
+CustomProperties:
+- ID: Property:0
+  Name: FLRAcqStrategy.AcqChan[0].Index
+  Value: '1'
+  Source: SourceFile:0
+- ID: Property:1
+  Name: FLRAcqStrategy.AcqChan[0].ExposureTimes[0].Time
+  Value: '0.0'
+  Source: SourceFile:0
+- ID: Property:2
+  Name: FLRAcqStrategy.AcqChan[0].ExposureTimes[1].Time
+  Value: '0.0'
+  Source: SourceFile:0
+- ID: Property:3
+  Name: FLRAcqStrategy.AcqChan[0].FramesPerExposure[0].Frames
+  Value: '0'
+  Source: SourceFile:0
+- ID: Property:4
+  Name: FLRAcqStrategy.AcqChan[0].FramesPerExposure[1].Frames
+  Value: '0'
+  Source: SourceFile:0
+- ID: Property:5
+  Name: FLRAcqStrategy.AcqChan[1].Index
+  Value: '2'
+  Source: SourceFile:0
+- ID: Property:6
+  Name: FLRAcqStrategy.AcqChan[1].ExposureTimes[0].Time[0]
+  Value: '509.5'
+  Source: SourceFile:0
+- ID: Property:7
+  Name: FLRAcqStrategy.AcqChan[1].ExposureTimes[0].Time[1]
+  Value: '15.9'
+  Source: SourceFile:0
+- ID: Property:8
+  Name: FLRAcqStrategy.AcqChan[1].ExposureTimes[1].Time
+  Value: '0.0'
+  Source: SourceFile:0
+- ID: Property:9
+  Name: FLRAcqStrategy.AcqChan[1].FramesPerExposure[0].Frames[0]
+  Value: '1'
+  Source: SourceFile:0
+- ID: Property:10
+  Name: FLRAcqStrategy.AcqChan[1].FramesPerExposure[0].Frames[1]
+  Value: '6'
+  Source: SourceFile:0
+- ID: Property:11
+  Name: FLRAcqStrategy.AcqChan[1].FramesPerExposure[1].Frames
+  Value: '0'
+  Source: SourceFile:0

@@ -106,6 +106,8 @@
         "unit": "m"
     },
     "magnification": "Objective.Magnification",
+    "instrument_name": "Instrument.Name",
+    "serial_number": "Instrument.CatalogNumber",
     "cameraname": "GenericDetector.Model",
     "picturetype": "Image.Type",
     "time": "Image.AcquisitionDate",

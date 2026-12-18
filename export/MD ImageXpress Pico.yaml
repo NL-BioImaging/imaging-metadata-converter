@@ -1,0 +1,30 @@
+ID: OME:0
+Image:
+- SourceFile:
+  - ID: SourceFile:0
+    Name: MD ImageXpress Pico.json
+    Checksum: 40703b2df8fccfc51ee3430f8eedb31244f9b3e5bf699c9e3cb6a5d97fbeca57
+    Format: json
+    Mapping:
+    - ID: SourceMapping:0
+      Field: Instrument[0].Manufacturer
+      Source: manufacturer
+    - ID: SourceMapping:1
+      Field: Instrument[0].Model
+      Source: model
+    - ID: SourceMapping:2
+      Field: Instrument[0].Name
+      Source: instrument_name
+    - ID: SourceMapping:3
+      Field: Instrument[0].CatalogNumber
+      Source: serial_number
+    - ID: SourceMapping:4
+      Field: Instrument[0].Objective[0].Magnification
+      Source: magnification
+Instrument:
+- Manufacturer: Molecular Devices, LLC
+  Model: IX Pico
+  Name: IXP-38-570-5060
+  CatalogNumber: C400AD1D99C5
+  Objective:
+  - Magnification: 20.0

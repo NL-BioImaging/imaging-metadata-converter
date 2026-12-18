@@ -1,0 +1,13 @@
+Instrument:
+  Manufacturer: Molecular Devices, LLC
+  Model: IX Pico
+  Name: IXP-38-570-5060
+  CatalogNumber: C400AD1D99C5
+Objective:
+  Magnification: 20.0
+SourceMap:
+  Instrument.Manufacturer: manufacturer
+  Instrument.Model: model
+  Instrument.Name: instrument_name
+  Instrument.CatalogNumber: serial_number
+  Objective.Magnification: magnification

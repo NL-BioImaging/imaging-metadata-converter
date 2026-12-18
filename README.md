@@ -173,6 +173,8 @@ by `tests/test_examples.py` and handy as input while extending the mappings:
 | `lif_metadata.json`, `lif_tilescan_metadata.json` | Leica LIF (LAS X) |
 | `lif_sp5_metadata.json` | Leica LIF (LAS AF, a TCS SP5) |
 | `lif_lmd7_metadata.json` | Leica LIF (LMD7 laser microdissection) |
+| `MD ImageXpress Pico.json` | Molecular Devices ImageXpress Pico, from its experiment database (CellReporterXpress), as [biomero-converter](https://github.com/NL-BioImaging/biomero-converter) reads it |
+| `Sartorius Incucyte S3.json` | Sartorius Incucyte S3, from an Incucyte archive's `Diag.log` and `Acq.xml`, as [biomero-converter](https://github.com/NL-BioImaging/biomero-converter) reads it |
 | `platy_tomography.json` | BigDataViewer (SpimData) tomography |
 | `svs_metadata.json` | Aperio SVS |
 
