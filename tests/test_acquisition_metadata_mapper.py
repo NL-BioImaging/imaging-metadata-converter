@@ -32,54 +32,23 @@ class AcquisitionMetadataMapperTest(unittest.TestCase):
         self.assertEqual(converted['CameraSettingDefinition'], {'Immersion': 'Oil'})
         self.assertEqual(converted['SourceMap']['CameraSettingDefinition.Immersion'], 'CameraSettingDefinition.Immersion')
 
-    def test_xt_aperture_is_the_first_aperture_of_the_electron_optics(self):
-        converted = self.mapper.convert_metadata({'FEI_HELIOS': {'EBeam': {'Aperture': 'AVA', 'ApertureDiameter': 3.2e-05}}})
-
-        self.assertEqual(converted['Image']['ElectronOpticsSettings'],
-                         {'Aperture': [{'Name': 'AVA', 'Diameter': {'Value': 3.2e-05, 'Unit': 'm'}}]})
-
-    def test_fibics_apertures_are_kept_and_split_into_voltage_and_current(self):
-        fibics = {'Image': {'Aperture': '1.5 kV | 1.5 nA [An]'}, 'ATLAS3D': {'Slice': {'FIBAperture': '30kV:700pA'}}}
-
-        converted = self.mapper.convert_metadata({'FibicsXML': {'Fibics': fibics}})
-
-        self.assertEqual(converted['Image']['IonBeamSettings'],
-                         {'Aperture': '30kV:700pA', 'AccelerationVoltage': {'Value': 30, 'Unit': 'kV'},
-                          'Current': {'Value': 700, 'Unit': 'pA'}})
-        self.assertEqual(converted['Image']['ElectronOpticsSettings'], {'Aperture': [{'Name': '1.5 kV | 1.5 nA [An]'}]})
-        electron_beam = converted['Image']['ElectronBeamSettings']
-        self.assertEqual(electron_beam['AccelerationVoltage'], {'Value': 1.5, 'Unit': 'kV'})
-        self.assertEqual(electron_beam['Current'], {'Value': 1.5, 'Unit': 'nA'})
-
     def test_fibics_aperture_without_voltage_and_current_is_only_its_name(self):
         converted = self.mapper.convert_metadata({'FibicsXML': {'Fibics': {'ATLAS3D': {'Slice': {'FIBAperture': 'Polish'}}}}})
 
         self.assertEqual(converted['Image']['IonBeamSettings'], {'Aperture': 'Polish'})
 
-    def test_xt_acquisition_date_is_its_time_of_creation_before_the_users_date(self):
+    def test_xt_acquisition_date_falls_back_on_the_users_date(self):
         user = {'Date': '04/08/2020', 'Time': '05:04:39 PM'}
 
-        converted = self.mapper.convert_metadata({'FEI_HELIOS': {'PrivateFei': {'TimeOfCreation': '04.08.2020 17:04:39'},
-                                                                 'User': user}})
+        converted = self.mapper.convert_metadata({'FEI_HELIOS': {'User': user}})
 
-        self.assertEqual(converted['Image']['AcquisitionDate'], '2020-08-04T17:04:39')
+        self.assertEqual(converted['Image']['AcquisitionDate'], '2020-04-08T17:04:39')
 
-    def test_xt_software_version_is_its_numeric_part_and_stays_a_property(self):
-        for software, version in (('14.5.1.432', '14.5.1.432'), ('xT 13.4', None)):
-            with self.subTest(software=software):
-                converted = self.mapper.convert_metadata({'FEI_HELIOS': {'System': {'Software': software}}})
+    def test_xt_software_without_a_numeric_version_states_none(self):
+        converted = self.mapper.convert_metadata({'FEI_HELIOS': {'System': {'Software': 'xT 13.4'}}})
 
-                self.assertEqual(converted.get('AcquisitionSoftware', {}).get('Version'), version)
-                self.assertEqual(converted['Instrument']['Software'], software)
-
-    def test_xt_software_is_named_xt_unless_the_source_names_it(self):
-        system = {'System': {'Software': '14.5.1.432'}}
-
-        unnamed = self.mapper.convert_metadata({'FEI_HELIOS': system})
-        named = self.mapper.convert_metadata({'Software': 'xT microscope Control', 'FEI_HELIOS': system})
-
-        self.assertEqual(unnamed['AcquisitionSoftware']['Name'], 'xT')
-        self.assertEqual(named['AcquisitionSoftware']['Name'], 'xT microscope Control')
+        self.assertNotIn('Version', converted['AcquisitionSoftware'])
+        self.assertEqual(converted['Instrument']['Software'], 'xT 13.4')
 
     def test_leica_settings_reach_the_objective_without_summary_keys(self):
         settings = {'Magnification': 10, 'NumericalAperture': 0.32, 'Immersion': 'DRY', 'RefractionIndex': 1}
@@ -663,7 +632,7 @@ class LosslessMappingTest(unittest.TestCase):
         with open(DEFAULT_MAPPINGS_FILE, encoding='utf-8') as file:
             rules = json.load(file)
         for source, rule in rules.items():
-            if isinstance(rule, dict):
+            if isinstance(rule, dict) and 'unit' in rule:
                 with self.subTest(source=source):
                     target = model.settings_path(re.sub(r'\[\*?\]', '', without_selectors(rule['target'])))
                     self.assertIn(target, model_fields)

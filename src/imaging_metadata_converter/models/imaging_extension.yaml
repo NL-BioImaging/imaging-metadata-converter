@@ -6,7 +6,7 @@ description: Metadata beyond LiMi that the source files hold, mostly electron mi
   the imaging model's classes use; each field's schema_extended_path annotation is its path in
   schema.extended.json. Values of type object in schema.extended.json are strings here (annotation
   source_type), arrays multivalued strings.
-version: 2.0.0
+version: 2.2.0
 prefixes:
   linkml: https://w3id.org/linkml/
   imaging: https://github.com/NL-BioImaging/imaging-metadata-converter/models/imaging/
@@ -95,6 +95,25 @@ classes:
         annotations: {schema_extended_path: Instrument.Vacuum.SystemVacuum}
       VacuumMode:
         annotations: {schema_extended_path: Instrument.Vacuum.VacuumMode}
+      ChargeCompensation:
+        range: ChargeCompensation
+        inlined: true
+  ChargeCompensation:
+    description: Gas let in near the specimen to carry away the charge the beam leaves on a non-conductive one
+      (ZEISS's charge compensation, a focal one blowing nitrogen just above a block face); low vacuum is the
+      Vacuum's VacuumMode.
+    attributes:
+      Enabled:
+        description: Whether charge compensation was on.
+        range: boolean
+      Type:
+        description: The kind of charge compensation, as the source names it (ZEISS's "Stand Alone").
+      Pressure:
+        description: The gas pressure or flow set, with the unit the source states (ZEISS's, in %).
+        range: Quantity
+        inlined: true
+      GasInjectionChannel:
+        description: The gas injection system channel that delivers the gas, as the source names it.
 
   ImageExtension:
     mixin: true
@@ -277,6 +296,20 @@ classes:
       RawStage:
         range: RawStage
         inlined: true
+      SliceDepth:
+        description: How deep this plane's slice lies in the specimen, from the first slice of a volume-EM stack,
+          as measured (Fibics Atlas 3D's ZPos); a depth within the specimen, not the stage's PositionZ.
+        range: float
+      SliceDepthUnit:
+        description: The unit of SliceDepth.
+        range: UnitsLength
+      NominalSliceDepth:
+        description: The depth in the specimen this plane's slice was planned at, from the first slice of a
+          volume-EM stack (Fibics Atlas 3D's NominalZPos); SliceDepth is the depth measured.
+        range: float
+      NominalSliceDepthUnit:
+        description: The unit of NominalSliceDepth.
+        range: UnitsLength
   RawStage:
     description: The stage's axes as its own controller reports them, beside the Plane's position, which the
       acquisition software may have offset or aligned (ZEISS Atlas's RawStage beside its Stage).
@@ -359,9 +392,14 @@ classes:
         range: float
         annotations: {schema_extended_path: ElectronBeam.Focus}
       SpotSize:
+        description: The spot size as the source states it, on the vendor's own scale (the Phenom's spotSize); a
+          number set, not a measured diameter.
         range: float
         annotations: {schema_extended_path: ElectronBeam.SpotSize}
       SpotIndex:
+        description: The number of the beam-current preset chosen, whose meaning the instrument sets (a Talos's
+          spot index; Thermo Fisher xT's Spot, each step doubling the current from a zero point the column sets,
+          so Spot 7 on an Apreo and Spot 7 on a Helios differ).
         range: integer
         annotations: {schema_extended_path: ElectronBeam.SpotIndex}
       WorkingDistance:
@@ -406,6 +444,9 @@ classes:
       Aperture:
         description: The ion beam's aperture as the source names it, often after the voltage and current it gives
           (Fibics' "30kV:700pA").
+      IonSpecies:
+        description: The ion the beam is made of, as the source names it, such as the gas a plasma FIB ionises
+          (Thermo Fisher xT's "Argon") or a liquid-metal source's gallium.
       AccelerationVoltage:
         range: Quantity
         inlined: true

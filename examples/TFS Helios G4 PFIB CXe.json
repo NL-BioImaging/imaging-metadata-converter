@@ -1,0 +1,369 @@
+{
+  "ImageWidth": 1536,
+  "ImageLength": 1024,
+  "BitsPerSample": 8,
+  "PhotometricInterpretation": "MINISBLACK",
+  "SamplesPerPixel": 1,
+  "ExifTag": {
+    "ImageUniqueID": "9C7D5CB77F80075E6A162F6EE157BF"
+  },
+  "FEI_SFEG": {},
+  "FEI_HELIOS": {
+    "User": {
+      "Date": "08/18/2020",
+      "Time": "01:40:03 PM",
+      "User": "user",
+      "UserText": "",
+      "UserTextUnicode": ""
+    },
+    "System": {
+      "Type": "DualBeam",
+      "Dnumber": 9952707,
+      "Software": "14.5.1.432",
+      "BuildNr": 432,
+      "Source": "FEG",
+      "Column": "Elstar",
+      "FinalLens": "Elstar",
+      "Chamber": "xT-SDB",
+      "Stage": "110 x 110",
+      "Pump": "TMP",
+      "ESEM": "no",
+      "Aperture": "AVA",
+      "Scan": "PIA 3.0",
+      "Acq": "PIA 3.0",
+      "EucWD": 0.004,
+      "SystemType": "Helios G4 PFIB CXe",
+      "DisplayWidth": 0.518,
+      "DisplayHeight": 0.324
+    },
+    "Beam": {
+      "HV": 15000,
+      "Spot": 1,
+      "StigmatorX": 0.0153243,
+      "StigmatorY": 0.00747505,
+      "BeamShiftX": 4.53441e-09,
+      "BeamShiftY": 7.39361e-06,
+      "ScanRotation": 0,
+      "ImageMode": "Normal",
+      "FineStageBias": "",
+      "Beam": "EBeam",
+      "Scan": "EScan"
+    },
+    "EBeam": {
+      "Source": "FEG",
+      "ColumnType": "Elstar",
+      "FinalLens": "Elstar",
+      "Acq": "PIA 3.0",
+      "Aperture": "AVA",
+      "ApertureDiameter": 4.53e-05,
+      "HV": 15000,
+      "HFW": 0.000592,
+      "VFW": 0.000394667,
+      "WD": 0.00402349,
+      "BeamCurrent": 1.6e-09,
+      "TiltCorrectionIsOn": "no",
+      "DynamicFocusIsOn": "no",
+      "DynamicWDIsOn": "",
+      "ScanRotation": 0,
+      "LensMode": "Field-Free",
+      "LensModeA": "",
+      "ATubeVoltage": "",
+      "UseCase": "",
+      "SemOpticalMode": "",
+      "ImageMode": "Normal",
+      "SourceTiltX": -0.000607639,
+      "SourceTiltY": 0.00222222,
+      "StageX": 0.000225267,
+      "StageY": -0.00468056,
+      "StageZ": 0.00402333,
+      "StageR": 0.648119,
+      "StageTa": 0.336851,
+      "StageTb": 0,
+      "StigmatorX": 0.0153243,
+      "StigmatorY": 0.00747505,
+      "BeamShiftX": 4.53441e-09,
+      "BeamShiftY": 7.39361e-06,
+      "EucWD": 0.004,
+      "EmissionCurrent": "",
+      "TiltCorrectionAngle": 0.977384,
+      "PreTilt": "",
+      "WehneltBias": "",
+      "BeamMode": "N-Beam",
+      "MagnificationCorrection": "Off"
+    },
+    "GIS": {
+      "Number": 0
+    },
+    "Scan": {
+      "InternalScan": true,
+      "Dwelltime": 3e-07,
+      "PixelWidth": 3.85417e-07,
+      "PixelHeight": 3.85417e-07,
+      "HorFieldsize": 0.000592,
+      "VerFieldsize": 0.000394667,
+      "Average": 0,
+      "Integrate": 0,
+      "FrameTime": 0.494592
+    },
+    "EScan": {
+      "Scan": "PIA 3.0",
+      "InternalScan": true,
+      "Dwell": 3e-07,
+      "PixelWidth": 3.85417e-07,
+      "PixelHeight": 3.85417e-07,
+      "HorFieldsize": 0.000592,
+      "VerFieldsize": 0.000394667,
+      "FrameTime": 0.494592,
+      "LineTime": 0.000483,
+      "Mainslock": "Off",
+      "LineIntegration": 1,
+      "ScanInterlacing": 1
+    },
+    "Stage": {
+      "StageX": 0.000225271,
+      "StageY": -0.00467317,
+      "StageZ": 0.00402333,
+      "StageR": 0.648119,
+      "StageT": 0.336851,
+      "StageTb": 0,
+      "SpecTilt": "",
+      "WorkingDistance": 0.00402349,
+      "ActiveStage": "Bulk"
+    },
+    "Image": {
+      "DigitalContrast": 1,
+      "DigitalBrightness": 0,
+      "DigitalGamma": 1,
+      "Average": 0,
+      "Integrate": 0,
+      "ResolutionX": 1536,
+      "ResolutionY": 1024,
+      "DriftCorrected": "Off",
+      "ZoomFactor": 1.0,
+      "ZoomPanX": "",
+      "ZoomPanY": "",
+      "MagCanvasRealWidth": "",
+      "MagnificationMode": "",
+      "ScreenMagCanvasRealWidth": "",
+      "ScreenMagnificationMode": "",
+      "PostProcessing": "",
+      "Transformation": ""
+    },
+    "Vacuum": {
+      "ChPressure": 0.00012,
+      "Gas": "",
+      "UserMode": "High vacuum",
+      "Humidity": ""
+    },
+    "Specimen": {
+      "Temperature": "",
+      "SpecimenCurrent": -9.45602e-10
+    },
+    "Detectors": {
+      "Number": 1,
+      "Name": "ETD",
+      "Mode": ""
+    },
+    "ETD": {
+      "Contrast": 56.4171,
+      "Brightness": 38.6334,
+      "Mix": 100,
+      "Signal": "",
+      "Grid": 250,
+      "ContrastDB": 19.5634,
+      "BrightnessDB": -2.72812,
+      "Setting": 250,
+      "MinimumDwellTime": 1e-07
+    },
+    "Accessories": {
+      "Number": 0
+    },
+    "PrivateFei": {
+      "BitShift": 0,
+      "DataBarSelected": "",
+      "DataBarAvailable": "",
+      "TimeOfCreation": "18.08.2020 13:40:03",
+      "DatabarHeight": ""
+    },
+    "HiResIllumination": {
+      "BrightFieldIsOn": "",
+      "BrightFieldValue": "",
+      "DarkFieldIsOn": "",
+      "DarkFieldValue": ""
+    },
+    "EasyLift": {
+      "Rotation": 0
+    },
+    "HotStageMEMS": {
+      "HeatingCurrent": "",
+      "HeatingVoltage": "",
+      "TargetTemperature": "",
+      "ActualTemperature": "",
+      "HeatingPower": "",
+      "SampleBias": "",
+      "SampleResistance": ""
+    }
+  },
+  "FEI_TITAN": {
+    "Metadata": {
+      "Core": {
+        "Guid": "cd896ccc-ab4e-49b6-9b04-67de9004ea0d",
+        "UserID": "user",
+        "ApplicationSoftware": "xT",
+        "ApplicationSoftwareVersion": 0
+      },
+      "Instrument": {
+        "ControlSoftwareVersion": "14.5.1.432",
+        "Manufacturer": "FEI Company",
+        "InstrumentClass": "Helios G4 PFIB CXe",
+        "InstrumentID": 9952707,
+        "ComputerName": "HPN105-MPC"
+      },
+      "Acquisition": {
+        "AcquisitionDatetime": "2020-08-18T13:40:03",
+        "BeamType": "Electron",
+        "ColumnType": "Elstar",
+        "SourceType": "FEG"
+      },
+      "Optics": {
+        "Apertures": {
+          "Aperture": {
+            "Number": 1,
+            "Diameter": 4.53e-05
+          }
+        },
+        "GunTiltRaw": {
+          "X": -0.0006076388888889191,
+          "Y": 0.002222222222222245
+        },
+        "AccelerationVoltage": 15000,
+        "SpotSize": 1.0150978632147867e-08,
+        "BeamCurrent": 1.6e-09,
+        "FullScanFieldOfView": {
+          "X": 0.000592,
+          "Y": 0.00039466666666666665
+        },
+        "ScanFieldOfView": {
+          "X": 0.000592,
+          "Y": 0.00039466666666666665
+        },
+        "WorkingDistance": 0.004023488797551076,
+        "EucentricWorkingDistance": 0.004,
+        "BeamShift": {
+          "X": 4.534412275576374e-09,
+          "Y": 7.3936107657130194e-06
+        },
+        "SampleTiltCorrectionOn": false,
+        "SamplePreTiltAngle": 0.9773843811168246,
+        "StigmatorRaw": {
+          "X": 0.015324313411080823,
+          "Y": 0.007475049406032563
+        },
+        "OpticalMode": "Field-Free",
+        "CrossOverOn": false
+      },
+      "StageSettings": {
+        "StagePosition": {
+          "X": 0.00022526693824900573,
+          "Y": -0.004680560277432379,
+          "Z": 0.004023330588812068,
+          "Rotation": 0.6481193526856702,
+          "Tilt": {
+            "Alpha": 0.3368507370527833,
+            "Beta": 0
+          }
+        }
+      },
+      "ScanSettings": {
+        "DwellTime": 3e-07,
+        "ScanSize": {
+          "Width": 1536,
+          "Height": 1024
+        },
+        "ScanArea": {
+          "X": 0,
+          "Y": 0,
+          "Width": 1536,
+          "Height": 1024
+        },
+        "MainsLockOn": false,
+        "LineTime": 0.000483,
+        "LineIntegrationCount": 1,
+        "LineInterlacing": 1,
+        "FrameTime": 0.494592,
+        "ScanRotation": 0
+      },
+      "VacuumProperties": {
+        "SamplePressure": 0.00011999999999999981,
+        "ElectronColumnPressure": 2.7280970243737098e-05,
+        "IonColumnPressure": 0.00014552097047379264
+      },
+      "Detectors": {
+        "ScanningDetector": {
+          "DetectorName": "ETD",
+          "DetectorType": "ETD",
+          "Signal": "SE",
+          "Gain": 19.56342463423386,
+          "Offset": -2.728120544875635,
+          "GridVoltage": 600,
+          "SuctionTubeVoltage": -10,
+          "ContrastNormalized": 56.4170762558082,
+          "BrightnessNormalized": 38.63342056223331
+        }
+      },
+      "GasInjectionSystems": {
+        "Gis": [
+          {
+            "PortName": "Port1",
+            "NeedleState": "Retracted",
+            "Gases": {
+              "Gas": {
+                "GasType": "G1"
+              }
+            }
+          },
+          {
+            "PortName": "Port2",
+            "NeedleState": "Retracted",
+            "Gases": {
+              "Gas": {
+                "GasType": "G2"
+              }
+            }
+          }
+        ]
+      },
+      "BinaryResult": {
+        "AcquisitionUnit": "Pixel",
+        "CompositionType": "Single",
+        "ImageSize": {
+          "X": 1536,
+          "Y": 1024
+        },
+        "FilterType": "DriftCorrectedFrameIntegration",
+        "FilterFrameCount": 32,
+        "PixelSize": {
+          "X": {
+            "unit": "m",
+            "unitPrefixPower": 1,
+            "value": 3.8541666666666665e-07
+          },
+          "Y": {
+            "unit": "m",
+            "unitPrefixPower": 1,
+            "value": 3.8541666666666665e-07
+          }
+        },
+        "IntensityScale": 1,
+        "IntensityOffset": 0,
+        "Gamma": 1,
+        "AcquisitionArea": {
+          "X": 0,
+          "Y": 0,
+          "Width": 1,
+          "Height": 1
+        }
+      }
+    }
+  }
+}

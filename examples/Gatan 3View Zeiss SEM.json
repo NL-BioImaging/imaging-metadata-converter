@@ -1,0 +1,471 @@
+{
+    "Description": "pixel size :  0.0100µm x 0.0100µm ",
+    "ImageData": {
+        "Calibrations": {
+            "Brightness": {
+                "Origin": 0.0,
+                "Scale": 1.0,
+                "Units": ""
+            },
+            "Dimension": [
+                {
+                    "Origin": 0.0,
+                    "Scale": 0.010009325109422207,
+                    "Units": "µm"
+                },
+                {
+                    "Origin": 0.0,
+                    "Scale": 0.010009325109422207,
+                    "Units": "µm"
+                }
+            ],
+            "DisplayCalibratedUnits": true
+        },
+        "DataType": 11,
+        "Dimensions": [
+            8192,
+            8192
+        ],
+        "PixelDepth": 4
+    },
+    "ImageTags": {
+        "DataBar": {
+            "Acquisition Date": "14/12/2016",
+            "Acquisition Time": "10:44:52",
+            "Acquisition Time (OS)": 1.3126185892382254e+17,
+            "Device Name": "DigiScan",
+            "Exposure Number": 1138772
+        },
+        "DigiScan": {
+            "Bitshift": 0,
+            "Channel": 1,
+            "Flip": false,
+            "Flyback": 100.0,
+            "Horizontal DS Offset": 0.0,
+            "Horizontal Image Center": 4096.0,
+            "Horizontal Perpendicular Pixel Step": 0,
+            "Horizontal Pixel Step": -4,
+            "Horizontal Spacing": 4.0,
+            "Image Height": 8192,
+            "Image Width": 8192,
+            "Integrate Frames": false,
+            "Integration Percentage": 80.0,
+            "Number Summing Frames": 5.0,
+            "Recorded": true,
+            "Rotation": 0.0,
+            "Rotation Offset": 180.0,
+            "Sample Time": 6.0,
+            "SessionID": 1481628961,
+            "Signal Index": 1,
+            "Signals": [
+                {
+                    "Acquired": false,
+                    "Datatype": 4,
+                    "Selected": false,
+                    "Signal ID": 0
+                },
+                {
+                    "Acquired": true,
+                    "Datatype": 4,
+                    "Selected": true,
+                    "Signal ID": 1
+                }
+            ],
+            "Slot": 0,
+            "Sum Frames": false,
+            "Synchronize Lines": false,
+            "TimeStamp": "Wed Dec 14 10:38:05 2016 ",
+            "Vertical DS Offset": 0.0,
+            "Vertical Image Center": 4096.0,
+            "Vertical Perpendicular Pixel Step": -4,
+            "Vertical Pixel Step": 0,
+            "Vertical Spacing": 4.0,
+            "Zoom factor": 1.0
+        },
+        "Meta Data": {
+            "Dimension info": {
+                "2": {
+                    "Origin": 0.0,
+                    "Scale": 50.0,
+                    "Units": "nm"
+                }
+            }
+        },
+        "Microscope Info": {
+            "Cs(mm)": 0.0,
+            "Emission Current (µA)": 0.0,
+            "Field of View (µm)": 81.99639222377289,
+            "Formatted Indicated Mag": "3.1kx",
+            "Formatted Voltage": "3kV",
+            "HT Extrapolated": false,
+            "Illumination Mode": "SEM",
+            "Imaging Mode": "IMAGING",
+            "Indicated Magnification": 3115.832275390625,
+            "Magnification Interpolated": false,
+            "Name": "Zeiss SEM COM",
+            "Operation Mode": "SCANNING",
+            "Probe Current (nA)": 0.0,
+            "Probe Size (nm)": 0.0,
+            "SEM Aperture Size (um)": 19.999999494757503,
+            "SEM Chamber Pressure (Torr)": 7.389201527985279e-07,
+            "SEM Probe Current (nA)": 200.00000233721948,
+            "Specimen position (um)": 19.5125191300004,
+            "Spot Size": 1.0,
+            "STEM Camera Length": 0.0,
+            "Voltage": 3000.0,
+            "WD (mm)": 4.560963716357946,
+            "xPos (µm)": -47.55959510803223,
+            "yPos (µm)": 324.7921413845485
+        },
+        "SBFSEM": {
+            "AFS options": {
+                "Every x hours": 1.0,
+                "Every x slices": 25,
+                "Frequency option": 1,
+                "Imaging location": 2,
+                "Zoom ratio": 15.0
+            },
+            "Alert": {
+                "Mail From": "",
+                "Mail To": "",
+                "SMTP password": "",
+                "SMTP server": "",
+                "SMTP user": "",
+                "state": 0,
+                "stop": 0,
+                "trigger": 3.0
+            },
+            "Approach": {
+                "Cut speed": 100.0,
+                "Retract speed": 1200.0,
+                "Slice number": 4,
+                "Slice thickness": 50.0,
+                "Use oscillator": true
+            },
+            "Debug": {
+                "DigiScan": 0,
+                "Library": 0,
+                "Mercury": 0,
+                "Microtome": 0
+            },
+            "E-mail Alert": {
+                "Image binning": 3,
+                "Update frequency": 100
+            },
+            "Hardware": {
+                "BackLash": 1,
+                "BWC_Microtome": true,
+                "Clear Motor Controller": {
+                    "Type": "PI"
+                },
+                "COM1": 3.0,
+                "COM2": 4.0,
+                "COM3": 5.0,
+                "CutDelay": 1,
+                "Frodo controller": {
+                    "Bias": -3.0,
+                    "Do Bias": true,
+                    "Last brightness value": 4
+                },
+                "KeepPortsOpen": 1,
+                "Knife Controller": {
+                    "Cut Delay": 1,
+                    "Cut delay": 1000,
+                    "Knife last position": 0.0,
+                    "Knife state": 5,
+                    "Max speed": 1200.0,
+                    "Min speed": 50.0,
+                    "Retract Delay": 0,
+                    "Retract delay": 0,
+                    "Type": "digiscan"
+                },
+                "Polling delay (ms)": 3000.0,
+                "RetractDelay": 0,
+                "SpecimenFactor": -0.07100000232458115,
+                "SpecimenServoOn": 0,
+                "SpecimenSpeed": 0,
+                "Stage Axes": {
+                    "X": {
+                        "Calibration Units": "µm",
+                        "Home Position (steps)": 12.5,
+                        "Last Known Position": 12.049198150634766,
+                        "Name": "X",
+                        "Parameter Tags": [
+                            {
+                                "Parameter Description": "P-term",
+                                "Parameter Index": 1,
+                                "Parameter Value": 230.0
+                            },
+                            {
+                                "Parameter Description": "I-term",
+                                "Parameter Index": 2,
+                                "Parameter Value": 0.0
+                            },
+                            {
+                                "Parameter Description": "D-term",
+                                "Parameter Index": 3,
+                                "Parameter Value": 250.0
+                            },
+                            {
+                                "Parameter Description": "P-term",
+                                "Parameter Index": 1,
+                                "Parameter Value": 230.0
+                            }
+                        ],
+                        "Stage Type": "M-227.25",
+                        "Units Per Step": 105.5
+                    },
+                    "Y": {
+                        "Calibration Units": "µm",
+                        "Home Position (steps)": 12.5,
+                        "Last Known Position": 15.883251472755713,
+                        "Name": "Y",
+                        "Parameter Tags": [
+                            {
+                                "Parameter Description": "P-term",
+                                "Parameter Index": 1,
+                                "Parameter Value": 230.0
+                            },
+                            {
+                                "Parameter Description": "I-term",
+                                "Parameter Index": 2,
+                                "Parameter Value": 0.0
+                            },
+                            {
+                                "Parameter Description": "D-term",
+                                "Parameter Index": 3,
+                                "Parameter Value": 250.0
+                            },
+                            {
+                                "Parameter Description": "P-term",
+                                "Parameter Index": 1,
+                                "Parameter Value": 230.0
+                            }
+                        ],
+                        "Stage Type": "M-227.25",
+                        "Units Per Step": 96.0
+                    },
+                    "Z": {
+                        "Calibration Units": "µm",
+                        "Home Position (steps)": 12.5,
+                        "Last Known Position": 12.225175786901403,
+                        "Name": "Z",
+                        "Parameter Tags": [
+                            {
+                                "Parameter Description": "P-term",
+                                "Parameter Index": 1,
+                                "Parameter Value": 230.0
+                            },
+                            {
+                                "Parameter Description": "I-term",
+                                "Parameter Index": 2,
+                                "Parameter Value": 0.0
+                            },
+                            {
+                                "Parameter Description": "D-term",
+                                "Parameter Index": 3,
+                                "Parameter Value": 250.0
+                            },
+                            {
+                                "Parameter Description": "P-term",
+                                "Parameter Index": 1,
+                                "Parameter Value": 230.0
+                            }
+                        ],
+                        "Stage Type": "M-227.25",
+                        "Units Per Step": -71.0
+                    }
+                },
+                "Stage Controllers": [
+                    {
+                        "Baud": 9600,
+                        "COM Port": 14,
+                        "Type": "PI"
+                    },
+                    {
+                        "Baud": 9600,
+                        "COM Port": 13,
+                        "Type": "PI"
+                    },
+                    {
+                        "Baud": 9600,
+                        "COM Port": 18,
+                        "Type": "PI"
+                    }
+                ],
+                "StageCtrl": 1,
+                "StageServoOn": 1,
+                "StageSpeed": 0,
+                "StageTimeOut": 20.0,
+                "StageTimeOutIgnore": 0,
+                "StageXFactor": 0.08950000256299973,
+                "StageYFactor": 0.07819999754428864
+            },
+            "Image locations": {
+                "Montage": {
+                    "Define area": false,
+                    "Overlap": 10.0,
+                    "X Steps": 3,
+                    "Y Steps": 3
+                }
+            },
+            "Navigation": {
+                "Motor X rotation (deg)": 45.0,
+                "Motor Y to X angle (deg)": 90.0,
+                "Stage X backlash correction (um)": 1.0,
+                "Stage Y backlash correction (um)": 1.0
+            },
+            "Position list": [
+                {
+                    "3View X": 187.76144628171565,
+                    "3View Y": 14.574517144097115,
+                    "Position name": "(187.8, 14.6)"
+                }
+            ],
+            "Process": {
+                "Drift": {
+                    "corrLimit": 0.5
+                }
+            },
+            "Record": {
+                "ApproachCutStep": 200.0,
+                "ApproachNrOfCuts": 20.0,
+                "Base file name": "D:\\Chris\\CitSci HeLas\\After DN Zeiss\\Run 2\\Prefix",
+                "Cut alert action": true,
+                "Cut alert max retry": 3,
+                "Cut alert threshold": 0.4000000059604645,
+                "Cut speed": 100.0,
+                "CutStep": 50.0,
+                "Default display size": 256,
+                "Do auto focus/stig": false,
+                "Do cut alert": false,
+                "Do HV shut off": false,
+                "Do progress update": false,
+                "Do trace bias": false,
+                "HV shut off": false,
+                "KnifePosEnd": 1200.0,
+                "KnifePosStart": 0,
+                "KnifeSpeedCut": 600.0,
+                "KnifeSpeedCutApproach": 1200.0,
+                "KnifeSpeedRetract": 1200.0,
+                "KnifeSpeedRetractApproach": 1200.0,
+                "Max monitor stack size (MB)": 1024,
+                "MaxStackSize": 20.0,
+                "NrOfCuts": 20.0,
+                "OffsetCorrection": 0,
+                "OscillatorOn": 0,
+                "PostBlankDelay": 0.25,
+                "PostBlankDelay(ms)": 2000,
+                "PostUnBlankDelay(ms)": 600,
+                "path": "C:\\Program Files\\Gatan\\",
+                "Recording mode": 1,
+                "Retract speed": 1200.0,
+                "Save as type": 1,
+                "Send e-mail alert": false,
+                "Slice number": 1000,
+                "Slice thickness": 50.0,
+                "showDrift": 0,
+                "signalIndex": 1,
+                "stackName": "SBFSEM",
+                "traceBias": true,
+                "Use oscillator": true
+            }
+        },
+        "Session Info": {
+            "Detector": "3VBSED",
+            "Items": [
+                {
+                    "Data Type": 20,
+                    "Label": "Specimen",
+                    "Precision": 0,
+                    "Tag path": "Session Info:Specimen",
+                    "Units": "",
+                    "Value": ""
+                },
+                {
+                    "Data Type": 20,
+                    "Label": "Operator",
+                    "Precision": 0,
+                    "Tag path": "Session Info:Operator",
+                    "Units": "",
+                    "Value": ""
+                },
+                {
+                    "Data Type": 20,
+                    "Label": "Microscope",
+                    "Precision": 0,
+                    "Tag path": "Session Info:Microscope",
+                    "Units": "",
+                    "Value": ""
+                },
+                {
+                    "Data Type": 20,
+                    "Label": "WD (mm)",
+                    "Precision": 0,
+                    "Tag path": "Session Info:WD (mm)",
+                    "Units": "",
+                    "Value": "4937.92"
+                },
+                {
+                    "Data Type": 20,
+                    "Label": "Spot Size",
+                    "Precision": 0,
+                    "Tag path": "Session Info:Spot Size",
+                    "Units": "",
+                    "Value": "1.0"
+                },
+                {
+                    "Data Type": 20,
+                    "Label": "xPos (µm)",
+                    "Precision": 0,
+                    "Tag path": "Session Info:xPos (µm)",
+                    "Units": "",
+                    "Value": "206.384"
+                },
+                {
+                    "Data Type": 20,
+                    "Label": "yPos (µm)",
+                    "Precision": 0,
+                    "Tag path": "Session Info:yPos (µm)",
+                    "Units": "",
+                    "Value": "6.99022"
+                },
+                {
+                    "Data Type": 20,
+                    "Label": "Pressure (Torr)",
+                    "Precision": 0,
+                    "Tag path": "Session Info:Pressure (Torr)",
+                    "Units": "",
+                    "Value": "3.68528e-10"
+                },
+                {
+                    "Data Type": 20,
+                    "Label": "Detector",
+                    "Precision": 0,
+                    "Tag path": "Session Info:Detector",
+                    "Units": "",
+                    "Value": "3VBSED"
+                }
+            ],
+            "Microscope": "",
+            "Operator": "",
+            "Pressure (Torr)": "3.68528e-10",
+            "Specimen": "",
+            "Spot Size": "1.0",
+            "WD (mm)": "4937.92",
+            "xPos (µm)": "206.384",
+            "yPos (µm)": "6.99022"
+        },
+        "STEM Detector": {
+            "Bright": 4.0,
+            "Contrast": 10.0
+        }
+    },
+    "Name": "3VBSED_roi_00_slice_0000",
+    "UniqueID": [
+        94314004,
+        798893701,
+        1562718667,
+        1676822032
+    ]
+}

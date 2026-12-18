@@ -1,0 +1,1287 @@
+ID: OME:0
+Image:
+- SourceFile:
+  - ID: SourceFile:0
+    Name: TFS Helios G4 PFIB CXe.json
+    Checksum: 5b6ba51ecf450a92c8f15a9dcf3e537452fae37631220a0a42ad1ac45a0d975c
+    Format: json
+    Mapping:
+    - ID: SourceMapping:0
+      Field: Image[0].Pixels.Channel[0].SamplesPerPixel
+      Source: SamplesPerPixel
+    - ID: SourceMapping:1
+      Field: Experimenter[0].UserName
+      Source: FEI_HELIOS.User.User
+    - ID: SourceMapping:2
+      Field: Instrument[0].Type
+      Source: FEI_HELIOS.System.Type
+    - ID: SourceMapping:3
+      Field: Instrument[0].CatalogNumber
+      Source: FEI_HELIOS.System.Dnumber
+      SourceValue: '9952707'
+    - ID: SourceMapping:4
+      Field: Instrument[0].Model
+      Source: FEI_HELIOS.System.SystemType
+    - ID: SourceMapping:5
+      Field: Instrument[0].Vacuum.SampleVacuum
+      Source: FEI_HELIOS.Vacuum.ChPressure
+    - ID: SourceMapping:6
+      Field: Instrument[0].Vacuum.VacuumMode
+      Source: FEI_HELIOS.Vacuum.UserMode
+    - ID: SourceMapping:7
+      Field: Instrument[0].Manufacturer
+      Source: FEI_TITAN.Metadata.Instrument.Manufacturer
+    - ID: SourceMapping:8
+      Field: Instrument[0].ComputerName
+      Source: FEI_TITAN.Metadata.Instrument.ComputerName
+    - ID: SourceMapping:9
+      Field: Instrument[0].ElectronSource[0].Type
+      Source: FEI_HELIOS.System.Source
+    - ID: SourceMapping:10
+      Field: Image[0].ElectronBeamSettings.SpotIndex
+      Source: FEI_HELIOS.Beam.Spot
+    - ID: SourceMapping:11
+      Field: Image[0].ElectronBeamSettings.AccelerationVoltage.Value
+      Source: FEI_HELIOS.EBeam.HV
+    - ID: SourceMapping:12
+      Field: Image[0].ElectronBeamSettings.AccelerationVoltage.Unit
+      Source: FEI_HELIOS.EBeam.HV
+      DerivedFrom:
+      - FEI_HELIOS.EBeam.HV
+    - ID: SourceMapping:13
+      Field: Image[0].ElectronBeamSettings.WorkingDistance.Value
+      Source: FEI_HELIOS.EBeam.WD
+    - ID: SourceMapping:14
+      Field: Image[0].ElectronBeamSettings.WorkingDistance.Unit
+      Source: FEI_HELIOS.EBeam.WD
+      DerivedFrom:
+      - FEI_HELIOS.EBeam.WD
+    - ID: SourceMapping:15
+      Field: Image[0].ElectronBeamSettings.Current.Value
+      Source: FEI_HELIOS.EBeam.BeamCurrent
+    - ID: SourceMapping:16
+      Field: Image[0].ElectronBeamSettings.Current.Unit
+      Source: FEI_HELIOS.EBeam.BeamCurrent
+      DerivedFrom:
+      - FEI_HELIOS.EBeam.BeamCurrent
+    - ID: SourceMapping:17
+      Field: Image[0].ElectronBeamSettings.SourceTilt.X
+      Source: FEI_HELIOS.EBeam.SourceTiltX
+    - ID: SourceMapping:18
+      Field: Image[0].ElectronBeamSettings.SourceTilt.Y
+      Source: FEI_HELIOS.EBeam.SourceTiltY
+    - ID: SourceMapping:19
+      Field: Image[0].ElectronBeamSettings.Stigmator.X
+      Source: FEI_HELIOS.EBeam.StigmatorX
+    - ID: SourceMapping:20
+      Field: Image[0].ElectronBeamSettings.Stigmator.Y
+      Source: FEI_HELIOS.EBeam.StigmatorY
+    - ID: SourceMapping:21
+      Field: Image[0].ElectronBeamSettings.Shift.X
+      Source: FEI_HELIOS.EBeam.BeamShiftX
+    - ID: SourceMapping:22
+      Field: Image[0].ElectronBeamSettings.Shift.Y
+      Source: FEI_HELIOS.EBeam.BeamShiftY
+    - ID: SourceMapping:23
+      Field: Image[0].ElectronBeamSettings.Type
+      Source: FEI_TITAN.Metadata.Acquisition.BeamType
+    - ID: SourceMapping:24
+      Field: Image[0].BeamScanSettings.Rotation
+      Source: FEI_HELIOS.Beam.ScanRotation
+    - ID: SourceMapping:25
+      Field: Image[0].BeamScanSettings.FieldOfView.X.Value
+      Source: FEI_HELIOS.Scan.HorFieldsize
+    - ID: SourceMapping:26
+      Field: Image[0].BeamScanSettings.FieldOfView.X.Unit
+      Source: FEI_HELIOS.Scan.HorFieldsize
+      DerivedFrom:
+      - FEI_HELIOS.Scan.HorFieldsize
+    - ID: SourceMapping:27
+      Field: Image[0].BeamScanSettings.FieldOfView.Y.Value
+      Source: FEI_HELIOS.Scan.VerFieldsize
+    - ID: SourceMapping:28
+      Field: Image[0].BeamScanSettings.FieldOfView.Y.Unit
+      Source: FEI_HELIOS.Scan.VerFieldsize
+      DerivedFrom:
+      - FEI_HELIOS.Scan.VerFieldsize
+    - ID: SourceMapping:29
+      Field: Image[0].BeamScanSettings.FrameTime
+      Source: FEI_HELIOS.Scan.FrameTime
+    - ID: SourceMapping:30
+      Field: Image[0].BeamScanSettings.LineTime
+      Source: FEI_HELIOS.EScan.LineTime
+    - ID: SourceMapping:31
+      Field: Image[0].BeamScanSettings.Integration[0].Unit
+      Source: FEI_HELIOS.EScan.LineIntegration
+      DerivedFrom:
+      - FEI_HELIOS.EScan.LineIntegration
+    - ID: SourceMapping:32
+      Field: Image[0].BeamScanSettings.Integration[0].Number
+      Source: FEI_HELIOS.EScan.LineIntegration
+    - ID: SourceMapping:33
+      Field: Image[0].BeamScanSettings.LineInterlacing
+      Source: FEI_HELIOS.EScan.ScanInterlacing
+    - ID: SourceMapping:34
+      Field: Image[0].BeamScanSettings.RotationUnit
+      Source: FEI_HELIOS.Beam.ScanRotation
+      DerivedFrom:
+      - FEI_HELIOS.Beam.ScanRotation
+    - ID: SourceMapping:35
+      Field: Image[0].BeamScanSettings.FrameTimeUnit
+      Source: FEI_HELIOS.Scan.FrameTime
+      DerivedFrom:
+      - FEI_HELIOS.Scan.FrameTime
+    - ID: SourceMapping:36
+      Field: Image[0].BeamScanSettings.LineTimeUnit
+      Source: FEI_HELIOS.EScan.LineTime
+      DerivedFrom:
+      - FEI_HELIOS.EScan.LineTime
+    - ID: SourceMapping:37
+      Field: Image[0].ElectronOpticsSettings.Aperture[0].Name
+      Source: FEI_HELIOS.EBeam.Aperture
+    - ID: SourceMapping:38
+      Field: Image[0].ElectronOpticsSettings.Aperture[0].Diameter.Value
+      Source: FEI_HELIOS.EBeam.ApertureDiameter
+    - ID: SourceMapping:39
+      Field: Image[0].ElectronOpticsSettings.Aperture[0].Diameter.Unit
+      Source: FEI_HELIOS.EBeam.ApertureDiameter
+      DerivedFrom:
+      - FEI_HELIOS.EBeam.ApertureDiameter
+    - ID: SourceMapping:40
+      Field: Image[0].ElectronOpticsSettings.Aperture[0].Number
+      Source: FEI_TITAN.Metadata.Optics.Apertures.Aperture.Number
+    - ID: SourceMapping:41
+      Field: Image[0].Corrections.Contrast
+      Source: FEI_HELIOS.Image.DigitalContrast
+    - ID: SourceMapping:42
+      Field: Image[0].Corrections.Brightness
+      Source: FEI_HELIOS.Image.DigitalBrightness
+    - ID: SourceMapping:43
+      Field: Image[0].Corrections.Gamma
+      Source: FEI_HELIOS.Image.DigitalGamma
+    - ID: SourceMapping:44
+      Field: Image[0].AcquisitionDate
+      Source: FEI_HELIOS.PrivateFei.TimeOfCreation
+      DerivedFrom:
+      - FEI_HELIOS.PrivateFei.TimeOfCreation
+    - ID: SourceMapping:45
+      Field: Image[0].Pixels.Plane[0].PixelDwellTime
+      Source: FEI_HELIOS.Scan.Dwelltime
+    - ID: SourceMapping:46
+      Field: Image[0].Pixels.Plane[0].PositionX
+      Source: FEI_HELIOS.Stage.StageX
+    - ID: SourceMapping:47
+      Field: Image[0].Pixels.Plane[0].PositionY
+      Source: FEI_HELIOS.Stage.StageY
+    - ID: SourceMapping:48
+      Field: Image[0].Pixels.Plane[0].PositionZ
+      Source: FEI_HELIOS.Stage.StageZ
+    - ID: SourceMapping:49
+      Field: Image[0].Pixels.Plane[0].Rotation
+      Source: FEI_HELIOS.Stage.StageR
+    - ID: SourceMapping:50
+      Field: Image[0].Pixels.Plane[0].Tilt
+      Source: FEI_HELIOS.Stage.StageT
+    - ID: SourceMapping:51
+      Field: Image[0].Pixels.Plane[0].TiltBeta
+      Source: FEI_HELIOS.Stage.StageTb
+    - ID: SourceMapping:52
+      Field: Image[0].Pixels.Plane[0].PixelDwellTimeUnit
+      Source: FEI_HELIOS.Scan.Dwelltime
+      DerivedFrom:
+      - FEI_HELIOS.Scan.Dwelltime
+    - ID: SourceMapping:53
+      Field: Image[0].Pixels.Plane[0].PositionXUnit
+      Source: FEI_HELIOS.Stage.StageX
+      DerivedFrom:
+      - FEI_HELIOS.Stage.StageX
+    - ID: SourceMapping:54
+      Field: Image[0].Pixels.Plane[0].PositionYUnit
+      Source: FEI_HELIOS.Stage.StageY
+      DerivedFrom:
+      - FEI_HELIOS.Stage.StageY
+    - ID: SourceMapping:55
+      Field: Image[0].Pixels.Plane[0].PositionZUnit
+      Source: FEI_HELIOS.Stage.StageZ
+      DerivedFrom:
+      - FEI_HELIOS.Stage.StageZ
+    - ID: SourceMapping:56
+      Field: Image[0].Pixels.Plane[0].RotationUnit
+      Source: FEI_HELIOS.Stage.StageR
+      DerivedFrom:
+      - FEI_HELIOS.Stage.StageR
+    - ID: SourceMapping:57
+      Field: Image[0].Pixels.Plane[0].TiltUnit
+      Source: FEI_HELIOS.Stage.StageT
+      DerivedFrom:
+      - FEI_HELIOS.Stage.StageT
+    - ID: SourceMapping:58
+      Field: Image[0].Pixels.Plane[0].TiltBetaUnit
+      Source: FEI_HELIOS.Stage.StageTb
+      DerivedFrom:
+      - FEI_HELIOS.Stage.StageTb
+    - ID: SourceMapping:59
+      Field: Image[0].Pixels.PhysicalSizeX
+      Source: FEI_HELIOS.Scan.PixelWidth
+    - ID: SourceMapping:60
+      Field: Image[0].Pixels.PhysicalSizeY
+      Source: FEI_HELIOS.Scan.PixelHeight
+    - ID: SourceMapping:61
+      Field: Image[0].Pixels.SizeX
+      Source: FEI_HELIOS.Image.ResolutionX
+    - ID: SourceMapping:62
+      Field: Image[0].Pixels.SizeY
+      Source: FEI_HELIOS.Image.ResolutionY
+    - ID: SourceMapping:63
+      Field: Image[0].Pixels.PhysicalSizeXUnit
+      Source: FEI_HELIOS.Scan.PixelWidth
+      DerivedFrom:
+      - FEI_HELIOS.Scan.PixelWidth
+    - ID: SourceMapping:64
+      Field: Image[0].Pixels.PhysicalSizeYUnit
+      Source: FEI_HELIOS.Scan.PixelHeight
+      DerivedFrom:
+      - FEI_HELIOS.Scan.PixelHeight
+    - ID: SourceMapping:65
+      Field: Instrument[0].GenericDetector[0].Name
+      Source: FEI_HELIOS.Detectors.Name
+    - ID: SourceMapping:66
+      Field: Instrument[0].GenericDetector[0].ID
+      Source: FEI_HELIOS.Detectors.Name
+      DerivedFrom:
+      - FEI_HELIOS.Detectors.Name
+    - ID: SourceMapping:67
+      Field: Image[0].Pixels.Channel[0].LightPath.GenericDetectorSettings[0].Contrast
+      Source: FEI_HELIOS.ETD.Contrast
+    - ID: SourceMapping:68
+      Field: Image[0].Pixels.Channel[0].LightPath.GenericDetectorSettings[0].Brightness
+      Source: FEI_HELIOS.ETD.Brightness
+    - ID: SourceMapping:69
+      Field: Image[0].Pixels.Channel[0].LightPath.GenericDetectorSettings[0].ID
+      Source: FEI_HELIOS.Detectors.Name
+      DerivedFrom:
+      - FEI_HELIOS.Detectors.Name
+    - ID: SourceMapping:70
+      Field: Instrument[0].AcquisitionSoftware[0].Version
+      Source: FEI_TITAN.Metadata.Instrument.ControlSoftwareVersion
+    - ID: SourceMapping:71
+      Field: Instrument[0].AcquisitionSoftware[0].Name
+      Source: FEI_HELIOS.System.Software
+      DerivedFrom:
+      - FEI_HELIOS.System.Software
+  Pixels:
+    Channel:
+    - SamplesPerPixel: 1
+      LightPath:
+        GenericDetectorSettings:
+        - Contrast: 56.4171
+          Brightness: 38.6334
+          ID: Detector:0
+    Plane:
+    - PixelDwellTime: 3.0e-07
+      PositionX: 0.000225271
+      PositionY: -0.00467317
+      PositionZ: 0.00402333
+      Rotation: 0.648119
+      Tilt: 0.336851
+      TiltBeta: 0
+      PixelDwellTimeUnit: s
+      PositionXUnit: m
+      PositionYUnit: m
+      PositionZUnit: m
+      RotationUnit: rad
+      TiltUnit: rad
+      TiltBetaUnit: rad
+    PhysicalSizeX: 3.85417e-07
+    PhysicalSizeY: 3.85417e-07
+    SizeX: 1536
+    SizeY: 1024
+    PhysicalSizeXUnit: m
+    PhysicalSizeYUnit: m
+  ElectronBeamSettings:
+    SpotIndex: 1
+    AccelerationVoltage:
+      Value: 15000
+      Unit: V
+    WorkingDistance:
+      Value: 0.00402349
+      Unit: m
+    Current:
+      Value: 1.6e-09
+      Unit: A
+    SourceTilt:
+      X: -0.000607639
+      Y: 0.00222222
+    Stigmator:
+      X: 0.0153243
+      Y: 0.00747505
+    Shift:
+      X: 4.53441e-09
+      Y: 7.39361e-06
+    EmissionCurrent: {}
+    Type: Electron
+  CustomProperties:
+  - ID: Property:30
+    Name: FEI_HELIOS.Beam.HV
+    Value: '15000'
+    SchemaPath: Image.ElectronBeamSettings.HV
+    Source: SourceFile:0
+  - ID: Property:31
+    Name: FEI_HELIOS.Beam.StigmatorX
+    Value: '0.0153243'
+    SchemaPath: Image.ElectronBeamSettings.StigmatorX
+    Source: SourceFile:0
+  - ID: Property:32
+    Name: FEI_HELIOS.Beam.StigmatorY
+    Value: '0.00747505'
+    SchemaPath: Image.ElectronBeamSettings.StigmatorY
+    Source: SourceFile:0
+  - ID: Property:33
+    Name: FEI_HELIOS.Beam.BeamShiftX
+    Value: '4.53441e-09'
+    SchemaPath: Image.ElectronBeamSettings.BeamShiftX
+    Source: SourceFile:0
+  - ID: Property:34
+    Name: FEI_HELIOS.Beam.BeamShiftY
+    Value: '7.39361e-06'
+    SchemaPath: Image.ElectronBeamSettings.BeamShiftY
+    Source: SourceFile:0
+  - ID: Property:35
+    Name: FEI_HELIOS.Beam.ImageMode
+    Value: '"Normal"'
+    SchemaPath: Image.ElectronBeamSettings.ImageMode
+    Source: SourceFile:0
+  - ID: Property:36
+    Name: FEI_HELIOS.Beam.FineStageBias
+    Value: '""'
+    SchemaPath: Image.ElectronBeamSettings.FineStageBias
+    Source: SourceFile:0
+  - ID: Property:37
+    Name: FEI_HELIOS.Beam.Beam
+    Value: '"EBeam"'
+    SchemaPath: Image.ElectronBeamSettings.Beam
+    Source: SourceFile:0
+  - ID: Property:38
+    Name: FEI_HELIOS.Beam.Scan
+    Value: '"EScan"'
+    SchemaPath: Image.ElectronBeamSettings.Scan
+    Source: SourceFile:0
+  - ID: Property:39
+    Name: FEI_HELIOS.EBeam.EmissionCurrent
+    Value: '""'
+    SchemaPath: Image.ElectronBeamSettings.EmissionCurrent.Value
+    Source: SourceFile:0
+  - ID: Property:40
+    Name: FEI_HELIOS.Scan.InternalScan
+    Value: 'true'
+    SchemaPath: Image.BeamScanSettings.InternalScan
+    Source: SourceFile:0
+  - ID: Property:41
+    Name: FEI_HELIOS.Scan.Average
+    Value: '0'
+    SchemaPath: Image.BeamScanSettings.Average
+    Source: SourceFile:0
+  - ID: Property:42
+    Name: FEI_TITAN.Metadata.Optics.GunTiltRaw.X
+    Value: '-0.0006076388888889191'
+    SchemaPath: Image.ElectronOpticsSettings.GunTiltRaw.X
+    Source: SourceFile:0
+  - ID: Property:43
+    Name: FEI_TITAN.Metadata.Optics.GunTiltRaw.Y
+    Value: '0.002222222222222245'
+    SchemaPath: Image.ElectronOpticsSettings.GunTiltRaw.Y
+    Source: SourceFile:0
+  - ID: Property:44
+    Name: FEI_TITAN.Metadata.Optics.SpotSize
+    Value: '1.0150978632147867e-08'
+    SchemaPath: Image.ElectronOpticsSettings.SpotSize
+    Source: SourceFile:0
+  - ID: Property:45
+    Name: FEI_TITAN.Metadata.Optics.BeamCurrent
+    Value: '1.6e-09'
+    SchemaPath: Image.ElectronOpticsSettings.BeamCurrent
+    Source: SourceFile:0
+  - ID: Property:46
+    Name: FEI_TITAN.Metadata.Optics.FullScanFieldOfView.X
+    Value: '0.000592'
+    SchemaPath: Image.ElectronOpticsSettings.FullScanFieldOfView.X
+    Source: SourceFile:0
+  - ID: Property:47
+    Name: FEI_TITAN.Metadata.Optics.FullScanFieldOfView.Y
+    Value: '0.00039466666666666665'
+    SchemaPath: Image.ElectronOpticsSettings.FullScanFieldOfView.Y
+    Source: SourceFile:0
+  - ID: Property:48
+    Name: FEI_TITAN.Metadata.Optics.ScanFieldOfView.X
+    Value: '0.000592'
+    SchemaPath: Image.ElectronOpticsSettings.ScanFieldOfView.X
+    Source: SourceFile:0
+  - ID: Property:49
+    Name: FEI_TITAN.Metadata.Optics.ScanFieldOfView.Y
+    Value: '0.00039466666666666665'
+    SchemaPath: Image.ElectronOpticsSettings.ScanFieldOfView.Y
+    Source: SourceFile:0
+  - ID: Property:50
+    Name: FEI_TITAN.Metadata.Optics.WorkingDistance
+    Value: '0.004023488797551076'
+    SchemaPath: Image.ElectronOpticsSettings.WorkingDistance
+    Source: SourceFile:0
+  - ID: Property:51
+    Name: FEI_TITAN.Metadata.Optics.EucentricWorkingDistance
+    Value: '0.004'
+    SchemaPath: Image.ElectronOpticsSettings.EucentricWorkingDistance
+    Source: SourceFile:0
+  - ID: Property:52
+    Name: FEI_TITAN.Metadata.Optics.BeamShift.X
+    Value: '4.534412275576374e-09'
+    SchemaPath: Image.ElectronOpticsSettings.BeamShift.X
+    Source: SourceFile:0
+  - ID: Property:53
+    Name: FEI_TITAN.Metadata.Optics.BeamShift.Y
+    Value: '7.3936107657130194e-06'
+    SchemaPath: Image.ElectronOpticsSettings.BeamShift.Y
+    Source: SourceFile:0
+  - ID: Property:54
+    Name: FEI_TITAN.Metadata.Optics.SampleTiltCorrectionOn
+    Value: 'false'
+    SchemaPath: Image.ElectronOpticsSettings.SampleTiltCorrectionOn
+    Source: SourceFile:0
+  - ID: Property:55
+    Name: FEI_TITAN.Metadata.Optics.SamplePreTiltAngle
+    Value: '0.9773843811168246'
+    SchemaPath: Image.ElectronOpticsSettings.SamplePreTiltAngle
+    Source: SourceFile:0
+  - ID: Property:56
+    Name: FEI_TITAN.Metadata.Optics.StigmatorRaw.X
+    Value: '0.015324313411080823'
+    SchemaPath: Image.ElectronOpticsSettings.StigmatorRaw.X
+    Source: SourceFile:0
+  - ID: Property:57
+    Name: FEI_TITAN.Metadata.Optics.StigmatorRaw.Y
+    Value: '0.007475049406032563'
+    SchemaPath: Image.ElectronOpticsSettings.StigmatorRaw.Y
+    Source: SourceFile:0
+  - ID: Property:58
+    Name: FEI_TITAN.Metadata.Optics.OpticalMode
+    Value: '"Field-Free"'
+    SchemaPath: Image.ElectronOpticsSettings.OpticalMode
+    Source: SourceFile:0
+  - ID: Property:59
+    Name: FEI_TITAN.Metadata.Optics.CrossOverOn
+    Value: 'false'
+    SchemaPath: Image.ElectronOpticsSettings.CrossOverOn
+    Source: SourceFile:0
+  - ID: Property:60
+    Name: FEI_HELIOS.Image.Average
+    Value: '0'
+    SchemaPath: Image.Average
+    Source: SourceFile:0
+  - ID: Property:61
+    Name: FEI_HELIOS.Image.Integrate
+    Value: '0'
+    SchemaPath: Image.Integrate
+    Source: SourceFile:0
+  - ID: Property:62
+    Name: FEI_HELIOS.Image.DriftCorrected
+    Value: '"Off"'
+    SchemaPath: Image.DriftCorrected
+    Source: SourceFile:0
+  - ID: Property:63
+    Name: FEI_HELIOS.Image.ZoomFactor
+    Value: '1.0'
+    SchemaPath: Image.ZoomFactor
+    Source: SourceFile:0
+  - ID: Property:64
+    Name: FEI_HELIOS.Image.ZoomPanX
+    Value: '""'
+    SchemaPath: Image.ZoomPanX
+    Source: SourceFile:0
+  - ID: Property:65
+    Name: FEI_HELIOS.Image.ZoomPanY
+    Value: '""'
+    SchemaPath: Image.ZoomPanY
+    Source: SourceFile:0
+  - ID: Property:66
+    Name: FEI_HELIOS.Image.MagCanvasRealWidth
+    Value: '""'
+    SchemaPath: Image.MagCanvasRealWidth
+    Source: SourceFile:0
+  - ID: Property:67
+    Name: FEI_HELIOS.Image.MagnificationMode
+    Value: '""'
+    SchemaPath: Image.MagnificationMode
+    Source: SourceFile:0
+  - ID: Property:68
+    Name: FEI_HELIOS.Image.ScreenMagCanvasRealWidth
+    Value: '""'
+    SchemaPath: Image.ScreenMagCanvasRealWidth
+    Source: SourceFile:0
+  - ID: Property:69
+    Name: FEI_HELIOS.Image.ScreenMagnificationMode
+    Value: '""'
+    SchemaPath: Image.ScreenMagnificationMode
+    Source: SourceFile:0
+  - ID: Property:70
+    Name: FEI_HELIOS.Image.PostProcessing
+    Value: '""'
+    SchemaPath: Image.PostProcessing
+    Source: SourceFile:0
+  - ID: Property:71
+    Name: FEI_HELIOS.Image.Transformation
+    Value: '""'
+    SchemaPath: Image.Transformation
+    Source: SourceFile:0
+  - ID: Property:72
+    Name: FEI_TITAN.Metadata.BinaryResult.AcquisitionUnit
+    Value: '"Pixel"'
+    SchemaPath: Image.BinaryResult.AcquisitionUnit
+    Source: SourceFile:0
+  - ID: Property:73
+    Name: FEI_TITAN.Metadata.BinaryResult.CompositionType
+    Value: '"Single"'
+    SchemaPath: Image.BinaryResult.CompositionType
+    Source: SourceFile:0
+  - ID: Property:74
+    Name: FEI_TITAN.Metadata.BinaryResult.ImageSize.X
+    Value: '1536'
+    SchemaPath: Image.BinaryResult.ImageSize.X
+    Source: SourceFile:0
+  - ID: Property:75
+    Name: FEI_TITAN.Metadata.BinaryResult.ImageSize.Y
+    Value: '1024'
+    SchemaPath: Image.BinaryResult.ImageSize.Y
+    Source: SourceFile:0
+  - ID: Property:76
+    Name: FEI_TITAN.Metadata.BinaryResult.FilterType
+    Value: '"DriftCorrectedFrameIntegration"'
+    SchemaPath: Image.BinaryResult.FilterType
+    Source: SourceFile:0
+  - ID: Property:77
+    Name: FEI_TITAN.Metadata.BinaryResult.FilterFrameCount
+    Value: '32'
+    SchemaPath: Image.BinaryResult.FilterFrameCount
+    Source: SourceFile:0
+  - ID: Property:78
+    Name: FEI_TITAN.Metadata.BinaryResult.IntensityScale
+    Value: '1'
+    SchemaPath: Image.BinaryResult.IntensityScale
+    Source: SourceFile:0
+  - ID: Property:79
+    Name: FEI_TITAN.Metadata.BinaryResult.IntensityOffset
+    Value: '0'
+    SchemaPath: Image.BinaryResult.IntensityOffset
+    Source: SourceFile:0
+  - ID: Property:80
+    Name: FEI_TITAN.Metadata.BinaryResult.Gamma
+    Value: '1'
+    SchemaPath: Image.BinaryResult.Gamma
+    Source: SourceFile:0
+  - ID: Property:81
+    Name: FEI_TITAN.Metadata.BinaryResult.AcquisitionArea.X
+    Value: '0'
+    SchemaPath: Image.BinaryResult.AcquisitionArea.X
+    Source: SourceFile:0
+  - ID: Property:82
+    Name: FEI_TITAN.Metadata.BinaryResult.AcquisitionArea.Y
+    Value: '0'
+    SchemaPath: Image.BinaryResult.AcquisitionArea.Y
+    Source: SourceFile:0
+  - ID: Property:83
+    Name: FEI_TITAN.Metadata.BinaryResult.AcquisitionArea.Width
+    Value: '1'
+    SchemaPath: Image.BinaryResult.AcquisitionArea.Width
+    Source: SourceFile:0
+  - ID: Property:84
+    Name: FEI_TITAN.Metadata.BinaryResult.AcquisitionArea.Height
+    Value: '1'
+    SchemaPath: Image.BinaryResult.AcquisitionArea.Height
+    Source: SourceFile:0
+  BeamScanSettings:
+    Rotation: 0
+    FieldOfView:
+      X:
+        Value: 0.000592
+        Unit: m
+      Y:
+        Value: 0.000394667
+        Unit: m
+    FrameTime: 0.494592
+    LineTime: 0.000483
+    Integration:
+    - Unit: Line
+      Number: 1
+    LineInterlacing: 1
+    RotationUnit: rad
+    FrameTimeUnit: s
+    LineTimeUnit: s
+  ElectronOpticsSettings:
+    Aperture:
+    - Name: AVA
+      Diameter:
+        Value: 4.53e-05
+        Unit: m
+      Number: 1
+  Corrections:
+    Contrast: 1
+    Brightness: 0
+    Gamma: 1
+  AcquisitionDate: '2020-08-18T13:40:03'
+CustomProperties:
+- ID: Property:0
+  Name: ImageWidth
+  Value: '1536'
+  Source: SourceFile:0
+- ID: Property:1
+  Name: ImageLength
+  Value: '1024'
+  Source: SourceFile:0
+- ID: Property:2
+  Name: BitsPerSample
+  Value: '8'
+  Source: SourceFile:0
+- ID: Property:3
+  Name: PhotometricInterpretation
+  Value: '"MINISBLACK"'
+  Source: SourceFile:0
+- ID: Property:4
+  Name: ExifTag.ImageUniqueID
+  Value: '"9C7D5CB77F80075E6A162F6EE157BF"'
+  Source: SourceFile:0
+- ID: Property:5
+  Name: FEI_SFEG
+  Value: '{}'
+  Source: SourceFile:0
+- ID: Property:6
+  Name: FEI_HELIOS.User.Date
+  Value: '"08/18/2020"'
+  SchemaPath: Experimenter.Date
+  Source: SourceFile:0
+- ID: Property:7
+  Name: FEI_HELIOS.User.Time
+  Value: '"01:40:03 PM"'
+  SchemaPath: Experimenter.Time
+  Source: SourceFile:0
+- ID: Property:8
+  Name: FEI_HELIOS.User.UserText
+  Value: '""'
+  SchemaPath: Experimenter.UserText
+  Source: SourceFile:0
+- ID: Property:9
+  Name: FEI_HELIOS.User.UserTextUnicode
+  Value: '""'
+  SchemaPath: Experimenter.UserTextUnicode
+  Source: SourceFile:0
+- ID: Property:85
+  Name: FEI_HELIOS.EBeam.Source
+  Value: '"FEG"'
+  Source: SourceFile:0
+- ID: Property:86
+  Name: FEI_HELIOS.EBeam.ColumnType
+  Value: '"Elstar"'
+  Source: SourceFile:0
+- ID: Property:87
+  Name: FEI_HELIOS.EBeam.FinalLens
+  Value: '"Elstar"'
+  Source: SourceFile:0
+- ID: Property:88
+  Name: FEI_HELIOS.EBeam.Acq
+  Value: '"PIA 3.0"'
+  Source: SourceFile:0
+- ID: Property:89
+  Name: FEI_HELIOS.EBeam.HFW
+  Value: '0.000592'
+  Source: SourceFile:0
+- ID: Property:90
+  Name: FEI_HELIOS.EBeam.VFW
+  Value: '0.000394667'
+  Source: SourceFile:0
+- ID: Property:91
+  Name: FEI_HELIOS.EBeam.TiltCorrectionIsOn
+  Value: '"no"'
+  Source: SourceFile:0
+- ID: Property:92
+  Name: FEI_HELIOS.EBeam.DynamicFocusIsOn
+  Value: '"no"'
+  Source: SourceFile:0
+- ID: Property:93
+  Name: FEI_HELIOS.EBeam.DynamicWDIsOn
+  Value: '""'
+  Source: SourceFile:0
+- ID: Property:94
+  Name: FEI_HELIOS.EBeam.ScanRotation
+  Value: '0'
+  Source: SourceFile:0
+- ID: Property:95
+  Name: FEI_HELIOS.EBeam.LensMode
+  Value: '"Field-Free"'
+  Source: SourceFile:0
+- ID: Property:96
+  Name: FEI_HELIOS.EBeam.LensModeA
+  Value: '""'
+  Source: SourceFile:0
+- ID: Property:97
+  Name: FEI_HELIOS.EBeam.ATubeVoltage
+  Value: '""'
+  Source: SourceFile:0
+- ID: Property:98
+  Name: FEI_HELIOS.EBeam.UseCase
+  Value: '""'
+  Source: SourceFile:0
+- ID: Property:99
+  Name: FEI_HELIOS.EBeam.SemOpticalMode
+  Value: '""'
+  Source: SourceFile:0
+- ID: Property:100
+  Name: FEI_HELIOS.EBeam.ImageMode
+  Value: '"Normal"'
+  Source: SourceFile:0
+- ID: Property:101
+  Name: FEI_HELIOS.EBeam.StageX
+  Value: '0.000225267'
+  Source: SourceFile:0
+- ID: Property:102
+  Name: FEI_HELIOS.EBeam.StageY
+  Value: '-0.00468056'
+  Source: SourceFile:0
+- ID: Property:103
+  Name: FEI_HELIOS.EBeam.StageZ
+  Value: '0.00402333'
+  Source: SourceFile:0
+- ID: Property:104
+  Name: FEI_HELIOS.EBeam.StageR
+  Value: '0.648119'
+  Source: SourceFile:0
+- ID: Property:105
+  Name: FEI_HELIOS.EBeam.StageTa
+  Value: '0.336851'
+  Source: SourceFile:0
+- ID: Property:106
+  Name: FEI_HELIOS.EBeam.StageTb
+  Value: '0'
+  Source: SourceFile:0
+- ID: Property:107
+  Name: FEI_HELIOS.EBeam.EucWD
+  Value: '0.004'
+  Source: SourceFile:0
+- ID: Property:108
+  Name: FEI_HELIOS.EBeam.TiltCorrectionAngle
+  Value: '0.977384'
+  Source: SourceFile:0
+- ID: Property:109
+  Name: FEI_HELIOS.EBeam.PreTilt
+  Value: '""'
+  Source: SourceFile:0
+- ID: Property:110
+  Name: FEI_HELIOS.EBeam.WehneltBias
+  Value: '""'
+  Source: SourceFile:0
+- ID: Property:111
+  Name: FEI_HELIOS.EBeam.BeamMode
+  Value: '"N-Beam"'
+  Source: SourceFile:0
+- ID: Property:112
+  Name: FEI_HELIOS.EBeam.MagnificationCorrection
+  Value: '"Off"'
+  Source: SourceFile:0
+- ID: Property:113
+  Name: FEI_HELIOS.GIS.Number
+  Value: '0'
+  Source: SourceFile:0
+- ID: Property:114
+  Name: FEI_HELIOS.Scan.Integrate
+  Value: '0'
+  Source: SourceFile:0
+- ID: Property:115
+  Name: FEI_HELIOS.EScan.Scan
+  Value: '"PIA 3.0"'
+  Source: SourceFile:0
+- ID: Property:116
+  Name: FEI_HELIOS.EScan.InternalScan
+  Value: 'true'
+  Source: SourceFile:0
+- ID: Property:117
+  Name: FEI_HELIOS.EScan.Dwell
+  Value: 3e-07
+  Source: SourceFile:0
+- ID: Property:118
+  Name: FEI_HELIOS.EScan.PixelWidth
+  Value: '3.85417e-07'
+  Source: SourceFile:0
+- ID: Property:119
+  Name: FEI_HELIOS.EScan.PixelHeight
+  Value: '3.85417e-07'
+  Source: SourceFile:0
+- ID: Property:120
+  Name: FEI_HELIOS.EScan.HorFieldsize
+  Value: '0.000592'
+  Source: SourceFile:0
+- ID: Property:121
+  Name: FEI_HELIOS.EScan.VerFieldsize
+  Value: '0.000394667'
+  Source: SourceFile:0
+- ID: Property:122
+  Name: FEI_HELIOS.EScan.FrameTime
+  Value: '0.494592'
+  Source: SourceFile:0
+- ID: Property:123
+  Name: FEI_HELIOS.EScan.Mainslock
+  Value: '"Off"'
+  Source: SourceFile:0
+- ID: Property:124
+  Name: FEI_HELIOS.Specimen.Temperature
+  Value: '""'
+  Source: SourceFile:0
+- ID: Property:125
+  Name: FEI_HELIOS.Specimen.SpecimenCurrent
+  Value: '-9.45602e-10'
+  Source: SourceFile:0
+- ID: Property:126
+  Name: FEI_HELIOS.Detectors.Number
+  Value: '1'
+  Source: SourceFile:0
+- ID: Property:127
+  Name: FEI_HELIOS.Detectors.Mode
+  Value: '""'
+  Source: SourceFile:0
+- ID: Property:128
+  Name: FEI_HELIOS.ETD.Mix
+  Value: '100'
+  Source: SourceFile:0
+- ID: Property:129
+  Name: FEI_HELIOS.ETD.Signal
+  Value: '""'
+  Source: SourceFile:0
+- ID: Property:130
+  Name: FEI_HELIOS.ETD.Grid
+  Value: '250'
+  Source: SourceFile:0
+- ID: Property:131
+  Name: FEI_HELIOS.ETD.ContrastDB
+  Value: '19.5634'
+  Source: SourceFile:0
+- ID: Property:132
+  Name: FEI_HELIOS.ETD.BrightnessDB
+  Value: '-2.72812'
+  Source: SourceFile:0
+- ID: Property:133
+  Name: FEI_HELIOS.ETD.Setting
+  Value: '250'
+  Source: SourceFile:0
+- ID: Property:134
+  Name: FEI_HELIOS.ETD.MinimumDwellTime
+  Value: 1e-07
+  Source: SourceFile:0
+- ID: Property:135
+  Name: FEI_HELIOS.Accessories.Number
+  Value: '0'
+  Source: SourceFile:0
+- ID: Property:136
+  Name: FEI_HELIOS.PrivateFei.BitShift
+  Value: '0'
+  Source: SourceFile:0
+- ID: Property:137
+  Name: FEI_HELIOS.PrivateFei.DataBarSelected
+  Value: '""'
+  Source: SourceFile:0
+- ID: Property:138
+  Name: FEI_HELIOS.PrivateFei.DataBarAvailable
+  Value: '""'
+  Source: SourceFile:0
+- ID: Property:139
+  Name: FEI_HELIOS.PrivateFei.DatabarHeight
+  Value: '""'
+  Source: SourceFile:0
+- ID: Property:140
+  Name: FEI_HELIOS.HiResIllumination.BrightFieldIsOn
+  Value: '""'
+  Source: SourceFile:0
+- ID: Property:141
+  Name: FEI_HELIOS.HiResIllumination.BrightFieldValue
+  Value: '""'
+  Source: SourceFile:0
+- ID: Property:142
+  Name: FEI_HELIOS.HiResIllumination.DarkFieldIsOn
+  Value: '""'
+  Source: SourceFile:0
+- ID: Property:143
+  Name: FEI_HELIOS.HiResIllumination.DarkFieldValue
+  Value: '""'
+  Source: SourceFile:0
+- ID: Property:144
+  Name: FEI_HELIOS.EasyLift.Rotation
+  Value: '0'
+  Source: SourceFile:0
+- ID: Property:145
+  Name: FEI_HELIOS.HotStageMEMS.HeatingCurrent
+  Value: '""'
+  Source: SourceFile:0
+- ID: Property:146
+  Name: FEI_HELIOS.HotStageMEMS.HeatingVoltage
+  Value: '""'
+  Source: SourceFile:0
+- ID: Property:147
+  Name: FEI_HELIOS.HotStageMEMS.TargetTemperature
+  Value: '""'
+  Source: SourceFile:0
+- ID: Property:148
+  Name: FEI_HELIOS.HotStageMEMS.ActualTemperature
+  Value: '""'
+  Source: SourceFile:0
+- ID: Property:149
+  Name: FEI_HELIOS.HotStageMEMS.HeatingPower
+  Value: '""'
+  Source: SourceFile:0
+- ID: Property:150
+  Name: FEI_HELIOS.HotStageMEMS.SampleBias
+  Value: '""'
+  Source: SourceFile:0
+- ID: Property:151
+  Name: FEI_HELIOS.HotStageMEMS.SampleResistance
+  Value: '""'
+  Source: SourceFile:0
+- ID: Property:157
+  Name: FEI_TITAN.Metadata.Acquisition.AcquisitionDatetime
+  Value: '"2020-08-18T13:40:03"'
+  Source: SourceFile:0
+- ID: Property:158
+  Name: FEI_TITAN.Metadata.Acquisition.ColumnType
+  Value: '"Elstar"'
+  Source: SourceFile:0
+- ID: Property:159
+  Name: FEI_TITAN.Metadata.Acquisition.SourceType
+  Value: '"FEG"'
+  Source: SourceFile:0
+- ID: Property:160
+  Name: FEI_TITAN.Metadata.Optics.Apertures.Aperture.Diameter
+  Value: '4.53e-05'
+  Source: SourceFile:0
+- ID: Property:161
+  Name: FEI_TITAN.Metadata.Optics.AccelerationVoltage
+  Value: '15000'
+  Source: SourceFile:0
+- ID: Property:162
+  Name: FEI_TITAN.Metadata.StageSettings.StagePosition.X
+  Value: '0.00022526693824900573'
+  Source: SourceFile:0
+- ID: Property:163
+  Name: FEI_TITAN.Metadata.StageSettings.StagePosition.Y
+  Value: '-0.004680560277432379'
+  Source: SourceFile:0
+- ID: Property:164
+  Name: FEI_TITAN.Metadata.StageSettings.StagePosition.Z
+  Value: '0.004023330588812068'
+  Source: SourceFile:0
+- ID: Property:165
+  Name: FEI_TITAN.Metadata.StageSettings.StagePosition.Rotation
+  Value: '0.6481193526856702'
+  Source: SourceFile:0
+- ID: Property:166
+  Name: FEI_TITAN.Metadata.StageSettings.StagePosition.Tilt.Alpha
+  Value: '0.3368507370527833'
+  Source: SourceFile:0
+- ID: Property:167
+  Name: FEI_TITAN.Metadata.StageSettings.StagePosition.Tilt.Beta
+  Value: '0'
+  Source: SourceFile:0
+- ID: Property:168
+  Name: FEI_TITAN.Metadata.ScanSettings.DwellTime
+  Value: 3e-07
+  Source: SourceFile:0
+- ID: Property:169
+  Name: FEI_TITAN.Metadata.ScanSettings.ScanSize.Width
+  Value: '1536'
+  Source: SourceFile:0
+- ID: Property:170
+  Name: FEI_TITAN.Metadata.ScanSettings.ScanSize.Height
+  Value: '1024'
+  Source: SourceFile:0
+- ID: Property:171
+  Name: FEI_TITAN.Metadata.ScanSettings.ScanArea.X
+  Value: '0'
+  Source: SourceFile:0
+- ID: Property:172
+  Name: FEI_TITAN.Metadata.ScanSettings.ScanArea.Y
+  Value: '0'
+  Source: SourceFile:0
+- ID: Property:173
+  Name: FEI_TITAN.Metadata.ScanSettings.ScanArea.Width
+  Value: '1536'
+  Source: SourceFile:0
+- ID: Property:174
+  Name: FEI_TITAN.Metadata.ScanSettings.ScanArea.Height
+  Value: '1024'
+  Source: SourceFile:0
+- ID: Property:175
+  Name: FEI_TITAN.Metadata.ScanSettings.MainsLockOn
+  Value: 'false'
+  Source: SourceFile:0
+- ID: Property:176
+  Name: FEI_TITAN.Metadata.ScanSettings.LineTime
+  Value: '0.000483'
+  Source: SourceFile:0
+- ID: Property:177
+  Name: FEI_TITAN.Metadata.ScanSettings.LineIntegrationCount
+  Value: '1'
+  Source: SourceFile:0
+- ID: Property:178
+  Name: FEI_TITAN.Metadata.ScanSettings.LineInterlacing
+  Value: '1'
+  Source: SourceFile:0
+- ID: Property:179
+  Name: FEI_TITAN.Metadata.ScanSettings.FrameTime
+  Value: '0.494592'
+  Source: SourceFile:0
+- ID: Property:180
+  Name: FEI_TITAN.Metadata.ScanSettings.ScanRotation
+  Value: '0'
+  Source: SourceFile:0
+- ID: Property:181
+  Name: FEI_TITAN.Metadata.VacuumProperties.SamplePressure
+  Value: '0.00011999999999999981'
+  Source: SourceFile:0
+- ID: Property:182
+  Name: FEI_TITAN.Metadata.VacuumProperties.ElectronColumnPressure
+  Value: '2.7280970243737098e-05'
+  Source: SourceFile:0
+- ID: Property:183
+  Name: FEI_TITAN.Metadata.VacuumProperties.IonColumnPressure
+  Value: '0.00014552097047379264'
+  Source: SourceFile:0
+- ID: Property:184
+  Name: FEI_TITAN.Metadata.Detectors.ScanningDetector.Signal
+  Value: '"SE"'
+  Source: SourceFile:0
+- ID: Property:185
+  Name: FEI_TITAN.Metadata.Detectors.ScanningDetector.GridVoltage
+  Value: '600'
+  Source: SourceFile:0
+- ID: Property:186
+  Name: FEI_TITAN.Metadata.Detectors.ScanningDetector.SuctionTubeVoltage
+  Value: '-10'
+  Source: SourceFile:0
+- ID: Property:187
+  Name: FEI_TITAN.Metadata.Detectors.ScanningDetector.ContrastNormalized
+  Value: '56.4170762558082'
+  Source: SourceFile:0
+- ID: Property:188
+  Name: FEI_TITAN.Metadata.Detectors.ScanningDetector.BrightnessNormalized
+  Value: '38.63342056223331'
+  Source: SourceFile:0
+- ID: Property:189
+  Name: FEI_TITAN.Metadata.Detectors.ScanningDetector.DetectorName
+  Value: '"ETD"'
+  SchemaPath: FEI_TITAN.Metadata.Detectors.ScanningDetector.Name
+  Source: SourceFile:0
+- ID: Property:190
+  Name: FEI_TITAN.Metadata.Detectors.ScanningDetector.DetectorType
+  Value: '"ETD"'
+  SchemaPath: FEI_TITAN.Metadata.Detectors.ScanningDetector.Type
+  Source: SourceFile:0
+- ID: Property:191
+  Name: FEI_TITAN.Metadata.Detectors.ScanningDetector.Gain
+  Value: '19.56342463423386'
+  SchemaPath: FEI_TITAN.Metadata.Detectors.ScanningDetector.GenericDetectorSettings.AnalogGain
+  Source: SourceFile:0
+- ID: Property:192
+  Name: FEI_TITAN.Metadata.Detectors.ScanningDetector.Offset
+  Value: '-2.728120544875635'
+  SchemaPath: FEI_TITAN.Metadata.Detectors.ScanningDetector.GenericDetectorSettings.Offset
+  Source: SourceFile:0
+- ID: Property:193
+  Name: FEI_TITAN.Metadata.Detectors.ScanningDetector
+  Value: '"ScanningDetector"'
+  SchemaPath: FEI_TITAN.Metadata.Detectors.ScanningDetector.ID
+  Source: SourceFile:0
+- ID: Property:194
+  Name: FEI_TITAN.Metadata.GasInjectionSystems.Gis[0].PortName
+  Value: '"Port1"'
+  Source: SourceFile:0
+- ID: Property:195
+  Name: FEI_TITAN.Metadata.GasInjectionSystems.Gis[0].NeedleState
+  Value: '"Retracted"'
+  Source: SourceFile:0
+- ID: Property:196
+  Name: FEI_TITAN.Metadata.GasInjectionSystems.Gis[0].Gases.Gas.GasType
+  Value: '"G1"'
+  Source: SourceFile:0
+- ID: Property:197
+  Name: FEI_TITAN.Metadata.GasInjectionSystems.Gis[1].PortName
+  Value: '"Port2"'
+  Source: SourceFile:0
+- ID: Property:198
+  Name: FEI_TITAN.Metadata.GasInjectionSystems.Gis[1].NeedleState
+  Value: '"Retracted"'
+  Source: SourceFile:0
+- ID: Property:199
+  Name: FEI_TITAN.Metadata.GasInjectionSystems.Gis[1].Gases.Gas.GasType
+  Value: '"G2"'
+  Source: SourceFile:0
+- ID: Property:200
+  Name: FEI_TITAN.Metadata.BinaryResult.PixelSize.X.unit
+  Value: '"m"'
+  Source: SourceFile:0
+- ID: Property:201
+  Name: FEI_TITAN.Metadata.BinaryResult.PixelSize.X.unitPrefixPower
+  Value: '1'
+  Source: SourceFile:0
+- ID: Property:202
+  Name: FEI_TITAN.Metadata.BinaryResult.PixelSize.X.value
+  Value: '3.8541666666666665e-07'
+  Source: SourceFile:0
+- ID: Property:203
+  Name: FEI_TITAN.Metadata.BinaryResult.PixelSize.Y.unit
+  Value: '"m"'
+  Source: SourceFile:0
+- ID: Property:204
+  Name: FEI_TITAN.Metadata.BinaryResult.PixelSize.Y.unitPrefixPower
+  Value: '1'
+  Source: SourceFile:0
+- ID: Property:205
+  Name: FEI_TITAN.Metadata.BinaryResult.PixelSize.Y.value
+  Value: '3.8541666666666665e-07'
+  Source: SourceFile:0
+Experimenter:
+- UserName: user
+Instrument:
+- Type: DualBeam
+  CatalogNumber: '9952707'
+  CustomProperties:
+  - ID: Property:10
+    Name: FEI_HELIOS.System.Software
+    Value: '"14.5.1.432"'
+    SchemaPath: Instrument.Software
+    Source: SourceFile:0
+  - ID: Property:11
+    Name: FEI_HELIOS.System.BuildNr
+    Value: '432'
+    SchemaPath: Instrument.BuildNr
+    Source: SourceFile:0
+  - ID: Property:12
+    Name: FEI_HELIOS.System.Column
+    Value: '"Elstar"'
+    SchemaPath: Instrument.Column
+    Source: SourceFile:0
+  - ID: Property:13
+    Name: FEI_HELIOS.System.FinalLens
+    Value: '"Elstar"'
+    SchemaPath: Instrument.FinalLens
+    Source: SourceFile:0
+  - ID: Property:14
+    Name: FEI_HELIOS.System.Chamber
+    Value: '"xT-SDB"'
+    SchemaPath: Instrument.Chamber
+    Source: SourceFile:0
+  - ID: Property:15
+    Name: FEI_HELIOS.System.Stage
+    Value: '"110 x 110"'
+    SchemaPath: Instrument.Stage
+    Source: SourceFile:0
+  - ID: Property:16
+    Name: FEI_HELIOS.System.Pump
+    Value: '"TMP"'
+    SchemaPath: Instrument.Pump
+    Source: SourceFile:0
+  - ID: Property:17
+    Name: FEI_HELIOS.System.ESEM
+    Value: '"no"'
+    SchemaPath: Instrument.ESEM
+    Source: SourceFile:0
+  - ID: Property:18
+    Name: FEI_HELIOS.System.Aperture
+    Value: '"AVA"'
+    SchemaPath: Instrument.Aperture
+    Source: SourceFile:0
+  - ID: Property:19
+    Name: FEI_HELIOS.System.Scan
+    Value: '"PIA 3.0"'
+    SchemaPath: Instrument.Scan
+    Source: SourceFile:0
+  - ID: Property:20
+    Name: FEI_HELIOS.System.Acq
+    Value: '"PIA 3.0"'
+    SchemaPath: Instrument.Acq
+    Source: SourceFile:0
+  - ID: Property:21
+    Name: FEI_HELIOS.System.EucWD
+    Value: '0.004'
+    SchemaPath: Instrument.EucWD
+    Source: SourceFile:0
+  - ID: Property:22
+    Name: FEI_HELIOS.System.DisplayWidth
+    Value: '0.518'
+    SchemaPath: Instrument.DisplayWidth
+    Source: SourceFile:0
+  - ID: Property:23
+    Name: FEI_HELIOS.System.DisplayHeight
+    Value: '0.324'
+    SchemaPath: Instrument.DisplayHeight
+    Source: SourceFile:0
+  - ID: Property:24
+    Name: FEI_HELIOS.Vacuum.Gas
+    Value: '""'
+    SchemaPath: Instrument.Vacuum.Gas
+    Source: SourceFile:0
+  - ID: Property:25
+    Name: FEI_HELIOS.Vacuum.Humidity
+    Value: '""'
+    SchemaPath: Instrument.Vacuum.Humidity
+    Source: SourceFile:0
+  - ID: Property:26
+    Name: FEI_TITAN.Metadata.Core.Guid
+    Value: '"cd896ccc-ab4e-49b6-9b04-67de9004ea0d"'
+    SchemaPath: Instrument.Guid
+    Source: SourceFile:0
+  - ID: Property:27
+    Name: FEI_TITAN.Metadata.Core.UserID
+    Value: '"user"'
+    SchemaPath: Instrument.UserID
+    Source: SourceFile:0
+  - ID: Property:28
+    Name: FEI_TITAN.Metadata.Core.ApplicationSoftware
+    Value: '"xT"'
+    SchemaPath: Instrument.ApplicationSoftware
+    Source: SourceFile:0
+  - ID: Property:29
+    Name: FEI_TITAN.Metadata.Core.ApplicationSoftwareVersion
+    Value: '0'
+    SchemaPath: Instrument.ApplicationSoftwareVersion
+    Source: SourceFile:0
+  - ID: Property:152
+    Name: FEI_HELIOS.Stage.SpecTilt
+    Value: '""'
+    SchemaPath: MechanicalStage.SpecTilt
+    Source: SourceFile:0
+  - ID: Property:153
+    Name: FEI_HELIOS.Stage.WorkingDistance
+    Value: '0.00402349'
+    SchemaPath: MechanicalStage.WorkingDistance
+    Source: SourceFile:0
+  - ID: Property:154
+    Name: FEI_HELIOS.Stage.ActiveStage
+    Value: '"Bulk"'
+    SchemaPath: MechanicalStage.ActiveStage
+    Source: SourceFile:0
+  - ID: Property:155
+    Name: FEI_TITAN.Metadata.Instrument.InstrumentClass
+    Value: '"Helios G4 PFIB CXe"'
+    Source: SourceFile:0
+  - ID: Property:156
+    Name: FEI_TITAN.Metadata.Instrument.InstrumentID
+    Value: '9952707'
+    Source: SourceFile:0
+  Model: Helios G4 PFIB CXe
+  Vacuum:
+    SampleVacuum: 0.00012
+    VacuumMode: High vacuum
+  Manufacturer: FEI Company
+  ComputerName: HPN105-MPC
+  ElectronSource:
+  - Type: FEG
+  MechanicalStage:
+  - {}
+  GenericDetector:
+  - Name: ETD
+    ID: Detector:0
+  AcquisitionSoftware:
+  - Version: 14.5.1.432
+    Name: xT

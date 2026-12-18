@@ -1,0 +1,346 @@
+{
+  "ImageWidth": 3072,
+  "ImageLength": 2188,
+  "BitsPerSample": 8,
+  "PhotometricInterpretation": "MINISBLACK",
+  "SamplesPerPixel": 1,
+  "XResolution": [
+    384,
+    1
+  ],
+  "YResolution": [
+    384,
+    1
+  ],
+  "ResolutionUnit": "INCH",
+  "ExifTag": {
+    "ImageUniqueID": "F8DC694FF19FEC1A5DFEAC2BA6ACCD18"
+  },
+  "FEI_HELIOS": {
+    "User": {
+      "Date": "02/20/2024",
+      "Time": "09:46:32 AM",
+      "User": "xxxx",
+      "UserText": "LABEL",
+      "UserTextUnicode": 0
+    },
+    "System": {
+      "Type": "DualBeam",
+      "Dnumber": 1234567,
+      "Software": "20.0.0.6882",
+      "BuildNr": 6882,
+      "Source": "FEG",
+      "Column": "Nicole",
+      "FinalLens": "Nicole",
+      "Chamber": "xT-SDB",
+      "Stage": "110 x 110",
+      "Pump": "TMP",
+      "ESEM": "no",
+      "Aperture": "AVA",
+      "Scan": "PIA 3.0",
+      "Acq": "PIA 3.0",
+      "EucWD": 0.007,
+      "SystemType": "Scios 2",
+      "DisplayWidth": 0.518,
+      "DisplayHeight": 0.324
+    },
+    "Beam": {
+      "HV": 5000,
+      "Spot": 13,
+      "StigmatorX": 0.000296678,
+      "StigmatorY": -0.000199371,
+      "BeamShiftX": 0,
+      "BeamShiftY": 0,
+      "ScanRotation": 0,
+      "ImageMode": "Normal",
+      "FineStageBias": 0,
+      "Beam": "EBeam",
+      "Scan": "EScan"
+    },
+    "EBeam": {
+      "Source": "FEG",
+      "ColumnType": "Nicole",
+      "FinalLens": "Nicole",
+      "Acq": "PIA 3.0",
+      "Aperture": "AVA",
+      "ApertureDiameter": 3.2e-05,
+      "HV": 5000,
+      "HFW": 1.036e-05,
+      "VFW": 6.90667e-06,
+      "WD": 0.00685358,
+      "BeamCurrent": 3.2e-09,
+      "TiltCorrectionIsOn": "no",
+      "DynamicFocusIsOn": "no",
+      "DynamicWDIsOn": "",
+      "ScanRotation": 0,
+      "LensMode": "",
+      "LensModeA": "",
+      "ATubeVoltage": 8000,
+      "UseCase": "OptiPlan",
+      "SemOpticalMode": "",
+      "ImageMode": "Normal",
+      "SourceTiltX": 0,
+      "SourceTiltY": 0,
+      "StageX": -0.0105162,
+      "StageY": -0.0180638,
+      "StageZ": 0.00701852,
+      "StageR": 0.549999,
+      "StageTa": -1.17076e-06,
+      "StageTb": 0,
+      "StigmatorX": 0.000296678,
+      "StigmatorY": -0.000199371,
+      "BeamShiftX": 0,
+      "BeamShiftY": 0,
+      "EucWD": 0.007,
+      "EmissionCurrent": 9.55941e-05,
+      "TiltCorrectionAngle": -1.17076e-06,
+      "PreTilt": "",
+      "WehneltBias": "",
+      "BeamMode": "",
+      "MagnificationCorrection": "Off"
+    },
+    "GIS": {
+      "Number": 0
+    },
+    "Scan": {
+      "InternalScan": true,
+      "Dwelltime": 2e-05,
+      "PixelWidth": 3.3724e-09,
+      "PixelHeight": 3.3724e-09,
+      "HorFieldsize": 1.036e-05,
+      "VerFieldsize": 6.90667e-06,
+      "Average": 0,
+      "Integrate": 0,
+      "FrameTime": 163.94
+    },
+    "EScan": {
+      "Scan": "PIA 3.0",
+      "InternalScan": true,
+      "Dwell": 2e-05,
+      "PixelWidth": 3.3724e-09,
+      "PixelHeight": 3.3724e-09,
+      "HorFieldsize": 1.036e-05,
+      "VerFieldsize": 6.90667e-06,
+      "FrameTime": 163.94,
+      "LineTime": 0.08,
+      "Mainslock": "On",
+      "LineIntegration": 1,
+      "ScanInterlacing": 1
+    },
+    "Stage": {
+      "StageX": -0.0105162,
+      "StageY": -0.0180638,
+      "StageZ": 0.00701852,
+      "StageR": 0.549999,
+      "StageT": -1.17076e-06,
+      "StageTb": 0,
+      "SpecTilt": "",
+      "WorkingDistance": 0.00685358,
+      "ActiveStage": "Bulk",
+      "StageRawX": -0.0105078,
+      "StageRawY": -0.0177057,
+      "StageRawZ": 0.0356023,
+      "StageRawR": 0.506357,
+      "StageRawT": -1.17076e-06,
+      "StageRawTb": 0
+    },
+    "Image": {
+      "DigitalContrast": 1,
+      "DigitalBrightness": 0,
+      "DigitalGamma": 1,
+      "Average": 0,
+      "Integrate": 0,
+      "ResolutionX": 3072,
+      "ResolutionY": 2048,
+      "DriftCorrected": "",
+      "ZoomFactor": 1.0,
+      "ZoomPanX": 0.5,
+      "ZoomPanY": 0.5,
+      "MagCanvasRealWidth": 0.2072,
+      "MagnificationMode": 3,
+      "ScreenMagCanvasRealWidth": 0.2072,
+      "ScreenMagnificationMode": 1,
+      "PostProcessing": "None",
+      "Transformation": "None"
+    },
+    "Vacuum": {
+      "ChPressure": 0.000553,
+      "Gas": "",
+      "UserMode": "High vacuum",
+      "Humidity": ""
+    },
+    "Specimen": {
+      "Temperature": "",
+      "SpecimenCurrent": -1.81555e-09,
+      "CryoShieldTemperature": "",
+      "CryoStageTemperature": ""
+    },
+    "Detectors": {
+      "Number": 1,
+      "Name": "CBS",
+      "Mode": "Custom"
+    },
+    "CBS": {
+      "Contrast": 73.2103,
+      "Brightness": 24.721,
+      "Signal": "BSE",
+      "Mix": 100,
+      "ContrastDB": 72.8077,
+      "BrightnessDB": 24.721,
+      "Setting": "C+D",
+      "MinimumDwellTime": ""
+    },
+    "Accessories": {
+      "Number": 0
+    },
+    "EBeamDeceleration": {
+      "ModeOn": "Off",
+      "LandingEnergy": 5000,
+      "ImmersionRatio": 1,
+      "StageBias": 0
+    },
+    "PrivateFei": {
+      "BitShift": 0,
+      "DataBarSelected": "DateTime Label MicronBar det HV mag HFW WD PW",
+      "DataBarAvailable": "srot frame dwell WD PW mag HFW x y z tilt rotation pressure filter det DateTime mode driftCorr zoom spot UseCase EasyLift rot curr HV imRatio bias Aperture Label MicronBar",
+      "TimeOfCreation": "20.02.2024 09:46:32",
+      "DatabarHeight": 0
+    },
+    "NanochemixNozzle": {
+      "State": "None"
+    },
+    "NanochemixGas1": {
+      "Name": "",
+      "State": "None",
+      "ActualPressure": 0,
+      "TargetPressure": 0,
+      "ActualTemperature": 0,
+      "TargetTemperature": 0
+    },
+    "NanochemixGas2": {
+      "Name": "",
+      "State": "None",
+      "ActualPressure": 0,
+      "TargetPressure": 0,
+      "ActualTemperature": 0,
+      "TargetTemperature": 0
+    },
+    "NanochemixGas3": {
+      "Name": "",
+      "State": "None",
+      "ActualPressure": 0,
+      "TargetPressure": 0,
+      "ActualTemperature": 0,
+      "TargetTemperature": 0
+    },
+    "NanochemixGas4": {
+      "Name": "",
+      "State": "None",
+      "ActualPressure": 0,
+      "TargetPressure": 0,
+      "ActualTemperature": 0,
+      "TargetTemperature": 0
+    },
+    "NanochemixGas5": {
+      "Name": "",
+      "State": "None",
+      "ActualPressure": 0,
+      "TargetPressure": 0,
+      "ActualTemperature": 0,
+      "TargetTemperature": 0
+    },
+    "NanochemixGas6": {
+      "Name": "",
+      "State": "None",
+      "ActualPressure": 0,
+      "TargetPressure": 0,
+      "ActualTemperature": 0,
+      "TargetTemperature": 0
+    },
+    "MultiGIS": {
+      "Count": 0
+    },
+    "MultiGISUnit1": {
+      "Port": 0,
+      "NozzleState": "Unknown"
+    },
+    "MultiGISGas1": {
+      "GasName": "",
+      "DutyCycle": 0,
+      "GasState": "Unknown"
+    },
+    "MultiGISGas2": {
+      "GasName": "",
+      "DutyCycle": 0,
+      "GasState": "Unknown"
+    },
+    "MultiGISGas3": {
+      "GasName": "",
+      "DutyCycle": 0,
+      "GasState": "Unknown"
+    },
+    "MultiGISGas4": {
+      "GasName": "",
+      "DutyCycle": 0,
+      "GasState": "Unknown"
+    },
+    "MultiGISGas5": {
+      "GasName": "",
+      "DutyCycle": 0,
+      "GasState": "Unknown"
+    },
+    "MultiGISGas6": {
+      "GasName": "",
+      "DutyCycle": 0,
+      "GasState": "Unknown"
+    },
+    "MultiGISUnit2": {
+      "Port": 0,
+      "NozzleState": "Unknown"
+    },
+    "MultiGISUnit3": {
+      "Port": 0,
+      "NozzleState": "Unknown"
+    },
+    "MultiGISUnit4": {
+      "Port": 0,
+      "NozzleState": "Unknown"
+    },
+    "HiResIllumination": {
+      "BrightFieldIsOn": "",
+      "BrightFieldValue": "",
+      "DarkFieldIsOn": "",
+      "DarkFieldValue": ""
+    },
+    "EasyLift": {
+      "Rotation": 3.13153
+    },
+    "HotStageMEMS": {
+      "HeatingCurrent": "",
+      "HeatingVoltage": "",
+      "TargetTemperature": "",
+      "ActualTemperature": "",
+      "HeatingPower": "",
+      "SampleBias": "",
+      "SampleResistance": ""
+    },
+    "HotStage": {
+      "TargetTemperature": "",
+      "ActualTemperature": "",
+      "SampleBias": "",
+      "ShieldBias": ""
+    },
+    "HotStageHVHS": {
+      "TargetTemperature": "",
+      "ActualTemperature": "",
+      "SampleBias": "",
+      "ShieldBias": ""
+    },
+    "ColdStage": {
+      "TargetTemperature": "",
+      "ActualTemperature": "",
+      "Humidity": "",
+      "SampleBias": ""
+    }
+  }
+}

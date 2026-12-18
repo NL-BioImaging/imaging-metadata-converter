@@ -117,10 +117,10 @@ class FitContext:
         """How the mapper placed the value at `source`: 'rule', 'automatic', or None if it resolves neither way.
 
         The mapper strips vendor wrapper levels ("FEI_TITAN.FeiImage") before it resolves a path, and rules see
-        list items unindexed but for a rule naming one item of a value list ("PixelSpacing[0]"), so the path is
-        tried as rules see it, from each of its levels down.
+        list items unindexed but for a rule naming one item of a value list ("PixelSpacing[0]") or one record of a
+        list ("Dimension[0].Scale"), so the path is tried as rules see it, from each of its levels down.
         """
-        for path in (re.sub(r'\[\d+\](?!$)', '', source), unindexed(source)):
+        for path in (source, re.sub(r'\[\d+\](?!$)', '', source), unindexed(source)):
             parts = path.split('.')
             for start in range(len(parts)):
                 level = '.'.join(parts[start:])

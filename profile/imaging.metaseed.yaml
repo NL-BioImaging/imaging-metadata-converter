@@ -1,6 +1,6 @@
 name: imaging
-version: '2.1'
-description: 'Generated from imaging 2.1.0 (https://github.com/NL-BioImaging/imaging-metadata-converter/models/imaging). Microscopy
+version: '2.2'
+description: 'Generated from imaging 2.2.0 (https://github.com/NL-BioImaging/imaging-metadata-converter/models/imaging). Microscopy
   imaging metadata, based on the LiMi (4DN-BINA-OME) model 2.01.1, as its JSON schemas state: converted from reference/LiMi_XMLSchema.xsd
   (schema version 02.00, namespace http://www.NamespaceTest.org/Schemas/NBO/2020-11).'
 root_entity: OME
@@ -26432,6 +26432,11 @@ entities:
     - name: VacuumMode
       type: string
       required: false
+    - name: ChargeCompensation
+      type: entity
+      required: false
+      items: ChargeCompensation
+      owns: true
   ElectronSource:
     description: An electron source of an electron microscope (hardware; how it was set for an image is the image's ElectronBeamSettings).
     fields:
@@ -28223,9 +28228,14 @@ entities:
     - name: SpotSize
       type: float
       required: false
+      description: The spot size as the source states it, on the vendor's own scale (the Phenom's spotSize); a number set,
+        not a measured diameter.
     - name: SpotIndex
       type: integer
       required: false
+      description: The number of the beam-current preset chosen, whose meaning the instrument sets (a Talos's spot index;
+        Thermo Fisher xT's Spot, each step doubling the current from a zero point the column sets, so Spot 7 on an Apreo and
+        Spot 7 on a Helios differ).
     - name: WorkingDistance
       type: entity
       required: false
@@ -28331,6 +28341,11 @@ entities:
       type: string
       required: false
       description: The ion beam's aperture as the source names it, often after the voltage and current it gives (Fibics' "30kV:700pA").
+    - name: IonSpecies
+      type: string
+      required: false
+      description: The ion the beam is made of, as the source names it, such as the gas a plasma FIB ionises (Thermo Fisher
+        xT's "Argon") or a liquid-metal source's gallium.
     - name: AccelerationVoltage
       type: entity
       required: false
@@ -30098,6 +30113,28 @@ entities:
         - Potassium di-deuterium phosphate
         - Potassium titanyl phosphate
         - Other
+  ChargeCompensation:
+    description: Gas let in near the specimen to carry away the charge the beam leaves on a non-conductive one (ZEISS's charge
+      compensation, a focal one blowing nitrogen just above a block face); low vacuum is the Vacuum's VacuumMode.
+    fields:
+    - name: Enabled
+      type: boolean
+      required: false
+      description: Whether charge compensation was on.
+    - name: Type
+      type: string
+      required: false
+      description: The kind of charge compensation, as the source names it (ZEISS's "Stand Alone").
+    - name: Pressure
+      type: entity
+      required: false
+      description: The gas pressure or flow set, with the unit the source states (ZEISS's, in %).
+      items: Quantity
+      owns: true
+    - name: GasInjectionChannel
+      type: string
+      required: false
+      description: The gas injection system channel that delivers the gas, as the source names it.
   ImmersionLiquid:
     description: 'This element refers to the Immersion Liquid that was used with this Objective during the Acquisition of
       this Image. According to ISO 10934-1:2002, an Immersion Liquid is a liquid (commonly immersion oil, water, glycerol
@@ -31616,6 +31653,100 @@ entities:
       tier: required
       items: RawStage
       owns: true
+    - name: SliceDepth
+      type: float
+      required: false
+      description: How deep this plane's slice lies in the specimen, from the first slice of a volume-EM stack, as measured
+        (Fibics Atlas 3D's ZPos); a depth within the specimen, not the stage's PositionZ.
+      tier: required
+    - name: SliceDepthUnit
+      type: string
+      required: false
+      description: The unit of SliceDepth.
+      tier: required
+      constraints:
+        enum:
+        - Ym
+        - Zm
+        - Em
+        - Pm
+        - Tm
+        - Gm
+        - Mm
+        - km
+        - hm
+        - dam
+        - m
+        - dm
+        - cm
+        - mm
+        - µm
+        - nm
+        - pm
+        - fm
+        - am
+        - zm
+        - ym
+        - Å
+        - thou
+        - li
+        - in
+        - ft
+        - yd
+        - mi
+        - ua
+        - ly
+        - pc
+        - pt
+        - Pixel
+        - reference frame
+    - name: NominalSliceDepth
+      type: float
+      required: false
+      description: The depth in the specimen this plane's slice was planned at, from the first slice of a volume-EM stack
+        (Fibics Atlas 3D's NominalZPos); SliceDepth is the depth measured.
+      tier: required
+    - name: NominalSliceDepthUnit
+      type: string
+      required: false
+      description: The unit of NominalSliceDepth.
+      tier: required
+      constraints:
+        enum:
+        - Ym
+        - Zm
+        - Em
+        - Pm
+        - Tm
+        - Gm
+        - Mm
+        - km
+        - hm
+        - dam
+        - m
+        - dm
+        - cm
+        - mm
+        - µm
+        - nm
+        - pm
+        - fm
+        - am
+        - zm
+        - ym
+        - Å
+        - thou
+        - li
+        - in
+        - ft
+        - yd
+        - mi
+        - ua
+        - ly
+        - pc
+        - pt
+        - Pixel
+        - reference frame
   Channel:
     description: Each Image has to have at least one Plane and one Channel. The Channel element stores information about how
       the each Image Channel was acquired. The total number of Channel elements for a given Image must equal to SizeC.

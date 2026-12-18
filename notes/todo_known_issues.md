@@ -201,11 +201,6 @@ with `core.autocrlf` Windows checked six of them out with CRLF, so the committed
 
 ## In progress
 
-Wider search for the open points of the EM ontology gaps (user, 2026-12-17), from the draft list's references,
-their papers and datasets: xT's beam deceleration when off, the ion a FIB uses (an xT IBeam section), a negative
-Beam.Spot, charge compensation, slice depth and thickness, registration accuracy (done, in the TODO), Cikteq's and
-the Phenom's software names. Three research agents; findings go into the TODO, "Gaps in the EM ontologies".
-
 ## Spatial metadata
 
 Shared by every reader (2.1.0, 2026-11-26): readers turn their file into a metadata dict; `spatial_metadata`
@@ -445,23 +440,82 @@ Done in model 2.1.0 (no ontology changed, user):
   alone would not make a field.
 - xT's Scan.Integrate as Integration[Unit=Frame,Method=Sum] (the user: several frames captured, then summed or
   averaged); Scan.Average stays a Property (user): xT writes 0 for no averaging, and Integration.Number is at
-  least 1.
+  least 1. Research (2026-12-18): Integrate 0 and 1 both mean a single frame, and many files write 0 (Scios,
+  Helios G4 PFIB CXe), which Integration.Number (at least 1) would reject: [ ] map only 2 or more, or write 0 as 1.
+  Drift-corrected frame integration is not always in the INI: the xT XML's BinaryResult FilterType and
+  FilterFrameCount (32 where the INI says 0) state it. [Image] Integrate can differ from [Scan] Integrate (Quanta
+  5 against 1).
 - xT's Beam.Spot (Aquilos 7, PFIB -7) as ElectronBeamSettings.SpotSize, as the Phenom's spotSize: xT's spot number,
-  a beam-current preset at the voltage chosen (the current itself is EBeam.BeamCurrent). A negative value is
-  unexplained.
+  a beam-current preset at the voltage chosen (the current itself is EBeam.BeamCurrent). Research (2026-12-18):
+  Spot is an index of current presets, each step doubling the current, from a zero point the column sets: Nicole
+  columns (Apreo, Aquilos, Scios) 7 = 50 pA, 12 = 1.6 nA; Elstar (Helios) 1 = 1.6 nA, -5 = 25 pA, -7 = 6.25 pA. So
+  -7 is a low current on a Helios, not a sign error; it is no size, and not comparable between columns. The
+  physical spot size is the xT XML's SpotSize (tag 34683, in m).
 - xT's System.Software ("14.5.1.432") stays a Property (Instrument.Software), and its numeric part gives
   AcquisitionSoftware.Version by a pattern combination: a rule would send the name Software to two fields (TIFF's
   Software tag goes to .Name), which tests/test_redundancy.py rejects; a combination is no rule.
   AcquisitionSoftware.Name is "xT" wherever System.Software is there (a constant combination: the user's default
   name for software a format implies, only where the source names none).
 
+Done in model 2.2.0 (user, 2026-12-18), on eight more examples (the xT ones of the research, a Zeiss Ultra 55 and a
+Gatan 3View DM4; RosettaSciIO's Zeiss Merlin left out, GPL-3.0) and the user's Zeiss Gemini (a Sigma 300):
+- IonBeamSettings.IonSpecies from xT's IBeam.Source; IBeam.HV, BeamCurrent, Aperture and IScan's line time,
+  integration and interlacing as EBeam's and EScan's. Rules gained target_by (user: [Beam] is the beam its Beam.Beam
+  names, generically): Beam.* and Beam.Spot by Beam.Beam, the xT XML's Optics.*, Optics.AccelerationVoltage, the
+  apertures and Acquisition.BeamType by Acquisition.BeamType. A rule set aside by target_by takes its unit along.
+  The ion aperture stays IonBeamSettings.Aperture (user); test_redundancy has PARALLELS (IonBeamSettings as
+  ElectronBeamSettings' counterpart) and 'source', 'aperture' reviewed.
+- xT's Spot to ElectronBeamSettings.SpotIndex (user), SpotSize and SpotIndex described.
+- Rules gained minimum (user): xT's Integrate 0 stays where xT wrote it.
+- The xT XML's single aperture fills ElectronOpticsSettings.Aperture[0] with the INI's (user), so one aperture is one
+  item; the "[]" rule is set aside for xT (Core.ApplicationSoftware), the Talos keeps its list.
+- Plane.SliceDepth and NominalSliceDepth from Fibics' ZPos and NominalZPos (um); Gatan's SBFSEM.Record.Slice thickness
+  (nm) to Pixels.PhysicalSizeZ.
+- Vacuum.ChargeCompensation from ZEISS's CC keys; ZEISS's vacuum mode and chamber, system and gun vacuum.
+- ZEISS SmartSEM's core values, from its [label, value, unit] lists (index rules; the mapper counts them when it looks
+  for a wrapper): voltage, probe current, working distance, stigmation, beam shift, aperture size and number, image
+  pixel size, field of view, scan rotation, dwell and line time, the four integration counts, the stage as RawStage
+  (its own readout: no axis orientation claimed), detector, brightness, contrast, user name, the date, the version's
+  numeric part and SmartSEM as the default software name. Angles state deg: ZEISS writes the unit as a degree sign.
+- Gatan DM's core values: the pixel size from ImageData.Calibrations.Dimension[0] and [1] (an index rule on a list of
+  records, new), size, voltage, working distance, probe current, aperture size, field of view, dwell (DigiScan's
+  Sample Time, us), rotation, detector, and the date from DataBar's Acquisition Time (OS), a Windows FILETIME (written
+  as a float, now read) rather than its Acquisition Date in the PC's regional format.
+
 Open:
-- [ ] Which ion a FIB uses (gallium, xenon, argon, ...): no source; the TFS PFIB and Aquilos examples are SEM
-      images, without an IBeam section.
-- [ ] A slice's milled depth in a FIB-SEM stack (Fibics ZPos / NominalZPos, um by the file name, not the stage's
-      Z) has no field yet; nor has the slice thickness.
-- [ ] Charge compensation (gas blown at the sample against charging): no example states it; Vacuum.VacuumMode and
-      SampleVacuum cover low-vacuum mode.
+- [x] Which ion a FIB uses (done in 2.2.0, above) (gallium, xenon, argon, ...): the TFS PFIB and Aquilos examples are SEM images,
+      without an IBeam section. Research (2026-12-18): xT's [IBeam] Source names the plasma gas (Source=Argon,
+      ColumnType=Zeus, Helios G4 PFIB, xT 14.5.1.432, in DeMarcoLab/fibsem's fibsem/detection/test_image_2.tif at
+      commit 1c8e8b6); AutoScript's IonBeam.Source.PlasmaGas agrees. No Ga FIB or Hydra header found. In that file
+      [IBeam] ApertureDiameter (9.45e-08 m) equals the XML SpotSize, so it looks like a spot size, not an aperture;
+      [IBeam] uses SI units (HV V, BeamCurrent A, lengths m); [Beam] Spot is empty in an ion image.
+- [x] A slice's depth in a volume-EM stack, and the slice thickness (done in 2.2.0, above). Research (2026-12-17), two
+      sources now state them:
+      - Fibics Atlas 3D, ATLAS3D.Slice (EMPIAR-10819): ZIndex the slice number; NominalZPos the planned depth so
+        far, in um (0.0152 + ZIndex x 0.005, the 5 nm planned thickness); ZPos the measured depth so far, in um
+        (IsZMeasured true; the value in the file names), so each slice's real thickness varies. FIBLineSpacing 0,
+        FIBLineNo 0, EndFIBLineNo -1: line-by-line milling, unused here, meaning unconfirmed. The planned thickness
+        itself is only in the Atlas project file (Atlas3D.a3d-setup, Settings/Imaging/DefaultAcquisition/Interval/
+        Distance/Interval; read by pystack3d's utils_metadata_fibics.py).
+      - Gatan 3View DM4 (EMPIAR-10094, Zeiss SEM): SBFSEM.Record.Slice thickness 50.0 and CutStep 50.0, in nm (no
+        unit in the tag; EMPIAR's "50 nm slices" and the dimension scale agree); Record.Slice number 1000 probably
+        the planned count; Approach.* are the approach cuts. The slice index is only in the file name.
+      - TFS Auto Slice & View (EMPIAR-11419, Helios G4 PFIB): no thickness, index or depth in the TIFF; Stage Z
+        stays the same; the index is only in the file name.
+      - Zeiss SmartSEM CZ_SEM: FIB slicing keys (ap_fib_slice_width, _height, _x, _y in nm, _angle, ap_fib_slice_index),
+        all 0 on a Merlin without FIB; no cut-thickness key for serial block-face.
+      The EMPIAR-10094 DM4 holds a depositor's email address (SBFSEM.E-mail Alert.Send to): remove it before using
+      the file as an example.
+- [x] Charge compensation (gas blown at the sample against charging; done in 2.2.0, above): Vacuum.VacuumMode and
+      SampleVacuum cover low-vacuum mode. Research (2026-12-17): only Zeiss SmartSEM's TIFF header (CZ_SEM) records
+      it, in RosettaSciIO's test file test_tiff_Zeiss_SEM_1k.tif (Merlin, SmartSEM V05.07, CC off): dp_cc_status
+      'CC Status' False, dp_cc_type 'CC Type' 'Stand Alone', ap_cc_pressure 'CC Pressure' 0.0 %,
+      dp_cc_on_gis_channel 'GIS Channel with CC' 'None'; beside them dp_vac_mode 'Vacuum Mode' 'High Vacuum',
+      ap_hp_target 'VP Target' 10 Pa, dp_ep_mode 'EP Gas' 'Air', ap_chamber_pressure 'Chamber' Pa, dp_fixed_aperture
+      'VP Aperture', dp_vp_optibeam. Fibics XML (Microscope.SystemVacuum, StageBias only), Gatan DM4 (chamber
+      pressure in Torr only) and TFS xT ([Vacuum] ChPressure, Gas, UserMode; [System] ESEM) have none. Focal CC
+      blows nitrogen just above the block face (Deerinck et al. 2018, PMC5910240); low vacuum is a separate means.
+      No real file with CC on was found, so CC Type's value for focal mode is not known.
 - [ ] How accurately a light image is registered onto an EM image (CLEM): no example. Research (2026-12-17): REMBI's
       "Image correlation" has three free-text fields (alignment method, fiducials used, transformation matrix,
       "filename if present"); the BioImage Archive stores them as strings (S-BIAD2993 pastes a 3x4 affine,
@@ -472,13 +526,27 @@ Open:
       PlaneTransformationMatrix relates an image to the stage, not one image to another. A class for a
       registration between two images would need: source and target image, transform type, matrix (or a file for
       a non-linear one), method, fiducials, software, and an error with its unit and metric.
-- [ ] xT's EBeamDeceleration.LandingEnergy and StageBias are mapped whatever its ModeOn says (code review): if xT
-      keeps a stale value while ModeOn is Off, the output states a deceleration not used. The one example (Aquilos)
-      has ModeOn Off, LandingEnergy = HV and StageBias 0, so it cannot tell.
-- [ ] xT's Beam section repeats the EBeam values for the active beam (HV, Spot, Stigmator, BeamShift): kept as
-      Properties under ElectronBeamSettings, the EBeam ones mapped. For an ion-beam image Beam would describe the
-      ion beam, so Beam.* -> ElectronBeamSettings (Cikteq's rule) would be wrong there; no such file at hand.
+- [x] xT's EBeamDeceleration.LandingEnergy and StageBias are mapped whatever its ModeOn says (code review): right.
+      Research (2026-12-18), nine headers: when on, LandingEnergy (eV) = HV - StageBias (V), ImmersionRatio =
+      HV / LandingEnergy, [Beam] HV stays the gun voltage (Helios G4 UX, Zenodo 5215574: HV 550, LandingEnergy 350,
+      StageBias 200); when off, every SEM image has StageBias 0 and LandingEnergy = HV, so not stale. The section
+      always describes the electron beam: an ion image (fibsem test_image_2) has ModeOn Off, LandingEnergy 2000
+      while its ion HV is 30000, which ElectronBeamSettings.LandingEnergy states correctly. [Beam] FineStageBias
+      can be non-zero (-500, -1533.33) while off: not the stage bias, leave unmapped.
+- [ ] xT's Beam section repeats the active beam's values (HV, Stigmator, BeamShift): now placed in the beam's own
+      settings by Beam.Beam (2.2.0), still as Properties beside the mapped EBeam/IBeam ones.
 - [ ] Cikteq and the Phenom state a software version but no name, and their programs' names are not known for
-      certain, so they have no default name yet.
+      certain, so they have no default name yet. Research (2026-12-17): CIQTEK gives its SEM software no product
+      name ("the CIQTEK SEM Microscope software"; AutoMap, of the Cikteq example's name, is an optional module);
+      System.Version 2.6 is probably the header's format version. The Phenom's application is most likely Phenom
+      ProSuite (not stated for the Pharos); the example's PPI block (version 2.1.0_release) is the Phenom
+      Programming Interface (PyPhenom), so that image was saved by a script.
+- [ ] Found reviewing the beams across all examples (2026-12-18), older than this work: the Phenom's acceleration
+      voltage is -5 kV (it writes the gun's sign); Cikteq's Beam.RealAbsCurrent is -64.38 with no unit, its
+      Beam.BeamType a code ("1"); empty xT values (EmissionCurrent '') export as an empty object.
+- [ ] Not read: HEU-MatCHMaker's Hitachi and JEOL examples keep their metadata in a .txt beside the image.
+- [ ] ZEISS left unmapped: Cycle Time (units Secs, Mins, no model spelling), Mag (X), Fil I, Beam Current (uA, the
+      gun's?), Serial No. ("Sigma 300-06-05", model and serial in one, as Fibics' Image.Machine). Gatan's chamber
+      pressure is in Torr, and the Vacuum fields have no unit beside them, so it is left unmapped.
 - Not mapped, meaning unclear (criteria 4): xT's Specimen.SpecimenCurrent (one vendor), Fibics Image.Machine
   ("Crossbeam 540-47-62": the model plus what may be a serial), Fibics BeamInfo items ("BeamI 1500.0 pA").

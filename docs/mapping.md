@@ -124,6 +124,30 @@ scan rotation are inverted from 3.2.9:
                     "factor_since": {"System.SoftwareVersion": "3.2.9"}}
 ```
 
+**A target another field chooses** - `target_by` names a field, at a path from
+where the rules are matched, that says what the source describes, and the
+target each of its values chooses instead; `null` leaves the source where it
+is (and sets aside the rule's unit). Thermo Fisher xT's `[Beam]` section is the
+electron beam's or the ion beam's as its `Beam.Beam` says, and its XML's
+optics are the ion beam's where `Acquisition.BeamType` is `Ion`:
+
+```json
+"Beam.*": {"target": "Image.ElectronBeamSettings",
+           "target_by": {"Beam.Beam": {"IBeam": "Image.IonBeamSettings"}}}
+```
+
+Where several fields choose, the last that chooses wins.
+
+**A least number** - `minimum`: a smaller value stays where the source wrote
+it rather than reach a field that cannot take it. xT writes `Scan.Integrate`
+0 as well as 1 for a single frame, while the model counts integrated frames
+from 1:
+
+```json
+"Scan.Integrate": {"target": "Image.BeamScanSettings.Integration[Unit=Frame,Method=Sum].Number",
+                   "minimum": 1}
+```
+
 **An item of a value list** - `[n]` in a source path:
 
 ```json
@@ -133,7 +157,11 @@ scan rotation are inverted from 3.2.9:
 
 DICOM's `PixelSpacing` is one list, the row spacing then the column spacing.
 An item whose target is taken, or that no rule names, stays in a list at the
-list's own path.
+list's own path. ZEISS SmartSEM writes each value as `[label, value, unit]`,
+so `"ap_wd[1]"` is its working distance and `"ap_wd[2]"` that distance's unit.
+An item of a list of records is named the same way, followed by its field:
+DM's calibrations hold one record per dimension, so
+`"ImageData.Calibrations.Dimension[0].Scale"` is the pixel width.
 
 **A subtree** - `Prefix.*` keeps the rest of each path below a new prefix,
 field by field, so a more specific rule for a child still applies:
@@ -249,7 +277,7 @@ The derived value takes its parts' place, as it holds what they did.
 
 | Format | Gives | Example |
 | --- | --- | --- |
-| a `strptime` format, `unix`, `filetime` | an ISO 8601 date and time | TALOS's `1683922216`; Leica LMD's FILETIME |
+| a `strptime` format, `unix`, `filetime` | an ISO 8601 date and time | TALOS's `1683922216`; Leica LMD's FILETIME, and DM's, written as a float |
 | `split` (with `item`) | the n-th number of a spaced string | BigDataViewer's size `"1100 1100 1150"`, item 2: 1150 |
 | `count` | last − first + 1 | time points 0 to 0: 1 |
 | `duration` | a time written as text, in s | Cikteq's `"2min52s"`: 172 s |
@@ -295,8 +323,9 @@ holds a version (`14.5.1.432`) where the TIFF `Software` tag holds a name,
 so a `pattern` takes its numeric part as `AcquisitionSoftware.Version`, and
 the name stays a Property. A software name a format implies but never writes
 is a `constant`: wherever `System.Software` is there, the program is xT
-(Thermo Fisher's SEM and DualBeam software), written only where the source
-names no software itself.
+(Thermo Fisher's SEM and DualBeam software), and wherever ZEISS's
+`sv_version` is, SmartSEM, written only where the source names no software
+itself.
 
 ## Vendor steps
 

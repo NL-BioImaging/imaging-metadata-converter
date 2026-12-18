@@ -248,6 +248,22 @@ Image:
       Field: Image[0].Pixels.Plane[0].RawStage.PositionM
       Source: FibicsXML.Fibics.RawStage.M.value
     - ID: SourceMapping:69
+      Field: Image[0].Pixels.Plane[0].NominalSliceDepth
+      Source: FibicsXML.Fibics.ATLAS3D.Slice.NominalZPos
+    - ID: SourceMapping:70
+      Field: Image[0].Pixels.Plane[0].SliceDepth
+      Source: FibicsXML.Fibics.ATLAS3D.Slice.ZPos
+    - ID: SourceMapping:71
+      Field: Image[0].Pixels.Plane[0].NominalSliceDepthUnit
+      Source: FibicsXML.Fibics.ATLAS3D.Slice.NominalZPos
+      DerivedFrom:
+      - FibicsXML.Fibics.ATLAS3D.Slice.NominalZPos
+    - ID: SourceMapping:72
+      Field: Image[0].Pixels.Plane[0].SliceDepthUnit
+      Source: FibicsXML.Fibics.ATLAS3D.Slice.ZPos
+      DerivedFrom:
+      - FibicsXML.Fibics.ATLAS3D.Slice.ZPos
+    - ID: SourceMapping:73
       Field: Instrument[0].Vacuum.SystemVacuum
       Source: FibicsXML.Fibics.Microscope.SystemVacuum
   Pixels:
@@ -288,6 +304,10 @@ Image:
         Rotation: 48.78552308075
         PositionMUnit: mm
         PositionM: 9.77187154931899
+      NominalSliceDepth: 0.020134396338976
+      SliceDepth: 0.0415243581249126
+      NominalSliceDepthUnit: µm
+      SliceDepthUnit: µm
   CropHint:
     Left: 2403
     Right: 9700
@@ -527,82 +547,74 @@ CustomProperties:
   Value: '-1'
   Source: SourceFile:0
 - ID: Property:46
-  Name: FibicsXML.Fibics.ATLAS3D.Slice.NominalZPos
-  Value: '0.020134396338976'
-  Source: SourceFile:0
-- ID: Property:47
   Name: FibicsXML.Fibics.ATLAS3D.Slice.FIBLineSpacing
   Value: '0'
   Source: SourceFile:0
-- ID: Property:48
-  Name: FibicsXML.Fibics.ATLAS3D.Slice.ZPos
-  Value: '0.0415243581249126'
-  Source: SourceFile:0
-- ID: Property:49
+- ID: Property:47
   Name: FibicsXML.Fibics.ATLAS3D.Slice.FIBDriftX
   Value: '0'
   Source: SourceFile:0
-- ID: Property:50
+- ID: Property:48
   Name: FibicsXML.Fibics.ATLAS3D.Slice.FIBDriftY
   Value: '0.0213899617859366'
   Source: SourceFile:0
-- ID: Property:51
+- ID: Property:49
   Name: FibicsXML.Fibics.ATLAS3D.Slice.FIBDriftConfidence
   Value: '0'
   Source: SourceFile:0
-- ID: Property:52
+- ID: Property:50
   Name: FibicsXML.Fibics.ATLAS3D.Slice.FIBPreemptiveDrift
   Value: '0'
   Source: SourceFile:0
-- ID: Property:53
+- ID: Property:51
   Name: FibicsXML.Fibics.ATLAS3D.Slice.FIBPreemptiveDriftRate
   Value: '0'
   Source: SourceFile:0
-- ID: Property:54
+- ID: Property:52
   Name: FibicsXML.Fibics.ATLAS3D.Slice.SEMCorrectionX
   Value: '-0.00678003253415227'
   Source: SourceFile:0
-- ID: Property:55
+- ID: Property:53
   Name: FibicsXML.Fibics.ATLAS3D.Slice.SEMCorrectionY
   Value: '-0.00425689594513169'
   Source: SourceFile:0
-- ID: Property:56
+- ID: Property:54
   Name: FibicsXML.Fibics.ATLAS3D.Slice.MillingSoftShift
   Value: '-0.0874999854713678'
   Source: SourceFile:0
-- ID: Property:57
+- ID: Property:55
   Name: FibicsXML.Fibics.ATLAS3D.Slice.ScanShiftY
   Value: '50.7499943649765'
   Source: SourceFile:0
-- ID: Property:58
+- ID: Property:56
   Name: FibicsXML.Fibics.ATLAS3D.Slice.CalculatedOffsetX
   Value: '0'
   Source: SourceFile:0
-- ID: Property:59
+- ID: Property:57
   Name: FibicsXML.Fibics.ATLAS3D.Slice.CalculatedOffsetY
   Value: '0'
   Source: SourceFile:0
-- ID: Property:60
+- ID: Property:58
   Name: FibicsXML.Fibics.ATLAS3D.Slice.CalculatedOffsetZ
   Value: '0'
   Source: SourceFile:0
-- ID: Property:61
+- ID: Property:59
   Name: FibicsXML.Fibics.ATLAS3D.Slice.DACAbsX
   Value: '22423'
   Source: SourceFile:0
-- ID: Property:62
+- ID: Property:60
   Name: FibicsXML.Fibics.ATLAS3D.Slice.DACAbsY
   Value: '32338'
   Source: SourceFile:0
-- ID: Property:63
+- ID: Property:61
   Name: FibicsXML.Fibics.ATLAS3D.Slice.IsZMeasured
   Value: 'true'
   Source: SourceFile:0
-- ID: Property:64
+- ID: Property:62
   Name: FibicsXML.Fibics.ATLAS3D.Slice.InterpolatedZ
   Value: '0'
   Source: SourceFile:0
-- ID: Property:65
+- ID: Property:63
   Name: FibicsXML.Fibics.version
   Value: '1.2'
   Source: SourceFile:0

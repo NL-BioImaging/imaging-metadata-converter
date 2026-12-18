@@ -156,8 +156,18 @@ by `tests/test_examples.py` and handy as input while extending the mappings:
 | `TFS TALOSF.json`, `TFS TALOSF 2.json` | Thermo Fisher Talos F |
 | `TFS Aquilos.json` | Thermo Fisher Aquilos cryo-FIB/SEM ([EMPIAR-10847](https://www.ebi.ac.uk/empiar/EMPIAR-10847/)) |
 | `TFS Helios G4 PFIB.json` | Thermo Fisher Helios G4 PFIB, cryo plasma FIB/SEM ([EMPIAR-11414](https://www.ebi.ac.uk/empiar/EMPIAR-11414/)) |
+| `TFS Helios G4 PFIB ion beam.json` | Thermo Fisher Helios G4 PFIB, an argon ion-beam image ([fibsem](https://github.com/DeMarcoLab/fibsem), MIT) |
+| `TFS Helios G4 PFIB CXe.json` | Thermo Fisher Helios G4 PFIB CXe, Auto Slice & View with drift-corrected frame integration ([tomo_mapper](https://github.com/kit-data-manager/tomo_mapper), Apache-2.0) |
+| `TFS Helios G4 UX.json` | Thermo Fisher Helios G4 UX, beam deceleration on ([Zenodo 5215574](https://zenodo.org/records/5215574), CC BY 4.0) |
+| `TFS Helios NanoLab 600i.json` | FEI Helios NanoLab 600i ([Zenodo 20342808](https://zenodo.org/records/20342808), CC BY 4.0) |
+| `TFS Inspect F.json` | FEI Inspect F ([Zenodo 5000611](https://zenodo.org/records/5000611), CC0) |
+| `TFS Apreo.json` | Thermo Fisher Apreo ([HEU-MatCHMaker DataDocumentation](https://github.com/HEU-MatCHMaker/DataDocumentation), MIT) |
+| `TFS Scios 2.json` | Thermo Fisher Scios 2, with multi-GIS sections ([NexusLIMS](https://github.com/datasophos/NexusLIMS) test file, MIT) |
 | `Zeiss Supra55 Fibics ATLAS.json` | Zeiss Supra55 (Fibics ATLAS) |
 | `Zeiss Crossbeam540 Fibics ATLAS3D.json` | Zeiss Crossbeam 540 FIB-SEM (Fibics Atlas 3D; [EMPIAR-10819](https://www.ebi.ac.uk/empiar/EMPIAR-10819/)) |
+| `Zeiss Gemini.json` | Zeiss Sigma 300 with a Gemini column (SmartSEM) |
+| `Zeiss Ultra55.json` | Zeiss Ultra 55 (SmartSEM; [HEU-MatCHMaker DataDocumentation](https://github.com/HEU-MatCHMaker/DataDocumentation), MIT) |
+| `Gatan 3View Zeiss SEM.json` | Gatan 3View serial block-face SEM on a Zeiss SEM, the DM4 tags of one slice ([EMPIAR-10094](https://www.ebi.ac.uk/empiar/EMPIAR-10094/), CC0; the depositor's e-mail address removed) |
 | `ome-tiff.json` | OME-TIFF derived metadata |
 | `dicom.json` | DICOM (dummy patient data) |
 | `lif_metadata.json`, `lif_tilescan_metadata.json` | Leica LIF (LAS X) |
@@ -242,7 +252,7 @@ in the documentation describes them in full.
   (`src/imaging_metadata_converter/models/model_index.json`), what the mapper
   uses of the model; rerun it after a change to the model.
 - `scripts/metaseed_generator.py` - generates the metaseed profile
-  `profile/imaging.metaseed.yaml` (`imaging` 2.1; 1.1 is published on the
+  `profile/imaging.metaseed.yaml` (`imaging` 2.2; 1.1 is published on the
   metaseed Hub) from the model; rerun it after a change to the model.
 - `scripts/dataset_exporter.py` - exports each example as a metaseed dataset
   of the profile into `export/`, with every value the model has no field for

@@ -1,0 +1,855 @@
+Description: "pixel size : \L0.0100µm x 0.0100µm\L"
+ImageData:
+  Calibrations:
+    Brightness:
+      Origin: 0.0
+      Scale: 1.0
+      Units: ''
+    Dimension:
+    - Origin: 0.0
+    - Origin: 0.0
+    DisplayCalibratedUnits: true
+  DataType: 11
+  PixelDepth: 4
+Pixels:
+  PhysicalSizeX: 0.010009325109422207
+  PhysicalSizeXUnit: µm
+  PhysicalSizeY: 0.010009325109422207
+  PhysicalSizeYUnit: µm
+  SizeX: 8192
+  SizeY: 8192
+  PhysicalSizeZ: 50.0
+  PhysicalSizeZUnit: nm
+ImageTags:
+  DataBar:
+    Acquisition Date: 14/12/2016
+    Acquisition Time: '10:44:52'
+    Device Name: DigiScan
+    Exposure Number: 1138772
+  DigiScan:
+    Bitshift: 0
+    Channel: 1
+    Flip: false
+    Flyback: 100.0
+    Horizontal DS Offset: 0.0
+    Horizontal Image Center: 4096.0
+    Horizontal Perpendicular Pixel Step: 0
+    Horizontal Pixel Step: -4
+    Horizontal Spacing: 4.0
+    Image Height: 8192
+    Image Width: 8192
+    Integrate Frames: false
+    Integration Percentage: 80.0
+    Number Summing Frames: 5.0
+    Recorded: true
+    Rotation Offset: 180.0
+    SessionID: 1481628961
+    Signal Index: 1
+    Signals:
+    - Acquired: false
+      Datatype: 4
+      Selected: false
+      Signal ID: 0
+    - Acquired: true
+      Datatype: 4
+      Selected: true
+      Signal ID: 1
+    Slot: 0
+    Sum Frames: false
+    Synchronize Lines: false
+    TimeStamp: 'Wed Dec 14 10:38:05 2016       '
+    Vertical DS Offset: 0.0
+    Vertical Image Center: 4096.0
+    Vertical Perpendicular Pixel Step: -4
+    Vertical Pixel Step: 0
+    Vertical Spacing: 4.0
+    Zoom factor: 1.0
+  Meta Data:
+    Dimension info:
+      '2':
+        Origin: 0.0
+        Scale: 50.0
+        Units: nm
+  Microscope Info:
+    Cs(mm): 0.0
+    Emission Current (µA): 0.0
+    Formatted Indicated Mag: 3.1kx
+    Formatted Voltage: 3kV
+    HT Extrapolated: false
+    Illumination Mode: SEM
+    Imaging Mode: IMAGING
+    Indicated Magnification: 3115.832275390625
+    Magnification Interpolated: false
+    Name: Zeiss SEM COM
+    Operation Mode: SCANNING
+    Probe Current (nA): 0.0
+    Probe Size (nm): 0.0
+    SEM Chamber Pressure (Torr): 7.389201527985279e-07
+    Specimen position (um): 19.5125191300004
+    Spot Size: 1.0
+    STEM Camera Length: 0.0
+    xPos (µm): -47.55959510803223
+    yPos (µm): 324.7921413845485
+  SBFSEM:
+    AFS options:
+      Every x hours: 1.0
+      Every x slices: 25
+      Frequency option: 1
+      Imaging location: 2
+      Zoom ratio: 15.0
+    Alert:
+      Mail From: ''
+      Mail To: ''
+      SMTP password: ''
+      SMTP server: ''
+      SMTP user: ''
+      state: 0
+      stop: 0
+      trigger: 3.0
+    Approach:
+      Cut speed: 100.0
+      Retract speed: 1200.0
+      Slice number: 4
+      Slice thickness: 50.0
+      Use oscillator: true
+    Debug:
+      DigiScan: 0
+      Library: 0
+      Mercury: 0
+      Microtome: 0
+    E-mail Alert:
+      Image binning: 3
+      Update frequency: 100
+    Hardware:
+      BackLash: 1
+      BWC_Microtome: true
+      Clear Motor Controller:
+        Type: PI
+      COM1: 3.0
+      COM2: 4.0
+      COM3: 5.0
+      CutDelay: 1
+      Frodo controller:
+        Bias: -3.0
+        Do Bias: true
+        Last brightness value: 4
+      KeepPortsOpen: 1
+      Knife Controller:
+        Cut Delay: 1
+        Cut delay: 1000
+        Knife last position: 0.0
+        Knife state: 5
+        Max speed: 1200.0
+        Min speed: 50.0
+        Retract Delay: 0
+        Retract delay: 0
+        Type: digiscan
+      Polling delay (ms): 3000.0
+      RetractDelay: 0
+      SpecimenFactor: -0.07100000232458115
+      SpecimenServoOn: 0
+      SpecimenSpeed: 0
+      Stage Axes:
+        X:
+          Calibration Units: µm
+          Home Position (steps): 12.5
+          Last Known Position: 12.049198150634766
+          Name: X
+          Parameter Tags:
+          - Parameter Description: P-term
+            Parameter Index: 1
+            Parameter Value: 230.0
+          - Parameter Description: I-term
+            Parameter Index: 2
+            Parameter Value: 0.0
+          - Parameter Description: D-term
+            Parameter Index: 3
+            Parameter Value: 250.0
+          - Parameter Description: P-term
+            Parameter Index: 1
+            Parameter Value: 230.0
+          Stage Type: M-227.25
+          Units Per Step: 105.5
+        Y:
+          Calibration Units: µm
+          Home Position (steps): 12.5
+          Last Known Position: 15.883251472755713
+          Name: Y
+          Parameter Tags:
+          - Parameter Description: P-term
+            Parameter Index: 1
+            Parameter Value: 230.0
+          - Parameter Description: I-term
+            Parameter Index: 2
+            Parameter Value: 0.0
+          - Parameter Description: D-term
+            Parameter Index: 3
+            Parameter Value: 250.0
+          - Parameter Description: P-term
+            Parameter Index: 1
+            Parameter Value: 230.0
+          Stage Type: M-227.25
+          Units Per Step: 96.0
+        Z:
+          Calibration Units: µm
+          Home Position (steps): 12.5
+          Last Known Position: 12.225175786901403
+          Name: Z
+          Parameter Tags:
+          - Parameter Description: P-term
+            Parameter Index: 1
+            Parameter Value: 230.0
+          - Parameter Description: I-term
+            Parameter Index: 2
+            Parameter Value: 0.0
+          - Parameter Description: D-term
+            Parameter Index: 3
+            Parameter Value: 250.0
+          - Parameter Description: P-term
+            Parameter Index: 1
+            Parameter Value: 230.0
+          Stage Type: M-227.25
+          Units Per Step: -71.0
+      Stage Controllers:
+      - Baud: 9600
+        COM Port: 14
+        Type: PI
+      - Baud: 9600
+        COM Port: 13
+        Type: PI
+      - Baud: 9600
+        COM Port: 18
+        Type: PI
+      StageCtrl: 1
+      StageServoOn: 1
+      StageSpeed: 0
+      StageTimeOut: 20.0
+      StageTimeOutIgnore: 0
+      StageXFactor: 0.08950000256299973
+      StageYFactor: 0.07819999754428864
+    Image locations:
+      Montage:
+        Define area: false
+        Overlap: 10.0
+        X Steps: 3
+        Y Steps: 3
+    Navigation:
+      Motor X rotation (deg): 45.0
+      Motor Y to X angle (deg): 90.0
+      Stage X backlash correction (um): 1.0
+      Stage Y backlash correction (um): 1.0
+    Position list:
+    - 3View X: 187.76144628171565
+      3View Y: 14.574517144097115
+      Position name: (187.8, 14.6)
+    Process:
+      Drift:
+        corrLimit: 0.5
+    Record:
+      ApproachCutStep: 200.0
+      ApproachNrOfCuts: 20.0
+      Base file name: D:\Chris\CitSci HeLas\After DN Zeiss\Run 2\Prefix
+      Cut alert action: true
+      Cut alert max retry: 3
+      Cut alert threshold: 0.4000000059604645
+      Cut speed: 100.0
+      CutStep: 50.0
+      Default display size: 256
+      Do auto focus/stig: false
+      Do cut alert: false
+      Do HV shut off: false
+      Do progress update: false
+      Do trace bias: false
+      HV shut off: false
+      KnifePosEnd: 1200.0
+      KnifePosStart: 0
+      KnifeSpeedCut: 600.0
+      KnifeSpeedCutApproach: 1200.0
+      KnifeSpeedRetract: 1200.0
+      KnifeSpeedRetractApproach: 1200.0
+      Max monitor stack size (MB): 1024
+      MaxStackSize: 20.0
+      NrOfCuts: 20.0
+      OffsetCorrection: 0
+      OscillatorOn: 0
+      PostBlankDelay: 0.25
+      PostBlankDelay(ms): 2000
+      PostUnBlankDelay(ms): 600
+      path: C:\Program Files\Gatan\
+      Recording mode: 1
+      Retract speed: 1200.0
+      Save as type: 1
+      Send e-mail alert: false
+      Slice number: 1000
+      showDrift: 0
+      signalIndex: 1
+      stackName: SBFSEM
+      traceBias: true
+      Use oscillator: true
+  Session Info:
+    Items:
+    - Data Type: 20
+      Label: Specimen
+      Precision: 0
+      Tag path: Session Info:Specimen
+      Units: ''
+      Value: ''
+    - Data Type: 20
+      Label: Operator
+      Precision: 0
+      Tag path: Session Info:Operator
+      Units: ''
+      Value: ''
+    - Data Type: 20
+      Label: Microscope
+      Precision: 0
+      Tag path: Session Info:Microscope
+      Units: ''
+      Value: ''
+    - Data Type: 20
+      Label: WD (mm)
+      Precision: 0
+      Tag path: Session Info:WD (mm)
+      Units: ''
+      Value: '4937.92'
+    - Data Type: 20
+      Label: Spot Size
+      Precision: 0
+      Tag path: Session Info:Spot Size
+      Units: ''
+      Value: '1.0'
+    - Data Type: 20
+      Label: xPos (µm)
+      Precision: 0
+      Tag path: Session Info:xPos (µm)
+      Units: ''
+      Value: '206.384'
+    - Data Type: 20
+      Label: yPos (µm)
+      Precision: 0
+      Tag path: Session Info:yPos (µm)
+      Units: ''
+      Value: '6.99022'
+    - Data Type: 20
+      Label: Pressure (Torr)
+      Precision: 0
+      Tag path: Session Info:Pressure (Torr)
+      Units: ''
+      Value: '3.68528e-10'
+    - Data Type: 20
+      Label: Detector
+      Precision: 0
+      Tag path: Session Info:Detector
+      Units: ''
+      Value: 3VBSED
+    Microscope: ''
+    Operator: ''
+    Pressure (Torr): '3.68528e-10'
+    Specimen: ''
+    Spot Size: '1.0'
+    WD (mm): '4937.92'
+    xPos (µm): '206.384'
+    yPos (µm): '6.99022'
+  STEM Detector:
+    Bright: 4.0
+    Contrast: 10.0
+Image:
+  BeamScanSettings:
+    Rotation: 0.0
+    FieldOfView:
+      X:
+        Value: 81.99639222377289
+        Unit: um
+    RotationUnit: deg
+  ElectronOpticsSettings:
+    Aperture:
+    - Diameter:
+        Value: 19.999999494757503
+        Unit: um
+  ElectronBeamSettings:
+    Current:
+      Value: 200.00000233721948
+      Unit: nA
+    AccelerationVoltage:
+      Value: 3000.0
+      Unit: V
+    WorkingDistance:
+      Value: 4.560963716357946
+      Unit: mm
+  AcquisitionDate: '2016-12-14T10:44:52.382254'
+Plane:
+  PixelDwellTime: 6.0
+  PixelDwellTimeUnit: µs
+GenericDetector:
+  Name: 3VBSED
+Name: 3VBSED_roi_00_slice_0000
+UniqueID:
+- 94314004
+- 798893701
+- 1562718667
+- 1676822032
+SourceMap:
+  Description: Description
+  ImageData.Calibrations.Brightness.Origin: ImageData.Calibrations.Brightness.Origin
+  ImageData.Calibrations.Brightness.Scale: ImageData.Calibrations.Brightness.Scale
+  ImageData.Calibrations.Brightness.Units: ImageData.Calibrations.Brightness.Units
+  Pixels.PhysicalSizeX: ImageData.Calibrations.Dimension[0].Scale
+  Pixels.PhysicalSizeXUnit: ImageData.Calibrations.Dimension[0].Units
+  Pixels.PhysicalSizeY: ImageData.Calibrations.Dimension[1].Scale
+  Pixels.PhysicalSizeYUnit: ImageData.Calibrations.Dimension[1].Units
+  ImageData.Calibrations.Dimension[0].Origin: ImageData.Calibrations.Dimension[0].Origin
+  ImageData.Calibrations.Dimension[1].Origin: ImageData.Calibrations.Dimension[1].Origin
+  ImageData.Calibrations.DisplayCalibratedUnits: ImageData.Calibrations.DisplayCalibratedUnits
+  ImageData.DataType: ImageData.DataType
+  Pixels.SizeX: ImageData.Dimensions[0]
+  Pixels.SizeY: ImageData.Dimensions[1]
+  ImageData.PixelDepth: ImageData.PixelDepth
+  ImageTags.DataBar.Acquisition Date: ImageTags.DataBar.Acquisition Date
+  ImageTags.DataBar.Acquisition Time: ImageTags.DataBar.Acquisition Time
+  ImageTags.DataBar.Device Name: ImageTags.DataBar.Device Name
+  ImageTags.DataBar.Exposure Number: ImageTags.DataBar.Exposure Number
+  ImageTags.DigiScan.Bitshift: ImageTags.DigiScan.Bitshift
+  ImageTags.DigiScan.Channel: ImageTags.DigiScan.Channel
+  ImageTags.DigiScan.Flip: ImageTags.DigiScan.Flip
+  ImageTags.DigiScan.Flyback: ImageTags.DigiScan.Flyback
+  ImageTags.DigiScan.Horizontal DS Offset: ImageTags.DigiScan.Horizontal DS Offset
+  ImageTags.DigiScan.Horizontal Image Center: ImageTags.DigiScan.Horizontal Image
+    Center
+  ImageTags.DigiScan.Horizontal Perpendicular Pixel Step: ImageTags.DigiScan.Horizontal
+    Perpendicular Pixel Step
+  ImageTags.DigiScan.Horizontal Pixel Step: ImageTags.DigiScan.Horizontal Pixel Step
+  ImageTags.DigiScan.Horizontal Spacing: ImageTags.DigiScan.Horizontal Spacing
+  ImageTags.DigiScan.Image Height: ImageTags.DigiScan.Image Height
+  ImageTags.DigiScan.Image Width: ImageTags.DigiScan.Image Width
+  ImageTags.DigiScan.Integrate Frames: ImageTags.DigiScan.Integrate Frames
+  ImageTags.DigiScan.Integration Percentage: ImageTags.DigiScan.Integration Percentage
+  ImageTags.DigiScan.Number Summing Frames: ImageTags.DigiScan.Number Summing Frames
+  ImageTags.DigiScan.Recorded: ImageTags.DigiScan.Recorded
+  Image.BeamScanSettings.Rotation: ImageTags.DigiScan.Rotation
+  ImageTags.DigiScan.Rotation Offset: ImageTags.DigiScan.Rotation Offset
+  Plane.PixelDwellTime: ImageTags.DigiScan.Sample Time
+  ImageTags.DigiScan.SessionID: ImageTags.DigiScan.SessionID
+  ImageTags.DigiScan.Signal Index: ImageTags.DigiScan.Signal Index
+  ImageTags.DigiScan.Signals[0].Acquired: ImageTags.DigiScan.Signals[0].Acquired
+  ImageTags.DigiScan.Signals[0].Datatype: ImageTags.DigiScan.Signals[0].Datatype
+  ImageTags.DigiScan.Signals[0].Selected: ImageTags.DigiScan.Signals[0].Selected
+  ImageTags.DigiScan.Signals[0].Signal ID: ImageTags.DigiScan.Signals[0].Signal ID
+  ImageTags.DigiScan.Signals[1].Acquired: ImageTags.DigiScan.Signals[1].Acquired
+  ImageTags.DigiScan.Signals[1].Datatype: ImageTags.DigiScan.Signals[1].Datatype
+  ImageTags.DigiScan.Signals[1].Selected: ImageTags.DigiScan.Signals[1].Selected
+  ImageTags.DigiScan.Signals[1].Signal ID: ImageTags.DigiScan.Signals[1].Signal ID
+  ImageTags.DigiScan.Slot: ImageTags.DigiScan.Slot
+  ImageTags.DigiScan.Sum Frames: ImageTags.DigiScan.Sum Frames
+  ImageTags.DigiScan.Synchronize Lines: ImageTags.DigiScan.Synchronize Lines
+  ImageTags.DigiScan.TimeStamp: ImageTags.DigiScan.TimeStamp
+  ImageTags.DigiScan.Vertical DS Offset: ImageTags.DigiScan.Vertical DS Offset
+  ImageTags.DigiScan.Vertical Image Center: ImageTags.DigiScan.Vertical Image Center
+  ImageTags.DigiScan.Vertical Perpendicular Pixel Step: ImageTags.DigiScan.Vertical
+    Perpendicular Pixel Step
+  ImageTags.DigiScan.Vertical Pixel Step: ImageTags.DigiScan.Vertical Pixel Step
+  ImageTags.DigiScan.Vertical Spacing: ImageTags.DigiScan.Vertical Spacing
+  ImageTags.DigiScan.Zoom factor: ImageTags.DigiScan.Zoom factor
+  ImageTags.Meta Data.Dimension info.2.Origin: ImageTags.Meta Data.Dimension info.2.Origin
+  ImageTags.Meta Data.Dimension info.2.Scale: ImageTags.Meta Data.Dimension info.2.Scale
+  ImageTags.Meta Data.Dimension info.2.Units: ImageTags.Meta Data.Dimension info.2.Units
+  ImageTags.Microscope Info.Cs(mm): ImageTags.Microscope Info.Cs(mm)
+  ImageTags.Microscope Info.Emission Current (µA): ImageTags.Microscope Info.Emission
+    Current (µA)
+  Image.BeamScanSettings.FieldOfView.X.Value: ImageTags.Microscope Info.Field of View
+    (µm)
+  ImageTags.Microscope Info.Formatted Indicated Mag: ImageTags.Microscope Info.Formatted
+    Indicated Mag
+  ImageTags.Microscope Info.Formatted Voltage: ImageTags.Microscope Info.Formatted
+    Voltage
+  ImageTags.Microscope Info.HT Extrapolated: ImageTags.Microscope Info.HT Extrapolated
+  ImageTags.Microscope Info.Illumination Mode: ImageTags.Microscope Info.Illumination
+    Mode
+  ImageTags.Microscope Info.Imaging Mode: ImageTags.Microscope Info.Imaging Mode
+  ImageTags.Microscope Info.Indicated Magnification: ImageTags.Microscope Info.Indicated
+    Magnification
+  ImageTags.Microscope Info.Magnification Interpolated: ImageTags.Microscope Info.Magnification
+    Interpolated
+  ImageTags.Microscope Info.Name: ImageTags.Microscope Info.Name
+  ImageTags.Microscope Info.Operation Mode: ImageTags.Microscope Info.Operation Mode
+  ImageTags.Microscope Info.Probe Current (nA): ImageTags.Microscope Info.Probe Current
+    (nA)
+  ImageTags.Microscope Info.Probe Size (nm): ImageTags.Microscope Info.Probe Size
+    (nm)
+  Image.ElectronOpticsSettings.Aperture[0].Diameter.Value: ImageTags.Microscope Info.SEM
+    Aperture Size (um)
+  ImageTags.Microscope Info.SEM Chamber Pressure (Torr): ImageTags.Microscope Info.SEM
+    Chamber Pressure (Torr)
+  Image.ElectronBeamSettings.Current.Value: ImageTags.Microscope Info.SEM Probe Current
+    (nA)
+  ImageTags.Microscope Info.Specimen position (um): ImageTags.Microscope Info.Specimen
+    position (um)
+  ImageTags.Microscope Info.Spot Size: ImageTags.Microscope Info.Spot Size
+  ImageTags.Microscope Info.STEM Camera Length: ImageTags.Microscope Info.STEM Camera
+    Length
+  Image.ElectronBeamSettings.AccelerationVoltage.Value: ImageTags.Microscope Info.Voltage
+  Image.ElectronBeamSettings.WorkingDistance.Value: ImageTags.Microscope Info.WD (mm)
+  ImageTags.Microscope Info.xPos (µm): ImageTags.Microscope Info.xPos (µm)
+  ImageTags.Microscope Info.yPos (µm): ImageTags.Microscope Info.yPos (µm)
+  ImageTags.SBFSEM.AFS options.Every x hours: ImageTags.SBFSEM.AFS options.Every x
+    hours
+  ImageTags.SBFSEM.AFS options.Every x slices: ImageTags.SBFSEM.AFS options.Every
+    x slices
+  ImageTags.SBFSEM.AFS options.Frequency option: ImageTags.SBFSEM.AFS options.Frequency
+    option
+  ImageTags.SBFSEM.AFS options.Imaging location: ImageTags.SBFSEM.AFS options.Imaging
+    location
+  ImageTags.SBFSEM.AFS options.Zoom ratio: ImageTags.SBFSEM.AFS options.Zoom ratio
+  ImageTags.SBFSEM.Alert.Mail From: ImageTags.SBFSEM.Alert.Mail From
+  ImageTags.SBFSEM.Alert.Mail To: ImageTags.SBFSEM.Alert.Mail To
+  ImageTags.SBFSEM.Alert.SMTP password: ImageTags.SBFSEM.Alert.SMTP password
+  ImageTags.SBFSEM.Alert.SMTP server: ImageTags.SBFSEM.Alert.SMTP server
+  ImageTags.SBFSEM.Alert.SMTP user: ImageTags.SBFSEM.Alert.SMTP user
+  ImageTags.SBFSEM.Alert.state: ImageTags.SBFSEM.Alert.state
+  ImageTags.SBFSEM.Alert.stop: ImageTags.SBFSEM.Alert.stop
+  ImageTags.SBFSEM.Alert.trigger: ImageTags.SBFSEM.Alert.trigger
+  ImageTags.SBFSEM.Approach.Cut speed: ImageTags.SBFSEM.Approach.Cut speed
+  ImageTags.SBFSEM.Approach.Retract speed: ImageTags.SBFSEM.Approach.Retract speed
+  ImageTags.SBFSEM.Approach.Slice number: ImageTags.SBFSEM.Approach.Slice number
+  ImageTags.SBFSEM.Approach.Slice thickness: ImageTags.SBFSEM.Approach.Slice thickness
+  ImageTags.SBFSEM.Approach.Use oscillator: ImageTags.SBFSEM.Approach.Use oscillator
+  ImageTags.SBFSEM.Debug.DigiScan: ImageTags.SBFSEM.Debug.DigiScan
+  ImageTags.SBFSEM.Debug.Library: ImageTags.SBFSEM.Debug.Library
+  ImageTags.SBFSEM.Debug.Mercury: ImageTags.SBFSEM.Debug.Mercury
+  ImageTags.SBFSEM.Debug.Microtome: ImageTags.SBFSEM.Debug.Microtome
+  ImageTags.SBFSEM.E-mail Alert.Image binning: ImageTags.SBFSEM.E-mail Alert.Image
+    binning
+  ImageTags.SBFSEM.E-mail Alert.Update frequency: ImageTags.SBFSEM.E-mail Alert.Update
+    frequency
+  ImageTags.SBFSEM.Hardware.BackLash: ImageTags.SBFSEM.Hardware.BackLash
+  ImageTags.SBFSEM.Hardware.BWC_Microtome: ImageTags.SBFSEM.Hardware.BWC_Microtome
+  ImageTags.SBFSEM.Hardware.Clear Motor Controller.Type: ImageTags.SBFSEM.Hardware.Clear
+    Motor Controller.Type
+  ImageTags.SBFSEM.Hardware.COM1: ImageTags.SBFSEM.Hardware.COM1
+  ImageTags.SBFSEM.Hardware.COM2: ImageTags.SBFSEM.Hardware.COM2
+  ImageTags.SBFSEM.Hardware.COM3: ImageTags.SBFSEM.Hardware.COM3
+  ImageTags.SBFSEM.Hardware.CutDelay: ImageTags.SBFSEM.Hardware.CutDelay
+  ImageTags.SBFSEM.Hardware.Frodo controller.Bias: ImageTags.SBFSEM.Hardware.Frodo
+    controller.Bias
+  ImageTags.SBFSEM.Hardware.Frodo controller.Do Bias: ImageTags.SBFSEM.Hardware.Frodo
+    controller.Do Bias
+  ImageTags.SBFSEM.Hardware.Frodo controller.Last brightness value: ImageTags.SBFSEM.Hardware.Frodo
+    controller.Last brightness value
+  ImageTags.SBFSEM.Hardware.KeepPortsOpen: ImageTags.SBFSEM.Hardware.KeepPortsOpen
+  ImageTags.SBFSEM.Hardware.Knife Controller.Cut Delay: ImageTags.SBFSEM.Hardware.Knife
+    Controller.Cut Delay
+  ImageTags.SBFSEM.Hardware.Knife Controller.Cut delay: ImageTags.SBFSEM.Hardware.Knife
+    Controller.Cut delay
+  ImageTags.SBFSEM.Hardware.Knife Controller.Knife last position: ImageTags.SBFSEM.Hardware.Knife
+    Controller.Knife last position
+  ImageTags.SBFSEM.Hardware.Knife Controller.Knife state: ImageTags.SBFSEM.Hardware.Knife
+    Controller.Knife state
+  ImageTags.SBFSEM.Hardware.Knife Controller.Max speed: ImageTags.SBFSEM.Hardware.Knife
+    Controller.Max speed
+  ImageTags.SBFSEM.Hardware.Knife Controller.Min speed: ImageTags.SBFSEM.Hardware.Knife
+    Controller.Min speed
+  ImageTags.SBFSEM.Hardware.Knife Controller.Retract Delay: ImageTags.SBFSEM.Hardware.Knife
+    Controller.Retract Delay
+  ImageTags.SBFSEM.Hardware.Knife Controller.Retract delay: ImageTags.SBFSEM.Hardware.Knife
+    Controller.Retract delay
+  ImageTags.SBFSEM.Hardware.Knife Controller.Type: ImageTags.SBFSEM.Hardware.Knife
+    Controller.Type
+  ImageTags.SBFSEM.Hardware.Polling delay (ms): ImageTags.SBFSEM.Hardware.Polling
+    delay (ms)
+  ImageTags.SBFSEM.Hardware.RetractDelay: ImageTags.SBFSEM.Hardware.RetractDelay
+  ImageTags.SBFSEM.Hardware.SpecimenFactor: ImageTags.SBFSEM.Hardware.SpecimenFactor
+  ImageTags.SBFSEM.Hardware.SpecimenServoOn: ImageTags.SBFSEM.Hardware.SpecimenServoOn
+  ImageTags.SBFSEM.Hardware.SpecimenSpeed: ImageTags.SBFSEM.Hardware.SpecimenSpeed
+  ImageTags.SBFSEM.Hardware.Stage Axes.X.Calibration Units: ImageTags.SBFSEM.Hardware.Stage
+    Axes.X.Calibration Units
+  ImageTags.SBFSEM.Hardware.Stage Axes.X.Home Position (steps): ImageTags.SBFSEM.Hardware.Stage
+    Axes.X.Home Position (steps)
+  ImageTags.SBFSEM.Hardware.Stage Axes.X.Last Known Position: ImageTags.SBFSEM.Hardware.Stage
+    Axes.X.Last Known Position
+  ImageTags.SBFSEM.Hardware.Stage Axes.X.Name: ImageTags.SBFSEM.Hardware.Stage Axes.X.Name
+  ImageTags.SBFSEM.Hardware.Stage Axes.X.Parameter Tags[0].Parameter Description: ImageTags.SBFSEM.Hardware.Stage
+    Axes.X.Parameter Tags[0].Parameter Description
+  ImageTags.SBFSEM.Hardware.Stage Axes.X.Parameter Tags[0].Parameter Index: ImageTags.SBFSEM.Hardware.Stage
+    Axes.X.Parameter Tags[0].Parameter Index
+  ImageTags.SBFSEM.Hardware.Stage Axes.X.Parameter Tags[0].Parameter Value: ImageTags.SBFSEM.Hardware.Stage
+    Axes.X.Parameter Tags[0].Parameter Value
+  ImageTags.SBFSEM.Hardware.Stage Axes.X.Parameter Tags[1].Parameter Description: ImageTags.SBFSEM.Hardware.Stage
+    Axes.X.Parameter Tags[1].Parameter Description
+  ImageTags.SBFSEM.Hardware.Stage Axes.X.Parameter Tags[1].Parameter Index: ImageTags.SBFSEM.Hardware.Stage
+    Axes.X.Parameter Tags[1].Parameter Index
+  ImageTags.SBFSEM.Hardware.Stage Axes.X.Parameter Tags[1].Parameter Value: ImageTags.SBFSEM.Hardware.Stage
+    Axes.X.Parameter Tags[1].Parameter Value
+  ImageTags.SBFSEM.Hardware.Stage Axes.X.Parameter Tags[2].Parameter Description: ImageTags.SBFSEM.Hardware.Stage
+    Axes.X.Parameter Tags[2].Parameter Description
+  ImageTags.SBFSEM.Hardware.Stage Axes.X.Parameter Tags[2].Parameter Index: ImageTags.SBFSEM.Hardware.Stage
+    Axes.X.Parameter Tags[2].Parameter Index
+  ImageTags.SBFSEM.Hardware.Stage Axes.X.Parameter Tags[2].Parameter Value: ImageTags.SBFSEM.Hardware.Stage
+    Axes.X.Parameter Tags[2].Parameter Value
+  ImageTags.SBFSEM.Hardware.Stage Axes.X.Parameter Tags[3].Parameter Description: ImageTags.SBFSEM.Hardware.Stage
+    Axes.X.Parameter Tags[3].Parameter Description
+  ImageTags.SBFSEM.Hardware.Stage Axes.X.Parameter Tags[3].Parameter Index: ImageTags.SBFSEM.Hardware.Stage
+    Axes.X.Parameter Tags[3].Parameter Index
+  ImageTags.SBFSEM.Hardware.Stage Axes.X.Parameter Tags[3].Parameter Value: ImageTags.SBFSEM.Hardware.Stage
+    Axes.X.Parameter Tags[3].Parameter Value
+  ImageTags.SBFSEM.Hardware.Stage Axes.X.Stage Type: ImageTags.SBFSEM.Hardware.Stage
+    Axes.X.Stage Type
+  ImageTags.SBFSEM.Hardware.Stage Axes.X.Units Per Step: ImageTags.SBFSEM.Hardware.Stage
+    Axes.X.Units Per Step
+  ImageTags.SBFSEM.Hardware.Stage Axes.Y.Calibration Units: ImageTags.SBFSEM.Hardware.Stage
+    Axes.Y.Calibration Units
+  ImageTags.SBFSEM.Hardware.Stage Axes.Y.Home Position (steps): ImageTags.SBFSEM.Hardware.Stage
+    Axes.Y.Home Position (steps)
+  ImageTags.SBFSEM.Hardware.Stage Axes.Y.Last Known Position: ImageTags.SBFSEM.Hardware.Stage
+    Axes.Y.Last Known Position
+  ImageTags.SBFSEM.Hardware.Stage Axes.Y.Name: ImageTags.SBFSEM.Hardware.Stage Axes.Y.Name
+  ImageTags.SBFSEM.Hardware.Stage Axes.Y.Parameter Tags[0].Parameter Description: ImageTags.SBFSEM.Hardware.Stage
+    Axes.Y.Parameter Tags[0].Parameter Description
+  ImageTags.SBFSEM.Hardware.Stage Axes.Y.Parameter Tags[0].Parameter Index: ImageTags.SBFSEM.Hardware.Stage
+    Axes.Y.Parameter Tags[0].Parameter Index
+  ImageTags.SBFSEM.Hardware.Stage Axes.Y.Parameter Tags[0].Parameter Value: ImageTags.SBFSEM.Hardware.Stage
+    Axes.Y.Parameter Tags[0].Parameter Value
+  ImageTags.SBFSEM.Hardware.Stage Axes.Y.Parameter Tags[1].Parameter Description: ImageTags.SBFSEM.Hardware.Stage
+    Axes.Y.Parameter Tags[1].Parameter Description
+  ImageTags.SBFSEM.Hardware.Stage Axes.Y.Parameter Tags[1].Parameter Index: ImageTags.SBFSEM.Hardware.Stage
+    Axes.Y.Parameter Tags[1].Parameter Index
+  ImageTags.SBFSEM.Hardware.Stage Axes.Y.Parameter Tags[1].Parameter Value: ImageTags.SBFSEM.Hardware.Stage
+    Axes.Y.Parameter Tags[1].Parameter Value
+  ImageTags.SBFSEM.Hardware.Stage Axes.Y.Parameter Tags[2].Parameter Description: ImageTags.SBFSEM.Hardware.Stage
+    Axes.Y.Parameter Tags[2].Parameter Description
+  ImageTags.SBFSEM.Hardware.Stage Axes.Y.Parameter Tags[2].Parameter Index: ImageTags.SBFSEM.Hardware.Stage
+    Axes.Y.Parameter Tags[2].Parameter Index
+  ImageTags.SBFSEM.Hardware.Stage Axes.Y.Parameter Tags[2].Parameter Value: ImageTags.SBFSEM.Hardware.Stage
+    Axes.Y.Parameter Tags[2].Parameter Value
+  ImageTags.SBFSEM.Hardware.Stage Axes.Y.Parameter Tags[3].Parameter Description: ImageTags.SBFSEM.Hardware.Stage
+    Axes.Y.Parameter Tags[3].Parameter Description
+  ImageTags.SBFSEM.Hardware.Stage Axes.Y.Parameter Tags[3].Parameter Index: ImageTags.SBFSEM.Hardware.Stage
+    Axes.Y.Parameter Tags[3].Parameter Index
+  ImageTags.SBFSEM.Hardware.Stage Axes.Y.Parameter Tags[3].Parameter Value: ImageTags.SBFSEM.Hardware.Stage
+    Axes.Y.Parameter Tags[3].Parameter Value
+  ImageTags.SBFSEM.Hardware.Stage Axes.Y.Stage Type: ImageTags.SBFSEM.Hardware.Stage
+    Axes.Y.Stage Type
+  ImageTags.SBFSEM.Hardware.Stage Axes.Y.Units Per Step: ImageTags.SBFSEM.Hardware.Stage
+    Axes.Y.Units Per Step
+  ImageTags.SBFSEM.Hardware.Stage Axes.Z.Calibration Units: ImageTags.SBFSEM.Hardware.Stage
+    Axes.Z.Calibration Units
+  ImageTags.SBFSEM.Hardware.Stage Axes.Z.Home Position (steps): ImageTags.SBFSEM.Hardware.Stage
+    Axes.Z.Home Position (steps)
+  ImageTags.SBFSEM.Hardware.Stage Axes.Z.Last Known Position: ImageTags.SBFSEM.Hardware.Stage
+    Axes.Z.Last Known Position
+  ImageTags.SBFSEM.Hardware.Stage Axes.Z.Name: ImageTags.SBFSEM.Hardware.Stage Axes.Z.Name
+  ImageTags.SBFSEM.Hardware.Stage Axes.Z.Parameter Tags[0].Parameter Description: ImageTags.SBFSEM.Hardware.Stage
+    Axes.Z.Parameter Tags[0].Parameter Description
+  ImageTags.SBFSEM.Hardware.Stage Axes.Z.Parameter Tags[0].Parameter Index: ImageTags.SBFSEM.Hardware.Stage
+    Axes.Z.Parameter Tags[0].Parameter Index
+  ImageTags.SBFSEM.Hardware.Stage Axes.Z.Parameter Tags[0].Parameter Value: ImageTags.SBFSEM.Hardware.Stage
+    Axes.Z.Parameter Tags[0].Parameter Value
+  ImageTags.SBFSEM.Hardware.Stage Axes.Z.Parameter Tags[1].Parameter Description: ImageTags.SBFSEM.Hardware.Stage
+    Axes.Z.Parameter Tags[1].Parameter Description
+  ImageTags.SBFSEM.Hardware.Stage Axes.Z.Parameter Tags[1].Parameter Index: ImageTags.SBFSEM.Hardware.Stage
+    Axes.Z.Parameter Tags[1].Parameter Index
+  ImageTags.SBFSEM.Hardware.Stage Axes.Z.Parameter Tags[1].Parameter Value: ImageTags.SBFSEM.Hardware.Stage
+    Axes.Z.Parameter Tags[1].Parameter Value
+  ImageTags.SBFSEM.Hardware.Stage Axes.Z.Parameter Tags[2].Parameter Description: ImageTags.SBFSEM.Hardware.Stage
+    Axes.Z.Parameter Tags[2].Parameter Description
+  ImageTags.SBFSEM.Hardware.Stage Axes.Z.Parameter Tags[2].Parameter Index: ImageTags.SBFSEM.Hardware.Stage
+    Axes.Z.Parameter Tags[2].Parameter Index
+  ImageTags.SBFSEM.Hardware.Stage Axes.Z.Parameter Tags[2].Parameter Value: ImageTags.SBFSEM.Hardware.Stage
+    Axes.Z.Parameter Tags[2].Parameter Value
+  ImageTags.SBFSEM.Hardware.Stage Axes.Z.Parameter Tags[3].Parameter Description: ImageTags.SBFSEM.Hardware.Stage
+    Axes.Z.Parameter Tags[3].Parameter Description
+  ImageTags.SBFSEM.Hardware.Stage Axes.Z.Parameter Tags[3].Parameter Index: ImageTags.SBFSEM.Hardware.Stage
+    Axes.Z.Parameter Tags[3].Parameter Index
+  ImageTags.SBFSEM.Hardware.Stage Axes.Z.Parameter Tags[3].Parameter Value: ImageTags.SBFSEM.Hardware.Stage
+    Axes.Z.Parameter Tags[3].Parameter Value
+  ImageTags.SBFSEM.Hardware.Stage Axes.Z.Stage Type: ImageTags.SBFSEM.Hardware.Stage
+    Axes.Z.Stage Type
+  ImageTags.SBFSEM.Hardware.Stage Axes.Z.Units Per Step: ImageTags.SBFSEM.Hardware.Stage
+    Axes.Z.Units Per Step
+  ImageTags.SBFSEM.Hardware.Stage Controllers[0].Baud: ImageTags.SBFSEM.Hardware.Stage
+    Controllers[0].Baud
+  ImageTags.SBFSEM.Hardware.Stage Controllers[0].COM Port: ImageTags.SBFSEM.Hardware.Stage
+    Controllers[0].COM Port
+  ImageTags.SBFSEM.Hardware.Stage Controllers[0].Type: ImageTags.SBFSEM.Hardware.Stage
+    Controllers[0].Type
+  ImageTags.SBFSEM.Hardware.Stage Controllers[1].Baud: ImageTags.SBFSEM.Hardware.Stage
+    Controllers[1].Baud
+  ImageTags.SBFSEM.Hardware.Stage Controllers[1].COM Port: ImageTags.SBFSEM.Hardware.Stage
+    Controllers[1].COM Port
+  ImageTags.SBFSEM.Hardware.Stage Controllers[1].Type: ImageTags.SBFSEM.Hardware.Stage
+    Controllers[1].Type
+  ImageTags.SBFSEM.Hardware.Stage Controllers[2].Baud: ImageTags.SBFSEM.Hardware.Stage
+    Controllers[2].Baud
+  ImageTags.SBFSEM.Hardware.Stage Controllers[2].COM Port: ImageTags.SBFSEM.Hardware.Stage
+    Controllers[2].COM Port
+  ImageTags.SBFSEM.Hardware.Stage Controllers[2].Type: ImageTags.SBFSEM.Hardware.Stage
+    Controllers[2].Type
+  ImageTags.SBFSEM.Hardware.StageCtrl: ImageTags.SBFSEM.Hardware.StageCtrl
+  ImageTags.SBFSEM.Hardware.StageServoOn: ImageTags.SBFSEM.Hardware.StageServoOn
+  ImageTags.SBFSEM.Hardware.StageSpeed: ImageTags.SBFSEM.Hardware.StageSpeed
+  ImageTags.SBFSEM.Hardware.StageTimeOut: ImageTags.SBFSEM.Hardware.StageTimeOut
+  ImageTags.SBFSEM.Hardware.StageTimeOutIgnore: ImageTags.SBFSEM.Hardware.StageTimeOutIgnore
+  ImageTags.SBFSEM.Hardware.StageXFactor: ImageTags.SBFSEM.Hardware.StageXFactor
+  ImageTags.SBFSEM.Hardware.StageYFactor: ImageTags.SBFSEM.Hardware.StageYFactor
+  ImageTags.SBFSEM.Image locations.Montage.Define area: ImageTags.SBFSEM.Image locations.Montage.Define
+    area
+  ImageTags.SBFSEM.Image locations.Montage.Overlap: ImageTags.SBFSEM.Image locations.Montage.Overlap
+  ImageTags.SBFSEM.Image locations.Montage.X Steps: ImageTags.SBFSEM.Image locations.Montage.X
+    Steps
+  ImageTags.SBFSEM.Image locations.Montage.Y Steps: ImageTags.SBFSEM.Image locations.Montage.Y
+    Steps
+  ImageTags.SBFSEM.Navigation.Motor X rotation (deg): ImageTags.SBFSEM.Navigation.Motor
+    X rotation (deg)
+  ImageTags.SBFSEM.Navigation.Motor Y to X angle (deg): ImageTags.SBFSEM.Navigation.Motor
+    Y to X angle (deg)
+  ImageTags.SBFSEM.Navigation.Stage X backlash correction (um): ImageTags.SBFSEM.Navigation.Stage
+    X backlash correction (um)
+  ImageTags.SBFSEM.Navigation.Stage Y backlash correction (um): ImageTags.SBFSEM.Navigation.Stage
+    Y backlash correction (um)
+  ImageTags.SBFSEM.Position list[0].3View X: ImageTags.SBFSEM.Position list[0].3View
+    X
+  ImageTags.SBFSEM.Position list[0].3View Y: ImageTags.SBFSEM.Position list[0].3View
+    Y
+  ImageTags.SBFSEM.Position list[0].Position name: ImageTags.SBFSEM.Position list[0].Position
+    name
+  ImageTags.SBFSEM.Process.Drift.corrLimit: ImageTags.SBFSEM.Process.Drift.corrLimit
+  ImageTags.SBFSEM.Record.ApproachCutStep: ImageTags.SBFSEM.Record.ApproachCutStep
+  ImageTags.SBFSEM.Record.ApproachNrOfCuts: ImageTags.SBFSEM.Record.ApproachNrOfCuts
+  ImageTags.SBFSEM.Record.Base file name: ImageTags.SBFSEM.Record.Base file name
+  ImageTags.SBFSEM.Record.Cut alert action: ImageTags.SBFSEM.Record.Cut alert action
+  ImageTags.SBFSEM.Record.Cut alert max retry: ImageTags.SBFSEM.Record.Cut alert max
+    retry
+  ImageTags.SBFSEM.Record.Cut alert threshold: ImageTags.SBFSEM.Record.Cut alert threshold
+  ImageTags.SBFSEM.Record.Cut speed: ImageTags.SBFSEM.Record.Cut speed
+  ImageTags.SBFSEM.Record.CutStep: ImageTags.SBFSEM.Record.CutStep
+  ImageTags.SBFSEM.Record.Default display size: ImageTags.SBFSEM.Record.Default display
+    size
+  ImageTags.SBFSEM.Record.Do auto focus/stig: ImageTags.SBFSEM.Record.Do auto focus/stig
+  ImageTags.SBFSEM.Record.Do cut alert: ImageTags.SBFSEM.Record.Do cut alert
+  ImageTags.SBFSEM.Record.Do HV shut off: ImageTags.SBFSEM.Record.Do HV shut off
+  ImageTags.SBFSEM.Record.Do progress update: ImageTags.SBFSEM.Record.Do progress
+    update
+  ImageTags.SBFSEM.Record.Do trace bias: ImageTags.SBFSEM.Record.Do trace bias
+  ImageTags.SBFSEM.Record.HV shut off: ImageTags.SBFSEM.Record.HV shut off
+  ImageTags.SBFSEM.Record.KnifePosEnd: ImageTags.SBFSEM.Record.KnifePosEnd
+  ImageTags.SBFSEM.Record.KnifePosStart: ImageTags.SBFSEM.Record.KnifePosStart
+  ImageTags.SBFSEM.Record.KnifeSpeedCut: ImageTags.SBFSEM.Record.KnifeSpeedCut
+  ImageTags.SBFSEM.Record.KnifeSpeedCutApproach: ImageTags.SBFSEM.Record.KnifeSpeedCutApproach
+  ImageTags.SBFSEM.Record.KnifeSpeedRetract: ImageTags.SBFSEM.Record.KnifeSpeedRetract
+  ImageTags.SBFSEM.Record.KnifeSpeedRetractApproach: ImageTags.SBFSEM.Record.KnifeSpeedRetractApproach
+  ImageTags.SBFSEM.Record.Max monitor stack size (MB): ImageTags.SBFSEM.Record.Max
+    monitor stack size (MB)
+  ImageTags.SBFSEM.Record.MaxStackSize: ImageTags.SBFSEM.Record.MaxStackSize
+  ImageTags.SBFSEM.Record.NrOfCuts: ImageTags.SBFSEM.Record.NrOfCuts
+  ImageTags.SBFSEM.Record.OffsetCorrection: ImageTags.SBFSEM.Record.OffsetCorrection
+  ImageTags.SBFSEM.Record.OscillatorOn: ImageTags.SBFSEM.Record.OscillatorOn
+  ImageTags.SBFSEM.Record.PostBlankDelay: ImageTags.SBFSEM.Record.PostBlankDelay
+  ImageTags.SBFSEM.Record.PostBlankDelay(ms): ImageTags.SBFSEM.Record.PostBlankDelay(ms)
+  ImageTags.SBFSEM.Record.PostUnBlankDelay(ms): ImageTags.SBFSEM.Record.PostUnBlankDelay(ms)
+  ImageTags.SBFSEM.Record.path: ImageTags.SBFSEM.Record.path
+  ImageTags.SBFSEM.Record.Recording mode: ImageTags.SBFSEM.Record.Recording mode
+  ImageTags.SBFSEM.Record.Retract speed: ImageTags.SBFSEM.Record.Retract speed
+  ImageTags.SBFSEM.Record.Save as type: ImageTags.SBFSEM.Record.Save as type
+  ImageTags.SBFSEM.Record.Send e-mail alert: ImageTags.SBFSEM.Record.Send e-mail alert
+  ImageTags.SBFSEM.Record.Slice number: ImageTags.SBFSEM.Record.Slice number
+  Pixels.PhysicalSizeZ: ImageTags.SBFSEM.Record.Slice thickness
+  ImageTags.SBFSEM.Record.showDrift: ImageTags.SBFSEM.Record.showDrift
+  ImageTags.SBFSEM.Record.signalIndex: ImageTags.SBFSEM.Record.signalIndex
+  ImageTags.SBFSEM.Record.stackName: ImageTags.SBFSEM.Record.stackName
+  ImageTags.SBFSEM.Record.traceBias: ImageTags.SBFSEM.Record.traceBias
+  ImageTags.SBFSEM.Record.Use oscillator: ImageTags.SBFSEM.Record.Use oscillator
+  GenericDetector.Name: ImageTags.Session Info.Detector
+  ImageTags.Session Info.Items[0].Data Type: ImageTags.Session Info.Items[0].Data
+    Type
+  ImageTags.Session Info.Items[0].Label: ImageTags.Session Info.Items[0].Label
+  ImageTags.Session Info.Items[0].Precision: ImageTags.Session Info.Items[0].Precision
+  ImageTags.Session Info.Items[0].Tag path: ImageTags.Session Info.Items[0].Tag path
+  ImageTags.Session Info.Items[0].Units: ImageTags.Session Info.Items[0].Units
+  ImageTags.Session Info.Items[0].Value: ImageTags.Session Info.Items[0].Value
+  ImageTags.Session Info.Items[1].Data Type: ImageTags.Session Info.Items[1].Data
+    Type
+  ImageTags.Session Info.Items[1].Label: ImageTags.Session Info.Items[1].Label
+  ImageTags.Session Info.Items[1].Precision: ImageTags.Session Info.Items[1].Precision
+  ImageTags.Session Info.Items[1].Tag path: ImageTags.Session Info.Items[1].Tag path
+  ImageTags.Session Info.Items[1].Units: ImageTags.Session Info.Items[1].Units
+  ImageTags.Session Info.Items[1].Value: ImageTags.Session Info.Items[1].Value
+  ImageTags.Session Info.Items[2].Data Type: ImageTags.Session Info.Items[2].Data
+    Type
+  ImageTags.Session Info.Items[2].Label: ImageTags.Session Info.Items[2].Label
+  ImageTags.Session Info.Items[2].Precision: ImageTags.Session Info.Items[2].Precision
+  ImageTags.Session Info.Items[2].Tag path: ImageTags.Session Info.Items[2].Tag path
+  ImageTags.Session Info.Items[2].Units: ImageTags.Session Info.Items[2].Units
+  ImageTags.Session Info.Items[2].Value: ImageTags.Session Info.Items[2].Value
+  ImageTags.Session Info.Items[3].Data Type: ImageTags.Session Info.Items[3].Data
+    Type
+  ImageTags.Session Info.Items[3].Label: ImageTags.Session Info.Items[3].Label
+  ImageTags.Session Info.Items[3].Precision: ImageTags.Session Info.Items[3].Precision
+  ImageTags.Session Info.Items[3].Tag path: ImageTags.Session Info.Items[3].Tag path
+  ImageTags.Session Info.Items[3].Units: ImageTags.Session Info.Items[3].Units
+  ImageTags.Session Info.Items[3].Value: ImageTags.Session Info.Items[3].Value
+  ImageTags.Session Info.Items[4].Data Type: ImageTags.Session Info.Items[4].Data
+    Type
+  ImageTags.Session Info.Items[4].Label: ImageTags.Session Info.Items[4].Label
+  ImageTags.Session Info.Items[4].Precision: ImageTags.Session Info.Items[4].Precision
+  ImageTags.Session Info.Items[4].Tag path: ImageTags.Session Info.Items[4].Tag path
+  ImageTags.Session Info.Items[4].Units: ImageTags.Session Info.Items[4].Units
+  ImageTags.Session Info.Items[4].Value: ImageTags.Session Info.Items[4].Value
+  ImageTags.Session Info.Items[5].Data Type: ImageTags.Session Info.Items[5].Data
+    Type
+  ImageTags.Session Info.Items[5].Label: ImageTags.Session Info.Items[5].Label
+  ImageTags.Session Info.Items[5].Precision: ImageTags.Session Info.Items[5].Precision
+  ImageTags.Session Info.Items[5].Tag path: ImageTags.Session Info.Items[5].Tag path
+  ImageTags.Session Info.Items[5].Units: ImageTags.Session Info.Items[5].Units
+  ImageTags.Session Info.Items[5].Value: ImageTags.Session Info.Items[5].Value
+  ImageTags.Session Info.Items[6].Data Type: ImageTags.Session Info.Items[6].Data
+    Type
+  ImageTags.Session Info.Items[6].Label: ImageTags.Session Info.Items[6].Label
+  ImageTags.Session Info.Items[6].Precision: ImageTags.Session Info.Items[6].Precision
+  ImageTags.Session Info.Items[6].Tag path: ImageTags.Session Info.Items[6].Tag path
+  ImageTags.Session Info.Items[6].Units: ImageTags.Session Info.Items[6].Units
+  ImageTags.Session Info.Items[6].Value: ImageTags.Session Info.Items[6].Value
+  ImageTags.Session Info.Items[7].Data Type: ImageTags.Session Info.Items[7].Data
+    Type
+  ImageTags.Session Info.Items[7].Label: ImageTags.Session Info.Items[7].Label
+  ImageTags.Session Info.Items[7].Precision: ImageTags.Session Info.Items[7].Precision
+  ImageTags.Session Info.Items[7].Tag path: ImageTags.Session Info.Items[7].Tag path
+  ImageTags.Session Info.Items[7].Units: ImageTags.Session Info.Items[7].Units
+  ImageTags.Session Info.Items[7].Value: ImageTags.Session Info.Items[7].Value
+  ImageTags.Session Info.Items[8].Data Type: ImageTags.Session Info.Items[8].Data
+    Type
+  ImageTags.Session Info.Items[8].Label: ImageTags.Session Info.Items[8].Label
+  ImageTags.Session Info.Items[8].Precision: ImageTags.Session Info.Items[8].Precision
+  ImageTags.Session Info.Items[8].Tag path: ImageTags.Session Info.Items[8].Tag path
+  ImageTags.Session Info.Items[8].Units: ImageTags.Session Info.Items[8].Units
+  ImageTags.Session Info.Items[8].Value: ImageTags.Session Info.Items[8].Value
+  ImageTags.Session Info.Microscope: ImageTags.Session Info.Microscope
+  ImageTags.Session Info.Operator: ImageTags.Session Info.Operator
+  ImageTags.Session Info.Pressure (Torr): ImageTags.Session Info.Pressure (Torr)
+  ImageTags.Session Info.Specimen: ImageTags.Session Info.Specimen
+  ImageTags.Session Info.Spot Size: ImageTags.Session Info.Spot Size
+  ImageTags.Session Info.WD (mm): ImageTags.Session Info.WD (mm)
+  ImageTags.Session Info.xPos (µm): ImageTags.Session Info.xPos (µm)
+  ImageTags.Session Info.yPos (µm): ImageTags.Session Info.yPos (µm)
+  ImageTags.STEM Detector.Bright: ImageTags.STEM Detector.Bright
+  ImageTags.STEM Detector.Contrast: ImageTags.STEM Detector.Contrast
+  Name: Name
+  UniqueID[0]: UniqueID[0]
+  UniqueID[1]: UniqueID[1]
+  UniqueID[2]: UniqueID[2]
+  UniqueID[3]: UniqueID[3]
+  Image.BeamScanSettings.RotationUnit:
+  - ImageTags.DigiScan.Rotation
+  Plane.PixelDwellTimeUnit:
+  - ImageTags.DigiScan.Sample Time
+  Image.BeamScanSettings.FieldOfView.X.Unit:
+  - ImageTags.Microscope Info.Field of View (µm)
+  Image.ElectronOpticsSettings.Aperture[0].Diameter.Unit:
+  - ImageTags.Microscope Info.SEM Aperture Size (um)
+  Image.ElectronBeamSettings.Current.Unit:
+  - ImageTags.Microscope Info.SEM Probe Current (nA)
+  Image.ElectronBeamSettings.AccelerationVoltage.Unit:
+  - ImageTags.Microscope Info.Voltage
+  Image.ElectronBeamSettings.WorkingDistance.Unit:
+  - ImageTags.Microscope Info.WD (mm)
+  Pixels.PhysicalSizeZUnit:
+  - ImageTags.SBFSEM.Record.Slice thickness
+  Image.AcquisitionDate:
+  - ImageTags.DataBar.Acquisition Time (OS)

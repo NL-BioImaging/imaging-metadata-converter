@@ -1,0 +1,243 @@
+{
+  "ImageWidth": 3072,
+  "ImageLength": 2188,
+  "BitsPerSample": 16,
+  "PhotometricInterpretation": "MINISBLACK",
+  "SamplesPerPixel": 1,
+  "XResolution": [
+    384,
+    1
+  ],
+  "YResolution": [
+    384,
+    1
+  ],
+  "ResolutionUnit": "INCH",
+  "ExifTag": {
+    "ImageUniqueID": "BEFB8402D43FAC9A614C7262806DD4D8"
+  },
+  "FEI_HELIOS": {
+    "User": {
+      "Date": "03/08/2023",
+      "Time": "09:55:27 AM",
+      "User": "Supervisor",
+      "UserText": "NorFab / NTNU NanoLab",
+      "UserTextUnicode": "4E006F00720046006100620020002F0020004E0054004E00550020004E0061006E006F004C0061006200"
+    },
+    "System": {
+      "Type": "SEM",
+      "Dnumber": 9925407,
+      "Software": "13.9.0.6258",
+      "BuildNr": 6258,
+      "Source": "FEG",
+      "Column": "Nicole",
+      "FinalLens": "Nicole",
+      "Chamber": "xT-SSB",
+      "Stage": "110 x 110",
+      "Pump": "TMP",
+      "ESEM": "no",
+      "Aperture": "AVA",
+      "Scan": "PIA 3.0",
+      "Acq": "PIA 3.0",
+      "EucWD": 0.01,
+      "SystemType": "Apreo",
+      "DisplayWidth": 0.518,
+      "DisplayHeight": 0.324
+    },
+    "Beam": {
+      "HV": 3000,
+      "Spot": 7,
+      "StigmatorX": 0.00496138,
+      "StigmatorY": -0.00199141,
+      "BeamShiftX": 3.3125e-06,
+      "BeamShiftY": -3.33333e-06,
+      "ScanRotation": 0,
+      "ImageMode": "Normal",
+      "FineStageBias": -1533.33,
+      "Beam": "EBeam",
+      "Scan": "EScan"
+    },
+    "EBeam": {
+      "Source": "FEG",
+      "ColumnType": "Nicole",
+      "FinalLens": "Nicole",
+      "Acq": "PIA 3.0",
+      "Aperture": "AVA",
+      "ApertureDiameter": 3.2e-05,
+      "HV": 3000,
+      "HFW": 0.001036,
+      "VFW": 0.000690667,
+      "WD": 0.00494442,
+      "BeamCurrent": 5e-11,
+      "TiltCorrectionIsOn": "no",
+      "DynamicFocusIsOn": "no",
+      "DynamicWDIsOn": "",
+      "ScanRotation": 0,
+      "LensMode": "",
+      "LensModeA": "",
+      "ATubeVoltage": 0,
+      "UseCase": "Standard",
+      "SemOpticalMode": "",
+      "ImageMode": "Normal",
+      "SourceTiltX": 0.00292636,
+      "SourceTiltY": -0.000520242,
+      "StageX": 0.00998185,
+      "StageY": -0.0147483,
+      "StageZ": 0.00494442,
+      "StageR": -0.418732,
+      "StageTa": 0,
+      "StageTb": 0,
+      "StigmatorX": 0.00496138,
+      "StigmatorY": -0.00199141,
+      "BeamShiftX": 3.3125e-06,
+      "BeamShiftY": -3.33333e-06,
+      "EucWD": 0.01,
+      "EmissionCurrent": 0.00022151,
+      "TiltCorrectionAngle": 0,
+      "PreTilt": 0,
+      "WehneltBias": "",
+      "BeamMode": "N-Beam",
+      "MagnificationCorrection": "Off"
+    },
+    "GIS": {
+      "Number": 0
+    },
+    "Scan": {
+      "InternalScan": true,
+      "Dwelltime": 1e-06,
+      "PixelWidth": 3.3724e-07,
+      "PixelHeight": 3.3724e-07,
+      "HorFieldsize": 0.001036,
+      "VerFieldsize": 0.000690667,
+      "Average": 0,
+      "Integrate": 1,
+      "FrameTime": 50.848
+    },
+    "EScan": {
+      "Scan": "PIA 3.0",
+      "InternalScan": true,
+      "Dwell": 1e-06,
+      "PixelWidth": 3.3724e-07,
+      "PixelHeight": 3.3724e-07,
+      "HorFieldsize": 0.001036,
+      "VerFieldsize": 0.000690667,
+      "FrameTime": 50.848,
+      "LineTime": 0.024816,
+      "Mainslock": "Off",
+      "LineIntegration": 8,
+      "ScanInterlacing": 1
+    },
+    "Stage": {
+      "StageX": 0.00998517,
+      "StageY": -0.0147516,
+      "StageZ": 0.00494442,
+      "StageR": -0.418732,
+      "StageT": 0,
+      "StageTb": 0,
+      "SpecTilt": 0,
+      "WorkingDistance": 0.00494442,
+      "ActiveStage": "Bulk"
+    },
+    "Image": {
+      "DigitalContrast": 1,
+      "DigitalBrightness": 0,
+      "DigitalGamma": 1,
+      "Average": 0,
+      "Integrate": 1,
+      "ResolutionX": 3072,
+      "ResolutionY": 2048,
+      "DriftCorrected": "Off",
+      "ZoomFactor": 1.0,
+      "ZoomPanX": 0.5,
+      "ZoomPanY": 0.5,
+      "MagCanvasRealWidth": 0.2072,
+      "MagnificationMode": 1,
+      "ScreenMagCanvasRealWidth": 0.2072,
+      "ScreenMagnificationMode": 1,
+      "PostProcessing": "None",
+      "Transformation": "None"
+    },
+    "Vacuum": {
+      "ChPressure": 0.001,
+      "Gas": "",
+      "UserMode": "High vacuum",
+      "Humidity": ""
+    },
+    "Specimen": {
+      "Temperature": "",
+      "SpecimenCurrent": -3.5694e-11
+    },
+    "Detectors": {
+      "Number": 1,
+      "Name": "ETD",
+      "Mode": "SE"
+    },
+    "ETD": {
+      "Contrast": 99.2229,
+      "Brightness": 41.6215,
+      "Mix": 100,
+      "Signal": "SE",
+      "Grid": 250,
+      "ContrastDB": 66.2481,
+      "BrightnessDB": -2.011,
+      "Setting": 250,
+      "MinimumDwellTime": 1e-07
+    },
+    "Accessories": {
+      "Number": 0
+    },
+    "EBeamDeceleration": {
+      "ModeOn": "Off",
+      "LandingEnergy": 3000,
+      "ImmersionRatio": 1,
+      "StageBias": 0
+    },
+    "CompoundLensFilter": {
+      "IsOn": "Off",
+      "ThresholdEnergy": 0
+    },
+    "PrivateFei": {
+      "BitShift": 0,
+      "DataBarSelected": "mag curr HV tilt det mode WD MicronBar Label",
+      "DataBarAvailable": "srot frame dwell WD PW mag HFW x y z tilt rotation pressure filter det DateTime mode driftCorr zoom spot UseCase curr HV imRatio bias Aperture filterEnergy Label MicronBar",
+      "TimeOfCreation": "08.03.2023 09:55:27",
+      "DatabarHeight": 0
+    },
+    "HiResIllumination": {
+      "BrightFieldIsOn": "",
+      "BrightFieldValue": "",
+      "DarkFieldIsOn": "",
+      "DarkFieldValue": ""
+    },
+    "EasyLift": {
+      "Rotation": 0
+    },
+    "HotStageMEMS": {
+      "HeatingCurrent": "",
+      "HeatingVoltage": "",
+      "TargetTemperature": "",
+      "ActualTemperature": "",
+      "HeatingPower": "",
+      "SampleBias": "",
+      "SampleResistance": ""
+    },
+    "HotStage": {
+      "TargetTemperature": "",
+      "ActualTemperature": "",
+      "SampleBias": "",
+      "ShieldBias": ""
+    },
+    "HotStageHVHS": {
+      "TargetTemperature": "",
+      "ActualTemperature": "",
+      "SampleBias": "",
+      "ShieldBias": ""
+    },
+    "ColdStage": {
+      "TargetTemperature": "",
+      "ActualTemperature": "",
+      "Humidity": "",
+      "SampleBias": ""
+    }
+  }
+}

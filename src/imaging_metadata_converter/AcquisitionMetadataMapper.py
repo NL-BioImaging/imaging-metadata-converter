@@ -15,6 +15,7 @@ import json
 import math
 import os.path
 import re
+from contextlib import contextmanager
 from datetime import date, datetime, time, timedelta, timezone
 from fnmatch import fnmatchcase
 
@@ -94,6 +95,15 @@ class AcquisitionMetadataMapper:
         # x and scan rotation turned with 3.2.9 ({"factor_since": {"System.SoftwareVersion": "3.2.9"}})
         self.factors_since = {source: rule['factor_since'] for source, rule in rules.items()
                               if isinstance(rule, dict) and 'factor_since' in rule}
+        # a target may depend on a field beside its source that says what the source describes: xT's Beam section
+        # is the electron beam's or the ion beam's as its Beam.Beam says ({"target_by": {"Beam.Beam": {"IBeam":
+        # "Image.IonBeamSettings"}}}); a target of null leaves the source where it is
+        self.targets_by = {source: rule['target_by'] for source, rule in rules.items()
+                           if isinstance(rule, dict) and 'target_by' in rule}
+        # and the least number its target takes: a smaller one stays where the source wrote it, as xT's Integrate
+        # 0 for a single frame, where the model counts integrated frames from 1 ({"minimum": 1})
+        self.minimums = {source: rule['minimum'] for source, rule in rules.items()
+                         if isinstance(rule, dict) and 'minimum' in rule}
         # a rule naming a field of each item a "Prefix.*": "Target[]" rule collapses ("Detectors.*.DetectorName":
         # "GenericDetector[].Name") renames inside those items only, so it takes no part in resolving other paths
         self.item_fields = {source: target for source, target in self.mappings.items()
@@ -103,6 +113,9 @@ class AcquisitionMetadataMapper:
         # only these take part in a wildcard search, and a path resolves the same way every time: a list's items
         # (Leica's thousands of tiles) share their paths
         self._wildcard_rules = [(pattern, namespace) for pattern, namespace in self.mappings.items() if '*' in pattern]
+        # the list items that rules name by index, for a list whose items differ in meaning: DM's calibrations,
+        # one per dimension ("ImageData.Calibrations.Dimension[0].Scale")
+        self._indexed_items = {source.split('].')[0] + ']' for source in self.mappings if '].' in source}
         self._resolved = {}
         self.combinations = self._load_json(combinations_file) if os.path.exists(combinations_file) else []
         self._schema_index = self._build_schema_index(self.schema)
@@ -198,11 +211,14 @@ class AcquisitionMetadataMapper:
         return key in self._known_keys or any(fnmatchcase(key, pattern) for pattern in self._known_key_patterns)
 
     def _resolvable_leaf_count(self, metadata, prefix=''):
-        """Count the leaves of `metadata` whose path (list items unindexed, as rules see them) resolves."""
+        """Count the leaves of `metadata` whose path (list items unindexed, as rules see them) resolves, and the
+        items of a list of values that a rule names by index ("dp_cc_status[1]")."""
         count = 0
         for key, value in metadata.items():
             path = f'{prefix}.{key}' if prefix else str(key)
             items = value if isinstance(value, list) and any(isinstance(item, dict) for item in value) else [value]
+            if isinstance(value, list) and items is not value:
+                count += sum(f'{path}[{index}]' in self.mappings for index in range(len(value)))
             for item in items:
                 if isinstance(item, dict) and item:
                     count += self._resolvable_leaf_count(item, path)
@@ -500,8 +516,10 @@ class AcquisitionMetadataMapper:
                         item_origin = f'{origin_path}[{index}]'
                         if isinstance(item, dict) and item:
                             item_provenance = {}
+                            indexed = f'{rule_source_path}[{index}]'
+                            item_rule_path = indexed if indexed in self._indexed_items else rule_source_path
                             mapped_items.append(self._apply_mappings(
-                                item, rule_path=rule_source_path, min_rule_segments=item_min_segments,
+                                item, rule_path=item_rule_path, min_rule_segments=item_min_segments,
                                 provenance=item_provenance, origin=item_origin, root=root))
                             for item_path, item_source in item_provenance.items():
                                 items_provenance[f'[{index}].{item_path}'] = item_source
@@ -520,15 +538,19 @@ class AcquisitionMetadataMapper:
                 self._place_items(value, rule_source_path, source_path, origin_path, min_rule_segments, result,
                                   provenance, root)
             else:
-                candidates, copies = self._candidates(rule_source_path, source_path, min_rule_segments, result,
-                                                      provenance, root, origin_path)
+                minimum = self.minimums.get(rule_source_path)
+                below_minimum = minimum is not None and is_number(value) and float(value) < minimum
+                # before a target is chosen, as choosing one makes the list item its selector names
+                candidates, copies = (((result, source_path, provenance),), []) if below_minimum else \
+                    self._candidates(rule_source_path, source_path, min_rule_segments, result, provenance, root,
+                                     origin_path)
                 # a rule's factor applies at its target only: a value kept at its own path stays as written
                 factor = self.factors.get(rule_source_path) if self._factor_holds(rule_source_path, root) else None
                 to_target = len(candidates) == 2 and is_free_path(candidates[0][0], candidates[0][1])
                 scales = factor is not None and to_target and is_number(value)
                 mapped = (float(value) if isinstance(value, str) else value) * factor if scales else value
                 placed_at, placed_provenance = self._place(mapped, origin_path, *candidates)
-                if (placed_at, placed_provenance) == (candidates[0][1], root[1]):
+                if (placed_at, placed_provenance) == (candidates[0][1], root[1]) and not below_minimum:
                     self._imply_unit(rule_source_path, value, placed_at, origin_path, root)
                     if scales:
                         # the SourceMap keeps the value as the source wrote it, as for a respelled one
@@ -539,6 +561,31 @@ class AcquisitionMetadataMapper:
                         if scales:
                             root_provenance[copy_target] = {'Source': origin_path, 'SourceValue': value}
         return result
+
+    @contextmanager
+    def _targets_selected_by(self, root_metadata):
+        """Apply, while in this context, the target each `target_by` rule's selecting field (a path from
+        `root_metadata`, the root rules are matched from) chooses, where it chooses one."""
+        selected = {}
+        for source, selectors in self.targets_by.items():
+            for selector_path, targets in selectors.items():
+                value = value_at_path(root_metadata, selector_path)
+                if isinstance(value, str) and value in targets:
+                    selected[source] = targets[value]
+        if not selected:
+            yield
+            return
+        saved = self.mappings, self._wildcard_rules, self._resolved, self.implied_units
+        self.mappings = {source: selected.get(source, target) for source, target in self.mappings.items()
+                         if selected.get(source, target) is not None}
+        # a rule set aside takes its unit with it, which would otherwise qualify the value wherever it goes
+        self.implied_units = {source: unit for source, unit in self.implied_units.items() if source in self.mappings}
+        self._wildcard_rules = [(pattern, namespace) for pattern, namespace in self.mappings.items() if '*' in pattern]
+        self._resolved = {}
+        try:
+            yield
+        finally:
+            self.mappings, self._wildcard_rules, self._resolved, self.implied_units = saved
 
     def _factor_holds(self, rule_source_path, root):
         """Whether the factor of the rule for `rule_source_path` holds: always, unless the rule names a software
@@ -581,10 +628,17 @@ class AcquisitionMetadataMapper:
             item_rule_path = f'{rule_source_path}[{index}]'
             item_origin = f'{origin_path}[{index}]'
             target = self.mappings.get(item_rule_path)
-            single_target(target, item_rule_path)
-            if target is not None and is_free_path(root_result, target):
-                self._place(item, item_origin, (root_result, target, root_provenance))
-                self._imply_unit(item_rule_path, item, target, item_origin, root)
+            minimum = self.minimums.get(item_rule_path)
+            below_minimum = minimum is not None and is_number(item) and float(item) < minimum
+            targets = [] if target is None or below_minimum else \
+                [select_items(root_result, root_provenance, path, item_origin) for path in rule_targets(target)]
+            first, *copies = targets or [None]
+            if first is not None and is_free_path(root_result, first):
+                self._place(item, item_origin, (root_result, first, root_provenance))
+                self._imply_unit(item_rule_path, item, first, item_origin, root)
+                for copy in copies:
+                    if copy is not None and is_free_path(root_result, copy):
+                        self._place(item, item_origin, (root_result, copy, root_provenance))
             else:
                 rest.append((index, item))
         if rest:
@@ -666,11 +720,13 @@ class AcquisitionMetadataMapper:
                 # Rules see the wrapper's contents as top-level fields, while unmapped ones stay under the
                 # wrapper and the SourceMap keeps the full source path.
                 prefix, contents = wrapper
-                self._apply_mappings(contents, result, path=prefix, rule_path='', provenance=provenance,
-                                     origin=prefix, root=(result, provenance, implied_units, contents))
+                with self._targets_selected_by(contents):
+                    self._apply_mappings(contents, result, path=prefix, rule_path='', provenance=provenance,
+                                         origin=prefix, root=(result, provenance, implied_units, contents))
             else:
-                self._apply_mappings({key: value}, result, provenance=provenance,
-                                     root=(result, provenance, implied_units, metadata))
+                with self._targets_selected_by(metadata):
+                    self._apply_mappings({key: value}, result, provenance=provenance,
+                                         root=(result, provenance, implied_units, metadata))
         # an implied unit is derived from the value it qualifies, recorded as a combination is from its parts
         for unit_path, unit, origin in implied_units:
             if is_free_path(result, unit_path):
@@ -1188,10 +1244,14 @@ def as_lists(value):
 
 def rule_targets(target):
     """A rule's target paths: mappings.json names one, or a list of several for a single value; a rule stating a
-    unit names its target in "target"."""
+    unit names its target in "target", and the targets a field beside its source may choose instead in
+    "target_by"."""
+    chosen = []
     if isinstance(target, dict):
+        chosen = [option for targets in target.get('target_by', {}).values() for option in targets.values()
+                  if option is not None]
         target = target['target']
-    return target if isinstance(target, list) else [target]
+    return (target if isinstance(target, list) else [target]) + chosen
 
 
 def unit_field(target):
@@ -1265,7 +1325,9 @@ def parse_combination(text, date_format, item=None, pattern=None):
         factors = [_number(word) for word in text.split()]
         return math.prod(factors) if factors and None not in factors else None
     if date_format == 'filetime':
-        steps = int(text) if text.strip().isdigit() else 0
+        # Leica writes the count as digits, DM as a float ("1.3126185892382254e+17", exact to some 10 us)
+        number = _number(text)
+        steps = int(number) if number is not None else 0
         return (FILETIME_EPOCH + timedelta(microseconds=steps // 10)).isoformat() if steps > 0 else None
     if date_format == 'pattern':
         match = re.search(pattern, text)

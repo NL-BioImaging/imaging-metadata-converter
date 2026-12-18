@@ -13,7 +13,7 @@ need nothing beyond the package's own dependencies (some of their tests need
 | `src/imaging_metadata_converter/models/imaging.yaml` | The master model, edited by hand, and its three imports (see [The model](model.md)) |
 | `src/imaging_metadata_converter/models/model_index.json` | What the mapper uses of the model, generated (`scripts/model_index.py`), so mapping needs no LinkML |
 | `src/imaging_metadata_converter/mappings/mappings.json`, `combinations.json` | The mapping rules |
-| `profile/imaging.metaseed.yaml` | The metaseed profile `imaging` 2.1, generated (`scripts/metaseed_generator.py`); 1.1 is published on the metaseed Hub |
+| `profile/imaging.metaseed.yaml` | The metaseed profile `imaging` 2.2, generated (`scripts/metaseed_generator.py`); 1.1 is published on the metaseed Hub |
 | `export/` | One metaseed dataset per example, generated (`scripts/dataset_exporter.py`) |
 | `reference/LiMi_XMLSchema.xsd` | The LiMi XSD the model was converted from (unchanged) |
 | `reference/ome-2016-06.xsd` | The OME 2016-06 schema, source of descriptions LiMi leaves out |
@@ -62,7 +62,7 @@ symbol or any of its aliases. Units without a size (`Pixel`) have none.
 inheritance, so:
 
 - every concrete class reachable from `OME` is an entity with its inherited
-  fields written out (230 entities, 3728 fields);
+  fields written out (231 entities, 3737 fields);
 - a slot over an abstract class becomes one field per subtype
   (`Instrument.Laser`, `Instrument.Arc`, ...); none of them can be required,
   since metaseed has no "one of";
@@ -118,6 +118,11 @@ published version using metaseed's own compatibility check
   `MountingMediumType`, `ExperimentPurpose`, `SampleHolderType`);
   `ElectronBeamSettings.LandingEnergy`, and `Image.IonBeamSettings`
   (`Aperture`, `AccelerationVoltage`, `Current`).
+- 2.1 to 2.2: no breaking change. `IonBeamSettings.IonSpecies`;
+  `Plane.SliceDepth` and `NominalSliceDepth` (with their units), a slice's
+  measured and planned depth in a volume-EM stack; `Vacuum.ChargeCompensation`
+  (`Enabled`, `Type`, `Pressure`, `GasInjectionChannel`); descriptions for
+  `ElectronBeamSettings.SpotSize` and `SpotIndex`.
 
 ## From examples to metaseed datasets
 
@@ -199,4 +204,4 @@ The tests of the XSD conversion need `linkml`, and the dataset validation
 
 With the metaseed CLI: `metaseed spec import <draft> profile/imaging.metaseed.yaml`,
 `metaseed spec validate <draft>`, `metaseed spec save <draft>`, then
-`metaseed validate export/<name>.yaml -p imaging -v 2.1 -e OME`.
+`metaseed validate export/<name>.yaml -p imaging -v 2.2 -e OME`.

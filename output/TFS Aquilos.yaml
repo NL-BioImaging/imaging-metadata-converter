@@ -37,7 +37,7 @@ ElectronSource:
 Image:
   ElectronBeamSettings:
     HV: 5000
-    SpotSize: 7
+    SpotIndex: 7
     StigmatorX: -3.61661e-05
     StigmatorY: 1.1019e-05
     BeamShiftX: -7.69371e-07
@@ -267,7 +267,7 @@ SourceMap:
   Instrument.DisplayWidth: FEI_HELIOS.System.DisplayWidth
   Instrument.DisplayHeight: FEI_HELIOS.System.DisplayHeight
   Image.ElectronBeamSettings.HV: FEI_HELIOS.Beam.HV
-  Image.ElectronBeamSettings.SpotSize: FEI_HELIOS.Beam.Spot
+  Image.ElectronBeamSettings.SpotIndex: FEI_HELIOS.Beam.Spot
   Image.ElectronBeamSettings.StigmatorX: FEI_HELIOS.Beam.StigmatorX
   Image.ElectronBeamSettings.StigmatorY: FEI_HELIOS.Beam.StigmatorY
   Image.ElectronBeamSettings.BeamShiftX: FEI_HELIOS.Beam.BeamShiftX

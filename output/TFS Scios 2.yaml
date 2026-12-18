@@ -1,0 +1,654 @@
+ImageWidth: 3072
+ImageLength: 2188
+BitsPerSample: 8
+PhotometricInterpretation: MINISBLACK
+Channel:
+  SamplesPerPixel: 1
+ResolutionUnit: INCH
+ExifTag:
+  ImageUniqueID: F8DC694FF19FEC1A5DFEAC2BA6ACCD18
+Experimenter:
+  Date: 02/20/2024
+  Time: 09:46:32 AM
+  UserName: xxxx
+  UserText: LABEL
+  UserTextUnicode: 0
+Instrument:
+  Type: DualBeam
+  CatalogNumber: 1234567
+  Software: 20.0.0.6882
+  BuildNr: 6882
+  Column: Nicole
+  FinalLens: Nicole
+  Chamber: xT-SDB
+  Stage: 110 x 110
+  Pump: TMP
+  ESEM: 'no'
+  Aperture: AVA
+  Scan: PIA 3.0
+  Acq: PIA 3.0
+  EucWD: 0.007
+  Model: Scios 2
+  DisplayWidth: 0.518
+  DisplayHeight: 0.324
+  Vacuum:
+    SampleVacuum: 0.000553
+    Gas: ''
+    VacuumMode: High vacuum
+    Humidity: ''
+ElectronSource:
+  Type: FEG
+Image:
+  ElectronBeamSettings:
+    HV: 5000
+    SpotIndex: 13
+    StigmatorX: 0.000296678
+    StigmatorY: -0.000199371
+    BeamShiftX: 0
+    BeamShiftY: 0
+    ImageMode: Normal
+    FineStageBias: 0
+    Beam: EBeam
+    Scan: EScan
+    AccelerationVoltage:
+      Value: 5000
+      Unit: V
+    WorkingDistance:
+      Value: 0.00685358
+      Unit: m
+    Current:
+      Value: 3.2e-09
+      Unit: A
+    SourceTilt:
+      X: 0
+      Y: 0
+    Stigmator:
+      X: 0.000296678
+      Y: -0.000199371
+    Shift:
+      X: 0
+      Y: 0
+    EmissionCurrent:
+      Value: 9.55941e-05
+      Unit: A
+    LandingEnergy:
+      Value: 5000
+      Unit: eV
+  BeamScanSettings:
+    Rotation: 0
+    InternalScan: true
+    FieldOfView:
+      X:
+        Value: 1.036e-05
+        Unit: m
+      Y:
+        Value: 6.90667e-06
+        Unit: m
+    Average: 0
+    FrameTime: 163.94
+    LineTime: 0.08
+    Integration:
+    - Unit: Line
+      Number: 1
+    LineInterlacing: 1
+    RotationUnit: rad
+    FrameTimeUnit: s
+    LineTimeUnit: s
+  ElectronOpticsSettings:
+    Aperture:
+    - Name: AVA
+      Diameter:
+        Value: 3.2e-05
+        Unit: m
+  Corrections:
+    Contrast: 1
+    Brightness: 0
+    Gamma: 1
+  Average: 0
+  Integrate: 0
+  DriftCorrected: ''
+  ZoomFactor: 1.0
+  ZoomPanX: 0.5
+  ZoomPanY: 0.5
+  MagCanvasRealWidth: 0.2072
+  MagnificationMode: 3
+  ScreenMagCanvasRealWidth: 0.2072
+  ScreenMagnificationMode: 1
+  PostProcessing: None
+  Transformation: None
+  SamplePositioningSettings:
+    Bias: 0
+    BiasUnit: V
+  AcquisitionDate: '2024-02-20T09:46:32'
+FEI_HELIOS:
+  EBeam:
+    Source: FEG
+    ColumnType: Nicole
+    FinalLens: Nicole
+    Acq: PIA 3.0
+    HFW: 1.036e-05
+    VFW: 6.90667e-06
+    TiltCorrectionIsOn: 'no'
+    DynamicFocusIsOn: 'no'
+    DynamicWDIsOn: ''
+    ScanRotation: 0
+    LensMode: ''
+    LensModeA: ''
+    ATubeVoltage: 8000
+    UseCase: OptiPlan
+    SemOpticalMode: ''
+    ImageMode: Normal
+    StageX: -0.0105162
+    StageY: -0.0180638
+    StageZ: 0.00701852
+    StageR: 0.549999
+    StageTa: -1.17076e-06
+    StageTb: 0
+    EucWD: 0.007
+    TiltCorrectionAngle: -1.17076e-06
+    PreTilt: ''
+    WehneltBias: ''
+    BeamMode: ''
+    MagnificationCorrection: 'Off'
+  GIS:
+    Number: 0
+  Scan:
+    Integrate: 0
+  EScan:
+    Scan: PIA 3.0
+    InternalScan: true
+    Dwell: 2.0e-05
+    PixelWidth: 3.3724e-09
+    PixelHeight: 3.3724e-09
+    HorFieldsize: 1.036e-05
+    VerFieldsize: 6.90667e-06
+    FrameTime: 163.94
+    Mainslock: 'On'
+  Specimen:
+    Temperature: ''
+    SpecimenCurrent: -1.81555e-09
+    CryoShieldTemperature: ''
+    CryoStageTemperature: ''
+  Detectors:
+    Number: 1
+    Mode: Custom
+  CBS:
+    Contrast: 73.2103
+    Brightness: 24.721
+    Signal: BSE
+    Mix: 100
+    ContrastDB: 72.8077
+    BrightnessDB: 24.721
+    Setting: C+D
+    MinimumDwellTime: ''
+  Accessories:
+    Number: 0
+  EBeamDeceleration:
+    ModeOn: 'Off'
+    ImmersionRatio: 1
+  PrivateFei:
+    BitShift: 0
+    DataBarSelected: DateTime Label MicronBar det HV mag HFW WD PW
+    DataBarAvailable: srot frame dwell WD PW mag HFW x y z tilt rotation pressure
+      filter det DateTime mode driftCorr zoom spot UseCase EasyLift rot curr HV imRatio
+      bias Aperture Label MicronBar
+    DatabarHeight: 0
+  NanochemixNozzle:
+    State: None
+  NanochemixGas1:
+    Name: ''
+    State: None
+    ActualPressure: 0
+    TargetPressure: 0
+    ActualTemperature: 0
+    TargetTemperature: 0
+  NanochemixGas2:
+    Name: ''
+    State: None
+    ActualPressure: 0
+    TargetPressure: 0
+    ActualTemperature: 0
+    TargetTemperature: 0
+  NanochemixGas3:
+    Name: ''
+    State: None
+    ActualPressure: 0
+    TargetPressure: 0
+    ActualTemperature: 0
+    TargetTemperature: 0
+  NanochemixGas4:
+    Name: ''
+    State: None
+    ActualPressure: 0
+    TargetPressure: 0
+    ActualTemperature: 0
+    TargetTemperature: 0
+  NanochemixGas5:
+    Name: ''
+    State: None
+    ActualPressure: 0
+    TargetPressure: 0
+    ActualTemperature: 0
+    TargetTemperature: 0
+  NanochemixGas6:
+    Name: ''
+    State: None
+    ActualPressure: 0
+    TargetPressure: 0
+    ActualTemperature: 0
+    TargetTemperature: 0
+  MultiGIS:
+    Count: 0
+  MultiGISUnit1:
+    Port: 0
+    NozzleState: Unknown
+  MultiGISGas1:
+    GasName: ''
+    DutyCycle: 0
+    GasState: Unknown
+  MultiGISGas2:
+    GasName: ''
+    DutyCycle: 0
+    GasState: Unknown
+  MultiGISGas3:
+    GasName: ''
+    DutyCycle: 0
+    GasState: Unknown
+  MultiGISGas4:
+    GasName: ''
+    DutyCycle: 0
+    GasState: Unknown
+  MultiGISGas5:
+    GasName: ''
+    DutyCycle: 0
+    GasState: Unknown
+  MultiGISGas6:
+    GasName: ''
+    DutyCycle: 0
+    GasState: Unknown
+  MultiGISUnit2:
+    Port: 0
+    NozzleState: Unknown
+  MultiGISUnit3:
+    Port: 0
+    NozzleState: Unknown
+  MultiGISUnit4:
+    Port: 0
+    NozzleState: Unknown
+  HiResIllumination:
+    BrightFieldIsOn: ''
+    BrightFieldValue: ''
+    DarkFieldIsOn: ''
+    DarkFieldValue: ''
+  EasyLift:
+    Rotation: 3.13153
+  HotStageMEMS:
+    HeatingCurrent: ''
+    HeatingVoltage: ''
+    TargetTemperature: ''
+    ActualTemperature: ''
+    HeatingPower: ''
+    SampleBias: ''
+    SampleResistance: ''
+  HotStage:
+    TargetTemperature: ''
+    ActualTemperature: ''
+    SampleBias: ''
+    ShieldBias: ''
+  HotStageHVHS:
+    TargetTemperature: ''
+    ActualTemperature: ''
+    SampleBias: ''
+    ShieldBias: ''
+  ColdStage:
+    TargetTemperature: ''
+    ActualTemperature: ''
+    Humidity: ''
+    SampleBias: ''
+Plane:
+  PixelDwellTime: 2.0e-05
+  PositionX: -0.0105162
+  PositionY: -0.0180638
+  PositionZ: 0.00701852
+  Rotation: 0.549999
+  Tilt: -1.17076e-06
+  TiltBeta: 0
+  PixelDwellTimeUnit: s
+  PositionXUnit: m
+  PositionYUnit: m
+  PositionZUnit: m
+  RotationUnit: rad
+  TiltUnit: rad
+  TiltBetaUnit: rad
+Pixels:
+  PhysicalSizeX: 3.3724e-09
+  PhysicalSizeY: 3.3724e-09
+  SizeX: 3072
+  SizeY: 2048
+  PhysicalSizeXUnit: m
+  PhysicalSizeYUnit: m
+MechanicalStage:
+  SpecTilt: ''
+  WorkingDistance: 0.00685358
+  ActiveStage: Bulk
+  StageRawX: -0.0105078
+  StageRawY: -0.0177057
+  StageRawZ: 0.0356023
+  StageRawR: 0.506357
+  StageRawT: -1.17076e-06
+  StageRawTb: 0
+GenericDetector:
+  Name: CBS
+XResolution: 384.0
+YResolution: 384.0
+AcquisitionSoftware:
+  Version: 20.0.0.6882
+  Name: xT
+SourceMap:
+  ImageWidth: ImageWidth
+  ImageLength: ImageLength
+  BitsPerSample: BitsPerSample
+  PhotometricInterpretation: PhotometricInterpretation
+  Channel.SamplesPerPixel: SamplesPerPixel
+  ResolutionUnit: ResolutionUnit
+  ExifTag.ImageUniqueID: ExifTag.ImageUniqueID
+  Experimenter.Date: FEI_HELIOS.User.Date
+  Experimenter.Time: FEI_HELIOS.User.Time
+  Experimenter.UserName: FEI_HELIOS.User.User
+  Experimenter.UserText: FEI_HELIOS.User.UserText
+  Experimenter.UserTextUnicode: FEI_HELIOS.User.UserTextUnicode
+  Instrument.Type: FEI_HELIOS.System.Type
+  Instrument.CatalogNumber: FEI_HELIOS.System.Dnumber
+  Instrument.Software: FEI_HELIOS.System.Software
+  Instrument.BuildNr: FEI_HELIOS.System.BuildNr
+  ElectronSource.Type: FEI_HELIOS.System.Source
+  Instrument.Column: FEI_HELIOS.System.Column
+  Instrument.FinalLens: FEI_HELIOS.System.FinalLens
+  Instrument.Chamber: FEI_HELIOS.System.Chamber
+  Instrument.Stage: FEI_HELIOS.System.Stage
+  Instrument.Pump: FEI_HELIOS.System.Pump
+  Instrument.ESEM: FEI_HELIOS.System.ESEM
+  Instrument.Aperture: FEI_HELIOS.System.Aperture
+  Instrument.Scan: FEI_HELIOS.System.Scan
+  Instrument.Acq: FEI_HELIOS.System.Acq
+  Instrument.EucWD: FEI_HELIOS.System.EucWD
+  Instrument.Model: FEI_HELIOS.System.SystemType
+  Instrument.DisplayWidth: FEI_HELIOS.System.DisplayWidth
+  Instrument.DisplayHeight: FEI_HELIOS.System.DisplayHeight
+  Image.ElectronBeamSettings.HV: FEI_HELIOS.Beam.HV
+  Image.ElectronBeamSettings.SpotIndex: FEI_HELIOS.Beam.Spot
+  Image.ElectronBeamSettings.StigmatorX: FEI_HELIOS.Beam.StigmatorX
+  Image.ElectronBeamSettings.StigmatorY: FEI_HELIOS.Beam.StigmatorY
+  Image.ElectronBeamSettings.BeamShiftX: FEI_HELIOS.Beam.BeamShiftX
+  Image.ElectronBeamSettings.BeamShiftY: FEI_HELIOS.Beam.BeamShiftY
+  Image.BeamScanSettings.Rotation: FEI_HELIOS.Beam.ScanRotation
+  Image.ElectronBeamSettings.ImageMode: FEI_HELIOS.Beam.ImageMode
+  Image.ElectronBeamSettings.FineStageBias: FEI_HELIOS.Beam.FineStageBias
+  Image.ElectronBeamSettings.Beam: FEI_HELIOS.Beam.Beam
+  Image.ElectronBeamSettings.Scan: FEI_HELIOS.Beam.Scan
+  FEI_HELIOS.EBeam.Source: FEI_HELIOS.EBeam.Source
+  FEI_HELIOS.EBeam.ColumnType: FEI_HELIOS.EBeam.ColumnType
+  FEI_HELIOS.EBeam.FinalLens: FEI_HELIOS.EBeam.FinalLens
+  FEI_HELIOS.EBeam.Acq: FEI_HELIOS.EBeam.Acq
+  Image.ElectronOpticsSettings.Aperture[0].Name: FEI_HELIOS.EBeam.Aperture
+  Image.ElectronOpticsSettings.Aperture[0].Diameter.Value: FEI_HELIOS.EBeam.ApertureDiameter
+  Image.ElectronBeamSettings.AccelerationVoltage.Value: FEI_HELIOS.EBeam.HV
+  FEI_HELIOS.EBeam.HFW: FEI_HELIOS.EBeam.HFW
+  FEI_HELIOS.EBeam.VFW: FEI_HELIOS.EBeam.VFW
+  Image.ElectronBeamSettings.WorkingDistance.Value: FEI_HELIOS.EBeam.WD
+  Image.ElectronBeamSettings.Current.Value: FEI_HELIOS.EBeam.BeamCurrent
+  FEI_HELIOS.EBeam.TiltCorrectionIsOn: FEI_HELIOS.EBeam.TiltCorrectionIsOn
+  FEI_HELIOS.EBeam.DynamicFocusIsOn: FEI_HELIOS.EBeam.DynamicFocusIsOn
+  FEI_HELIOS.EBeam.DynamicWDIsOn: FEI_HELIOS.EBeam.DynamicWDIsOn
+  FEI_HELIOS.EBeam.ScanRotation: FEI_HELIOS.EBeam.ScanRotation
+  FEI_HELIOS.EBeam.LensMode: FEI_HELIOS.EBeam.LensMode
+  FEI_HELIOS.EBeam.LensModeA: FEI_HELIOS.EBeam.LensModeA
+  FEI_HELIOS.EBeam.ATubeVoltage: FEI_HELIOS.EBeam.ATubeVoltage
+  FEI_HELIOS.EBeam.UseCase: FEI_HELIOS.EBeam.UseCase
+  FEI_HELIOS.EBeam.SemOpticalMode: FEI_HELIOS.EBeam.SemOpticalMode
+  FEI_HELIOS.EBeam.ImageMode: FEI_HELIOS.EBeam.ImageMode
+  Image.ElectronBeamSettings.SourceTilt.X: FEI_HELIOS.EBeam.SourceTiltX
+  Image.ElectronBeamSettings.SourceTilt.Y: FEI_HELIOS.EBeam.SourceTiltY
+  FEI_HELIOS.EBeam.StageX: FEI_HELIOS.EBeam.StageX
+  FEI_HELIOS.EBeam.StageY: FEI_HELIOS.EBeam.StageY
+  FEI_HELIOS.EBeam.StageZ: FEI_HELIOS.EBeam.StageZ
+  FEI_HELIOS.EBeam.StageR: FEI_HELIOS.EBeam.StageR
+  FEI_HELIOS.EBeam.StageTa: FEI_HELIOS.EBeam.StageTa
+  FEI_HELIOS.EBeam.StageTb: FEI_HELIOS.EBeam.StageTb
+  Image.ElectronBeamSettings.Stigmator.X: FEI_HELIOS.EBeam.StigmatorX
+  Image.ElectronBeamSettings.Stigmator.Y: FEI_HELIOS.EBeam.StigmatorY
+  Image.ElectronBeamSettings.Shift.X: FEI_HELIOS.EBeam.BeamShiftX
+  Image.ElectronBeamSettings.Shift.Y: FEI_HELIOS.EBeam.BeamShiftY
+  FEI_HELIOS.EBeam.EucWD: FEI_HELIOS.EBeam.EucWD
+  Image.ElectronBeamSettings.EmissionCurrent.Value: FEI_HELIOS.EBeam.EmissionCurrent
+  FEI_HELIOS.EBeam.TiltCorrectionAngle: FEI_HELIOS.EBeam.TiltCorrectionAngle
+  FEI_HELIOS.EBeam.PreTilt: FEI_HELIOS.EBeam.PreTilt
+  FEI_HELIOS.EBeam.WehneltBias: FEI_HELIOS.EBeam.WehneltBias
+  FEI_HELIOS.EBeam.BeamMode: FEI_HELIOS.EBeam.BeamMode
+  FEI_HELIOS.EBeam.MagnificationCorrection: FEI_HELIOS.EBeam.MagnificationCorrection
+  FEI_HELIOS.GIS.Number: FEI_HELIOS.GIS.Number
+  Image.BeamScanSettings.InternalScan: FEI_HELIOS.Scan.InternalScan
+  Plane.PixelDwellTime: FEI_HELIOS.Scan.Dwelltime
+  Pixels.PhysicalSizeX: FEI_HELIOS.Scan.PixelWidth
+  Pixels.PhysicalSizeY: FEI_HELIOS.Scan.PixelHeight
+  Image.BeamScanSettings.FieldOfView.X.Value: FEI_HELIOS.Scan.HorFieldsize
+  Image.BeamScanSettings.FieldOfView.Y.Value: FEI_HELIOS.Scan.VerFieldsize
+  Image.BeamScanSettings.Average: FEI_HELIOS.Scan.Average
+  FEI_HELIOS.Scan.Integrate: FEI_HELIOS.Scan.Integrate
+  Image.BeamScanSettings.FrameTime: FEI_HELIOS.Scan.FrameTime
+  FEI_HELIOS.EScan.Scan: FEI_HELIOS.EScan.Scan
+  FEI_HELIOS.EScan.InternalScan: FEI_HELIOS.EScan.InternalScan
+  FEI_HELIOS.EScan.Dwell: FEI_HELIOS.EScan.Dwell
+  FEI_HELIOS.EScan.PixelWidth: FEI_HELIOS.EScan.PixelWidth
+  FEI_HELIOS.EScan.PixelHeight: FEI_HELIOS.EScan.PixelHeight
+  FEI_HELIOS.EScan.HorFieldsize: FEI_HELIOS.EScan.HorFieldsize
+  FEI_HELIOS.EScan.VerFieldsize: FEI_HELIOS.EScan.VerFieldsize
+  FEI_HELIOS.EScan.FrameTime: FEI_HELIOS.EScan.FrameTime
+  Image.BeamScanSettings.LineTime: FEI_HELIOS.EScan.LineTime
+  FEI_HELIOS.EScan.Mainslock: FEI_HELIOS.EScan.Mainslock
+  Image.BeamScanSettings.Integration[0].Unit:
+  - FEI_HELIOS.EScan.LineIntegration
+  Image.BeamScanSettings.Integration[0].Number: FEI_HELIOS.EScan.LineIntegration
+  Image.BeamScanSettings.LineInterlacing: FEI_HELIOS.EScan.ScanInterlacing
+  Plane.PositionX: FEI_HELIOS.Stage.StageX
+  Plane.PositionY: FEI_HELIOS.Stage.StageY
+  Plane.PositionZ: FEI_HELIOS.Stage.StageZ
+  Plane.Rotation: FEI_HELIOS.Stage.StageR
+  Plane.Tilt: FEI_HELIOS.Stage.StageT
+  Plane.TiltBeta: FEI_HELIOS.Stage.StageTb
+  MechanicalStage.SpecTilt: FEI_HELIOS.Stage.SpecTilt
+  MechanicalStage.WorkingDistance: FEI_HELIOS.Stage.WorkingDistance
+  MechanicalStage.ActiveStage: FEI_HELIOS.Stage.ActiveStage
+  MechanicalStage.StageRawX: FEI_HELIOS.Stage.StageRawX
+  MechanicalStage.StageRawY: FEI_HELIOS.Stage.StageRawY
+  MechanicalStage.StageRawZ: FEI_HELIOS.Stage.StageRawZ
+  MechanicalStage.StageRawR: FEI_HELIOS.Stage.StageRawR
+  MechanicalStage.StageRawT: FEI_HELIOS.Stage.StageRawT
+  MechanicalStage.StageRawTb: FEI_HELIOS.Stage.StageRawTb
+  Image.Corrections.Contrast: FEI_HELIOS.Image.DigitalContrast
+  Image.Corrections.Brightness: FEI_HELIOS.Image.DigitalBrightness
+  Image.Corrections.Gamma: FEI_HELIOS.Image.DigitalGamma
+  Image.Average: FEI_HELIOS.Image.Average
+  Image.Integrate: FEI_HELIOS.Image.Integrate
+  Pixels.SizeX: FEI_HELIOS.Image.ResolutionX
+  Pixels.SizeY: FEI_HELIOS.Image.ResolutionY
+  Image.DriftCorrected: FEI_HELIOS.Image.DriftCorrected
+  Image.ZoomFactor: FEI_HELIOS.Image.ZoomFactor
+  Image.ZoomPanX: FEI_HELIOS.Image.ZoomPanX
+  Image.ZoomPanY: FEI_HELIOS.Image.ZoomPanY
+  Image.MagCanvasRealWidth: FEI_HELIOS.Image.MagCanvasRealWidth
+  Image.MagnificationMode: FEI_HELIOS.Image.MagnificationMode
+  Image.ScreenMagCanvasRealWidth: FEI_HELIOS.Image.ScreenMagCanvasRealWidth
+  Image.ScreenMagnificationMode: FEI_HELIOS.Image.ScreenMagnificationMode
+  Image.PostProcessing: FEI_HELIOS.Image.PostProcessing
+  Image.Transformation: FEI_HELIOS.Image.Transformation
+  Instrument.Vacuum.SampleVacuum: FEI_HELIOS.Vacuum.ChPressure
+  Instrument.Vacuum.Gas: FEI_HELIOS.Vacuum.Gas
+  Instrument.Vacuum.VacuumMode: FEI_HELIOS.Vacuum.UserMode
+  Instrument.Vacuum.Humidity: FEI_HELIOS.Vacuum.Humidity
+  FEI_HELIOS.Specimen.Temperature: FEI_HELIOS.Specimen.Temperature
+  FEI_HELIOS.Specimen.SpecimenCurrent: FEI_HELIOS.Specimen.SpecimenCurrent
+  FEI_HELIOS.Specimen.CryoShieldTemperature: FEI_HELIOS.Specimen.CryoShieldTemperature
+  FEI_HELIOS.Specimen.CryoStageTemperature: FEI_HELIOS.Specimen.CryoStageTemperature
+  FEI_HELIOS.Detectors.Number: FEI_HELIOS.Detectors.Number
+  GenericDetector.Name: FEI_HELIOS.Detectors.Name
+  FEI_HELIOS.Detectors.Mode: FEI_HELIOS.Detectors.Mode
+  FEI_HELIOS.CBS.Contrast: FEI_HELIOS.CBS.Contrast
+  FEI_HELIOS.CBS.Brightness: FEI_HELIOS.CBS.Brightness
+  FEI_HELIOS.CBS.Signal: FEI_HELIOS.CBS.Signal
+  FEI_HELIOS.CBS.Mix: FEI_HELIOS.CBS.Mix
+  FEI_HELIOS.CBS.ContrastDB: FEI_HELIOS.CBS.ContrastDB
+  FEI_HELIOS.CBS.BrightnessDB: FEI_HELIOS.CBS.BrightnessDB
+  FEI_HELIOS.CBS.Setting: FEI_HELIOS.CBS.Setting
+  FEI_HELIOS.CBS.MinimumDwellTime: FEI_HELIOS.CBS.MinimumDwellTime
+  FEI_HELIOS.Accessories.Number: FEI_HELIOS.Accessories.Number
+  FEI_HELIOS.EBeamDeceleration.ModeOn: FEI_HELIOS.EBeamDeceleration.ModeOn
+  Image.ElectronBeamSettings.LandingEnergy.Value: FEI_HELIOS.EBeamDeceleration.LandingEnergy
+  FEI_HELIOS.EBeamDeceleration.ImmersionRatio: FEI_HELIOS.EBeamDeceleration.ImmersionRatio
+  Image.SamplePositioningSettings.Bias: FEI_HELIOS.EBeamDeceleration.StageBias
+  FEI_HELIOS.PrivateFei.BitShift: FEI_HELIOS.PrivateFei.BitShift
+  FEI_HELIOS.PrivateFei.DataBarSelected: FEI_HELIOS.PrivateFei.DataBarSelected
+  FEI_HELIOS.PrivateFei.DataBarAvailable: FEI_HELIOS.PrivateFei.DataBarAvailable
+  FEI_HELIOS.PrivateFei.DatabarHeight: FEI_HELIOS.PrivateFei.DatabarHeight
+  FEI_HELIOS.NanochemixNozzle.State: FEI_HELIOS.NanochemixNozzle.State
+  FEI_HELIOS.NanochemixGas1.Name: FEI_HELIOS.NanochemixGas1.Name
+  FEI_HELIOS.NanochemixGas1.State: FEI_HELIOS.NanochemixGas1.State
+  FEI_HELIOS.NanochemixGas1.ActualPressure: FEI_HELIOS.NanochemixGas1.ActualPressure
+  FEI_HELIOS.NanochemixGas1.TargetPressure: FEI_HELIOS.NanochemixGas1.TargetPressure
+  FEI_HELIOS.NanochemixGas1.ActualTemperature: FEI_HELIOS.NanochemixGas1.ActualTemperature
+  FEI_HELIOS.NanochemixGas1.TargetTemperature: FEI_HELIOS.NanochemixGas1.TargetTemperature
+  FEI_HELIOS.NanochemixGas2.Name: FEI_HELIOS.NanochemixGas2.Name
+  FEI_HELIOS.NanochemixGas2.State: FEI_HELIOS.NanochemixGas2.State
+  FEI_HELIOS.NanochemixGas2.ActualPressure: FEI_HELIOS.NanochemixGas2.ActualPressure
+  FEI_HELIOS.NanochemixGas2.TargetPressure: FEI_HELIOS.NanochemixGas2.TargetPressure
+  FEI_HELIOS.NanochemixGas2.ActualTemperature: FEI_HELIOS.NanochemixGas2.ActualTemperature
+  FEI_HELIOS.NanochemixGas2.TargetTemperature: FEI_HELIOS.NanochemixGas2.TargetTemperature
+  FEI_HELIOS.NanochemixGas3.Name: FEI_HELIOS.NanochemixGas3.Name
+  FEI_HELIOS.NanochemixGas3.State: FEI_HELIOS.NanochemixGas3.State
+  FEI_HELIOS.NanochemixGas3.ActualPressure: FEI_HELIOS.NanochemixGas3.ActualPressure
+  FEI_HELIOS.NanochemixGas3.TargetPressure: FEI_HELIOS.NanochemixGas3.TargetPressure
+  FEI_HELIOS.NanochemixGas3.ActualTemperature: FEI_HELIOS.NanochemixGas3.ActualTemperature
+  FEI_HELIOS.NanochemixGas3.TargetTemperature: FEI_HELIOS.NanochemixGas3.TargetTemperature
+  FEI_HELIOS.NanochemixGas4.Name: FEI_HELIOS.NanochemixGas4.Name
+  FEI_HELIOS.NanochemixGas4.State: FEI_HELIOS.NanochemixGas4.State
+  FEI_HELIOS.NanochemixGas4.ActualPressure: FEI_HELIOS.NanochemixGas4.ActualPressure
+  FEI_HELIOS.NanochemixGas4.TargetPressure: FEI_HELIOS.NanochemixGas4.TargetPressure
+  FEI_HELIOS.NanochemixGas4.ActualTemperature: FEI_HELIOS.NanochemixGas4.ActualTemperature
+  FEI_HELIOS.NanochemixGas4.TargetTemperature: FEI_HELIOS.NanochemixGas4.TargetTemperature
+  FEI_HELIOS.NanochemixGas5.Name: FEI_HELIOS.NanochemixGas5.Name
+  FEI_HELIOS.NanochemixGas5.State: FEI_HELIOS.NanochemixGas5.State
+  FEI_HELIOS.NanochemixGas5.ActualPressure: FEI_HELIOS.NanochemixGas5.ActualPressure
+  FEI_HELIOS.NanochemixGas5.TargetPressure: FEI_HELIOS.NanochemixGas5.TargetPressure
+  FEI_HELIOS.NanochemixGas5.ActualTemperature: FEI_HELIOS.NanochemixGas5.ActualTemperature
+  FEI_HELIOS.NanochemixGas5.TargetTemperature: FEI_HELIOS.NanochemixGas5.TargetTemperature
+  FEI_HELIOS.NanochemixGas6.Name: FEI_HELIOS.NanochemixGas6.Name
+  FEI_HELIOS.NanochemixGas6.State: FEI_HELIOS.NanochemixGas6.State
+  FEI_HELIOS.NanochemixGas6.ActualPressure: FEI_HELIOS.NanochemixGas6.ActualPressure
+  FEI_HELIOS.NanochemixGas6.TargetPressure: FEI_HELIOS.NanochemixGas6.TargetPressure
+  FEI_HELIOS.NanochemixGas6.ActualTemperature: FEI_HELIOS.NanochemixGas6.ActualTemperature
+  FEI_HELIOS.NanochemixGas6.TargetTemperature: FEI_HELIOS.NanochemixGas6.TargetTemperature
+  FEI_HELIOS.MultiGIS.Count: FEI_HELIOS.MultiGIS.Count
+  FEI_HELIOS.MultiGISUnit1.Port: FEI_HELIOS.MultiGISUnit1.Port
+  FEI_HELIOS.MultiGISUnit1.NozzleState: FEI_HELIOS.MultiGISUnit1.NozzleState
+  FEI_HELIOS.MultiGISGas1.GasName: FEI_HELIOS.MultiGISGas1.GasName
+  FEI_HELIOS.MultiGISGas1.DutyCycle: FEI_HELIOS.MultiGISGas1.DutyCycle
+  FEI_HELIOS.MultiGISGas1.GasState: FEI_HELIOS.MultiGISGas1.GasState
+  FEI_HELIOS.MultiGISGas2.GasName: FEI_HELIOS.MultiGISGas2.GasName
+  FEI_HELIOS.MultiGISGas2.DutyCycle: FEI_HELIOS.MultiGISGas2.DutyCycle
+  FEI_HELIOS.MultiGISGas2.GasState: FEI_HELIOS.MultiGISGas2.GasState
+  FEI_HELIOS.MultiGISGas3.GasName: FEI_HELIOS.MultiGISGas3.GasName
+  FEI_HELIOS.MultiGISGas3.DutyCycle: FEI_HELIOS.MultiGISGas3.DutyCycle
+  FEI_HELIOS.MultiGISGas3.GasState: FEI_HELIOS.MultiGISGas3.GasState
+  FEI_HELIOS.MultiGISGas4.GasName: FEI_HELIOS.MultiGISGas4.GasName
+  FEI_HELIOS.MultiGISGas4.DutyCycle: FEI_HELIOS.MultiGISGas4.DutyCycle
+  FEI_HELIOS.MultiGISGas4.GasState: FEI_HELIOS.MultiGISGas4.GasState
+  FEI_HELIOS.MultiGISGas5.GasName: FEI_HELIOS.MultiGISGas5.GasName
+  FEI_HELIOS.MultiGISGas5.DutyCycle: FEI_HELIOS.MultiGISGas5.DutyCycle
+  FEI_HELIOS.MultiGISGas5.GasState: FEI_HELIOS.MultiGISGas5.GasState
+  FEI_HELIOS.MultiGISGas6.GasName: FEI_HELIOS.MultiGISGas6.GasName
+  FEI_HELIOS.MultiGISGas6.DutyCycle: FEI_HELIOS.MultiGISGas6.DutyCycle
+  FEI_HELIOS.MultiGISGas6.GasState: FEI_HELIOS.MultiGISGas6.GasState
+  FEI_HELIOS.MultiGISUnit2.Port: FEI_HELIOS.MultiGISUnit2.Port
+  FEI_HELIOS.MultiGISUnit2.NozzleState: FEI_HELIOS.MultiGISUnit2.NozzleState
+  FEI_HELIOS.MultiGISUnit3.Port: FEI_HELIOS.MultiGISUnit3.Port
+  FEI_HELIOS.MultiGISUnit3.NozzleState: FEI_HELIOS.MultiGISUnit3.NozzleState
+  FEI_HELIOS.MultiGISUnit4.Port: FEI_HELIOS.MultiGISUnit4.Port
+  FEI_HELIOS.MultiGISUnit4.NozzleState: FEI_HELIOS.MultiGISUnit4.NozzleState
+  FEI_HELIOS.HiResIllumination.BrightFieldIsOn: FEI_HELIOS.HiResIllumination.BrightFieldIsOn
+  FEI_HELIOS.HiResIllumination.BrightFieldValue: FEI_HELIOS.HiResIllumination.BrightFieldValue
+  FEI_HELIOS.HiResIllumination.DarkFieldIsOn: FEI_HELIOS.HiResIllumination.DarkFieldIsOn
+  FEI_HELIOS.HiResIllumination.DarkFieldValue: FEI_HELIOS.HiResIllumination.DarkFieldValue
+  FEI_HELIOS.EasyLift.Rotation: FEI_HELIOS.EasyLift.Rotation
+  FEI_HELIOS.HotStageMEMS.HeatingCurrent: FEI_HELIOS.HotStageMEMS.HeatingCurrent
+  FEI_HELIOS.HotStageMEMS.HeatingVoltage: FEI_HELIOS.HotStageMEMS.HeatingVoltage
+  FEI_HELIOS.HotStageMEMS.TargetTemperature: FEI_HELIOS.HotStageMEMS.TargetTemperature
+  FEI_HELIOS.HotStageMEMS.ActualTemperature: FEI_HELIOS.HotStageMEMS.ActualTemperature
+  FEI_HELIOS.HotStageMEMS.HeatingPower: FEI_HELIOS.HotStageMEMS.HeatingPower
+  FEI_HELIOS.HotStageMEMS.SampleBias: FEI_HELIOS.HotStageMEMS.SampleBias
+  FEI_HELIOS.HotStageMEMS.SampleResistance: FEI_HELIOS.HotStageMEMS.SampleResistance
+  FEI_HELIOS.HotStage.TargetTemperature: FEI_HELIOS.HotStage.TargetTemperature
+  FEI_HELIOS.HotStage.ActualTemperature: FEI_HELIOS.HotStage.ActualTemperature
+  FEI_HELIOS.HotStage.SampleBias: FEI_HELIOS.HotStage.SampleBias
+  FEI_HELIOS.HotStage.ShieldBias: FEI_HELIOS.HotStage.ShieldBias
+  FEI_HELIOS.HotStageHVHS.TargetTemperature: FEI_HELIOS.HotStageHVHS.TargetTemperature
+  FEI_HELIOS.HotStageHVHS.ActualTemperature: FEI_HELIOS.HotStageHVHS.ActualTemperature
+  FEI_HELIOS.HotStageHVHS.SampleBias: FEI_HELIOS.HotStageHVHS.SampleBias
+  FEI_HELIOS.HotStageHVHS.ShieldBias: FEI_HELIOS.HotStageHVHS.ShieldBias
+  FEI_HELIOS.ColdStage.TargetTemperature: FEI_HELIOS.ColdStage.TargetTemperature
+  FEI_HELIOS.ColdStage.ActualTemperature: FEI_HELIOS.ColdStage.ActualTemperature
+  FEI_HELIOS.ColdStage.Humidity: FEI_HELIOS.ColdStage.Humidity
+  FEI_HELIOS.ColdStage.SampleBias: FEI_HELIOS.ColdStage.SampleBias
+  Image.BeamScanSettings.RotationUnit:
+  - FEI_HELIOS.Beam.ScanRotation
+  Image.ElectronOpticsSettings.Aperture[0].Diameter.Unit:
+  - FEI_HELIOS.EBeam.ApertureDiameter
+  Image.ElectronBeamSettings.AccelerationVoltage.Unit:
+  - FEI_HELIOS.EBeam.HV
+  Image.ElectronBeamSettings.WorkingDistance.Unit:
+  - FEI_HELIOS.EBeam.WD
+  Image.ElectronBeamSettings.Current.Unit:
+  - FEI_HELIOS.EBeam.BeamCurrent
+  Image.ElectronBeamSettings.EmissionCurrent.Unit:
+  - FEI_HELIOS.EBeam.EmissionCurrent
+  Plane.PixelDwellTimeUnit:
+  - FEI_HELIOS.Scan.Dwelltime
+  Pixels.PhysicalSizeXUnit:
+  - FEI_HELIOS.Scan.PixelWidth
+  Pixels.PhysicalSizeYUnit:
+  - FEI_HELIOS.Scan.PixelHeight
+  Image.BeamScanSettings.FieldOfView.X.Unit:
+  - FEI_HELIOS.Scan.HorFieldsize
+  Image.BeamScanSettings.FieldOfView.Y.Unit:
+  - FEI_HELIOS.Scan.VerFieldsize
+  Image.BeamScanSettings.FrameTimeUnit:
+  - FEI_HELIOS.Scan.FrameTime
+  Image.BeamScanSettings.LineTimeUnit:
+  - FEI_HELIOS.EScan.LineTime
+  Plane.PositionXUnit:
+  - FEI_HELIOS.Stage.StageX
+  Plane.PositionYUnit:
+  - FEI_HELIOS.Stage.StageY
+  Plane.PositionZUnit:
+  - FEI_HELIOS.Stage.StageZ
+  Plane.RotationUnit:
+  - FEI_HELIOS.Stage.StageR
+  Plane.TiltUnit:
+  - FEI_HELIOS.Stage.StageT
+  Plane.TiltBetaUnit:
+  - FEI_HELIOS.Stage.StageTb
+  Image.ElectronBeamSettings.LandingEnergy.Unit:
+  - FEI_HELIOS.EBeamDeceleration.LandingEnergy
+  Image.SamplePositioningSettings.BiasUnit:
+  - FEI_HELIOS.EBeamDeceleration.StageBias
+  Image.AcquisitionDate:
+  - FEI_HELIOS.PrivateFei.TimeOfCreation
+  XResolution:
+  - XResolution[0]
+  - XResolution[1]
+  YResolution:
+  - YResolution[0]
+  - YResolution[1]
+  AcquisitionSoftware.Version:
+  - FEI_HELIOS.System.Software
+  AcquisitionSoftware.Name:
+  - FEI_HELIOS.System.Software

@@ -118,6 +118,10 @@ Plane:
     Rotation: 48.78552308075
     PositionMUnit: mm
     PositionM: 9.77187154931899
+  NominalSliceDepth: 0.020134396338976
+  SliceDepth: 0.0415243581249126
+  NominalSliceDepthUnit: µm
+  SliceDepthUnit: µm
 FibicsXML:
   Fibics:
     BeamInfo:
@@ -151,9 +155,7 @@ FibicsXML:
         ZIndex: 1
         FIBLineNo: 0
         EndFIBLineNo: -1
-        NominalZPos: 0.020134396338976
         FIBLineSpacing: 0
-        ZPos: 0.0415243581249126
         FIBDriftX: 0
         FIBDriftY: 0.0213899617859366
         FIBDriftConfidence: 0
@@ -298,9 +300,9 @@ SourceMap:
   FibicsXML.Fibics.ATLAS3D.Slice.ZIndex: FibicsXML.Fibics.ATLAS3D.Slice.ZIndex
   FibicsXML.Fibics.ATLAS3D.Slice.FIBLineNo: FibicsXML.Fibics.ATLAS3D.Slice.FIBLineNo
   FibicsXML.Fibics.ATLAS3D.Slice.EndFIBLineNo: FibicsXML.Fibics.ATLAS3D.Slice.EndFIBLineNo
-  FibicsXML.Fibics.ATLAS3D.Slice.NominalZPos: FibicsXML.Fibics.ATLAS3D.Slice.NominalZPos
+  Plane.NominalSliceDepth: FibicsXML.Fibics.ATLAS3D.Slice.NominalZPos
   FibicsXML.Fibics.ATLAS3D.Slice.FIBLineSpacing: FibicsXML.Fibics.ATLAS3D.Slice.FIBLineSpacing
-  FibicsXML.Fibics.ATLAS3D.Slice.ZPos: FibicsXML.Fibics.ATLAS3D.Slice.ZPos
+  Plane.SliceDepth: FibicsXML.Fibics.ATLAS3D.Slice.ZPos
   FibicsXML.Fibics.ATLAS3D.Slice.FIBDriftX: FibicsXML.Fibics.ATLAS3D.Slice.FIBDriftX
   FibicsXML.Fibics.ATLAS3D.Slice.FIBDriftY: FibicsXML.Fibics.ATLAS3D.Slice.FIBDriftY
   FibicsXML.Fibics.ATLAS3D.Slice.FIBDriftConfidence: FibicsXML.Fibics.ATLAS3D.Slice.FIBDriftConfidence
@@ -320,6 +322,10 @@ SourceMap:
   FibicsXML.Fibics.version: FibicsXML.Fibics.version
   Image.SamplePositioningSettings.BiasUnit:
   - FibicsXML.Fibics.StageBias.Volts
+  Plane.NominalSliceDepthUnit:
+  - FibicsXML.Fibics.ATLAS3D.Slice.NominalZPos
+  Plane.SliceDepthUnit:
+  - FibicsXML.Fibics.ATLAS3D.Slice.ZPos
   GenericDetector.ID:
   - FibicsXML.Fibics.Image.Detector
   LightPath.GenericDetectorSettings.ID:

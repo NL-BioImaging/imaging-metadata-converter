@@ -1,0 +1,3990 @@
+NewSubfileType: UNDEFINED
+ImageWidth: 1024
+ImageLength: 768
+BitsPerSample:
+- 8
+- 8
+- 8
+PhotometricInterpretation: RGB
+Channel:
+  SamplesPerPixel: 3
+ResolutionUnit: NONE
+CZ_SEM:
+  ? ''
+  : - 0
+    - 0
+    - 0
+    - 2.233e-07
+    - 500.0
+    - 6
+    - 10000.0
+    - 2.289
+    - 2.0e-07
+    - 0.009934848
+    - 1
+    - 2.233e-07
+    - 500.0
+    - 6
+    - 10000.0
+    - 2.289
+    - 2.0e-07
+    - 0.009934848
+    - 2
+    - 2.233e-07
+    - 500.0
+    - 6
+    - 10000.0
+    - 2.289
+    - 2.0e-07
+    - 0.009934848
+    - 3
+    - 2.233e-07
+    - 500.0
+    - 6
+    - 10000.0
+    - 2.289
+    - 2.0e-07
+    - 0.009934848
+    - 632
+  dp_ehtcommsfail:
+  - EHT Comms Fail
+  - false
+  dp_newfilament:
+  - New Filament
+  - false
+  dp_anode:
+  - Anode Spacer
+  - High KV
+  dp_filament_type:
+  - Filament Type
+  - FE FEI
+  dp_optimode:
+  - OptiBeam Mode
+  - Resolution
+  dp_optiresmode:
+  - OptiBeam Res Mode
+  - manual
+  dp_optibeam:
+  - OptiBeam Is
+  - false
+  dp_stigbalance:
+  - Stig Balance
+  - false
+  dp_zoom:
+  - Zoom
+  - false
+  dp_aperture_state:
+  - Aperture
+  - Clean
+  dp_opt_aperture:
+  - Opt.Aperture
+  - 2
+  dp_aperture:
+  - Aperture No.
+  dp_dynfocus:
+  - Dyn.Focus
+  - false
+  dp_beam_blanked:
+  - Beam Blanked
+  - true
+  dp_stage_is:
+  - Stage Is
+  - Idle
+  dp_stage_init:
+  - Stage Initialised
+  - true
+  dp_out_dev:
+  - Output dev
+  - 19/21 inch display
+  dp_mag_cal:
+  - Mag State
+  - calibrated
+  dp_pixel_size:
+  - Pix Size state
+  - calibrated
+  dp_eht_vac_ready:
+  - EHT Vac ready
+  - true
+  dp_eht_reset:
+  - EHT spurious reset
+  - false
+  dp_eht_tripped:
+  - EHT tripped
+  - false
+  dp_fil_blown:
+  - Filament blown
+  - false
+  dp_display_channels:
+  - Channels
+  - ''
+  dp_line_scan:
+  - Line Scan
+  - false
+  dp_spot:
+  - Spot
+  - false
+  dp_windowing:
+  - Windowing
+  - false
+  dp_vent_inhibited:
+  - Venting inhibited
+  - true
+  dp_gate_valve:
+  - WDX Gate valve
+  - Closed
+  dp_4qbsd:
+  - BSD
+  - Present
+  dp_4qbsd_gain:
+  - BSD Gain
+  - High
+  dp_4qbsd_visible:
+  - BSD Fast
+  - false
+  dp_4qbsd_q4:
+  - Q4
+  - Normal
+  dp_4qbsd_q3:
+  - Q3
+  - Normal
+  dp_4qbsd_q2:
+  - Q2
+  - Normal
+  dp_4qbsd_q1:
+  - Q1
+  - Normal
+  dp_gate_valve_position:
+  - WDX Gate Valve posn
+  - OK
+  dp_auto_video:
+  - Auto BC
+  - false
+  dp_invert:
+  - Invert A
+  - false
+  dp_mixing:
+  - Mixing
+  - false
+  dp_detector_channel:
+  - Signal A
+  dp_zone:
+  - Zone
+  - 0
+  dp_image_store:
+  - Store resolution
+  - 1024 * 768
+  dp_stage_tilted:
+  - Stage Tilt
+  - in X
+  dp_z1:
+  - Zone 1
+  - Frozen
+  dp_z0:
+  - Zone 0
+  - Frozen
+  dp_freeze_status:
+  - Freeze
+  - Idle
+  dp_freeze_on:
+  - Freeze on
+  - End Frame
+  dp_channel:
+  - Display
+  - 0
+  dp_right_frozen:
+  - Right Frozen
+  - true
+  dp_column_type:
+  - Column
+  - 1500
+  dp_tilted:
+  - Stage Tilted
+  - false
+  dp_vent_invalid_reason:
+  - Vent inhibit
+  - Beam Present
+  dp_scint:
+  - Scint.
+  - true
+  dp_scan_orthog:
+  - Scan Orthog
+  - true
+  dp_scan_rot:
+  - Scan Rot
+  - false
+  dp_tilt_correction:
+  - Tilt Corrn.
+  - false
+  dp_implied_invert:
+  - Invert B
+  - false
+  dp_implied_detector:
+  - Signal B
+  - BSD
+  dp_main_detector:
+  - Control
+  - Signal A
+  dp_best_aperture:
+  - Best Aperture
+  - true
+  dp_column_isolated:
+  - Column Isolated
+  - false
+  dp_c3_rot_sign:
+  - C3 Rotn Sign
+  - +
+  dp_scm_range:
+  - SCM range
+  - 3->10 pA
+  dp_calibration:
+  - Calibration
+  - Disabled
+  dp_ext_scan_control:
+  - Ext.Scan Control
+  - false
+  dp_all_zones:
+  - All Zones
+  - false
+  dp_mag_range:
+  - Mag Range
+  - 2
+  dp_stage_angle:
+  - Stage Angle corrn.
+  - true
+  dp_c3_rot_correction:
+  - C3 Rot Corrn.
+  - true
+  dp_low_mag:
+  - Low Mag
+  - false
+  dp_monitor:
+  - Monitor
+  - 19/21 inch
+  dp_conjugate:
+  - OptiBeam conjugate
+  - false
+  dp_column_mode:
+  - Column Mode
+  - Crossover Free
+  dp_frozen:
+  - Image
+  - Frozen
+  dp_lut_mode:
+  - Display LUT mode
+  - Normal
+  dp_saturate_at:
+  - Saturate at
+  - First Peak
+  dp_freeze_blanks:
+  - Freeze Blanks
+  - true
+  dp_output_reduction:
+  - Output Reduction
+  - 1
+  dp_image_detect:
+  - Image Detect
+  - Black
+  dp_extractor_trip:
+  - Extractor Trip
+  - false
+  dp_ebbu_mode:
+  - Beam Blanker Mode
+  - Blanked
+  dp_crosshairs:
+  - Crosshairs
+  - false
+  dp_fixed_aperture:
+  - VP Aperture
+  - false
+  dp_track_z:
+  - Track Z
+  - true
+  dp_sem:
+  - Sem
+  - Ultra 55
+  dp_supervisor:
+  - Supervisor
+  - Disabled
+  dp_user_mag_cal:
+  - User Calibration
+  - false
+  dp_condenser:
+  - Condenser Normal
+  - Normal
+  dp_input_lut_mode:
+  - Input LUT Mode
+  - Transparent
+  dp_scangen:
+  - Scan Gen
+  - Present
+  dp_dwell_time:
+  - Dwell Time
+  dp_user:
+  - User
+  - Idle
+  dp_scm_status:
+  - SCM Status
+  - false
+  dp_partial_vent:
+  - Partial Vent on Standby
+  - false
+  dp_compucentric_mode:
+  - Compuc. Mode
+  - false
+  dp_water_ok:
+  - Water OK
+  - true
+  dp_use_ref_mag:
+  - Reference Mag
+  - Polaroid 545
+  dp_sample_holder:
+  - Sample Holder
+  - Carousel 9x 6.5mm
+  dp_vpse:
+  - VPSE detector
+  - Absent
+  dp_scangen_type:
+  - ScanGen Type
+  - L-REM
+  dp_frame_grabber:
+  - Frame Grabber
+  - Matrix Titan
+  dp_bsd_auto:
+  - BSD Auto Range
+  - false
+  dp_electron_counting:
+  - Electron Counting
+  - false
+  dp_fib_present:
+  - FIB Present
+  - false
+  dp_high_current:
+  - High Current
+  - true
+  dp_flood_state:
+  - Flood State
+  - Idle
+  dp_humidity_valve:
+  - Humidity Valve
+  - Closed
+  dp_dual_monitor:
+  - Dual Monitor
+  - false
+  dp_fixed_aperture2:
+  - EP Aperture
+  - None fitted
+  dp_mains_sync:
+  - Mains Sync
+  - Single Edge
+  dp_fib_mill_probe:
+  - FIB Milling Probe
+  - Undefined
+  dp_fib_image_probe:
+  - FIB Image Probe
+  - Undefined
+  dp_fib_probe:
+  - FIB Probe
+  - Undefined
+  dp_fib_blanked:
+  - FIB Blanked
+  - false
+  dp_fib_mode:
+  - FIB Mode
+  - Imaging
+  dp_fast_mode:
+  - Fast Mode
+  - false
+  dp_condenser_reversed:
+  - Condenser Reversed
+  - true
+  dp_peltier:
+  - Peltier
+  - false
+  dp_final_lens:
+  - Final Lens
+  - '1500: Gemini'
+  dp_cls_valve:
+  - C.L.S.Valve
+  - Closed
+  dp_fib_suppressor:
+  - FIB Suppressor is
+  - Absent
+  dp_dc_sem_state:
+  - Sem drift status
+  - Not Available
+  dp_image_saved:
+  - Image saved
+  - false
+  dp_fib_gun_valve:
+  - FIB Gun Valve
+  - Closed
+  dp_fib_lock_mag:
+  - FIB Lock Mags
+  - false
+  dp_fib_scan:
+  - FIB Scan
+  - Continuous
+  dp_ep_mode:
+  - EP Gas
+  - Air
+  dp_stem_auto:
+  - STEM Auto
+  - false
+  dp_stem_gain:
+  - STEM Gain
+  - Low
+  dp_stem_fast:
+  - STEM Fast
+  - false
+  dp_stem_q3:
+  - STEM Q3
+  - false
+  dp_stem_q2:
+  - STEM Q2
+  - false
+  dp_stem_q1:
+  - STEM Q1
+  - false
+  dp_field_mode:
+  - Field Mode
+  - false
+  dp_end_detection:
+  - End Detection
+  - false
+  dp_use_epd:
+  - Use End Point Detection
+  - false
+  dp_fib_extractor_conflict:
+  - FIB Extractor Conflict
+  - false
+  dp_large_beamshift:
+  - Large Beam Shift
+  - false
+  dp_user_level:
+  - User Level
+  - Novice
+  dp_fisheye_mode:
+  - Fisheye Mode
+  - false
+  dp_safe_stem_valid:
+  - Safe STEM Valid
+  - false
+  dp_quattro_bandwidth:
+  - BSD Bandwidth
+  - DC
+  dp_fisheye_fitted:
+  - Fish-Eye Fitted
+  - true
+  dp_user_align:
+  - User Align
+  - true
+  dp_signalaz1:
+  - Signal A Z1
+  - InLens
+  dp_signalaz0:
+  - Signal A Z0
+  - BSD
+  dp_custom_holder:
+  - Custom Holder
+  - false
+  dp_gis_channel:
+  - GIS Channel
+  - None
+  dp_epse_electrode:
+  - EPSE Electrode
+  - Ring
+  dp_colour_mode:
+  - Colour Mode
+  - false
+  dp_recipe:
+  - Recipe
+  - Idle
+  dp_si_noise_reduction:
+  - SmartImage Noise Reduction
+  - false
+  dp_fib_track_wd:
+  - FIB Tracking WD
+  - false
+  dp_si_source:
+  - SI source-hidden
+  - 0
+  dp_bsd_fast_scan:
+  - BSD Fast Scan
+  - false
+  dp_peltier_photo:
+  - Peltier Photo
+  - false
+  dp_coolstage_type:
+  - CoolStage Type
+  - Cold
+  dp_scd_bandwidth:
+  - SCD Bandwidth
+  - DC
+  dp_scd_auto:
+  - SCD Auto Range
+  - false
+  dp_scd_gain:
+  - SCD Gain
+  - Low
+  dp_fib_mag_range:
+  - FIB Mag Range
+  - 0
+  dp_epse_bandwidth:
+  - EPSE Bandwidth
+  - DC
+  dp_epse_auto:
+  - EPSE Auto Range
+  - false
+  dp_epse_gain:
+  - EPSE Gain
+  - Low
+  dp_fib_error:
+  - FIB Error
+  - None
+  dp_igp_enabled:
+  - IGP Enabled
+  - true
+  dp_optiprobe:
+  - OptiProbe
+  - false
+  dp_fib_wide_view:
+  - FIB Wide View
+  - false
+  dp_fib_column:
+  - FIB Column
+  - None
+  dp_ar_gun:
+  - Argon Gun
+  - Absent
+  dp_ion_detector_mode:
+  - SESI Mode
+  - SE
+  dp_ar_mill:
+  - Argon Mill
+  - false
+  dp_vpse2:
+  - VPSE-G3 Fitted
+  - Absent
+  dp_4qbsd_q5:
+  - Q5
+  - false
+  dp_jazz_gain:
+  - Jazz Gain
+  - Low
+  dp_peltier_type:
+  - Peltier Type
+  - Deben
+  dp_ar_mfcvalve:
+  - Argon MFC Valve
+  - Closed
+  dp_jazz_bandwidth:
+  - Jazz Bandwidth
+  - Low
+  dp_ar_scan:
+  - Argon Scan
+  - false
+  dp_cc_type:
+  - CC Type
+  dp_bakeout_full:
+  - full service bakeout
+  - false
+  dp_cc_on_gis_channel:
+  - GIS Channel with CC
+  dp_stage_bias:
+  - Stage Bias
+  - false
+  dp_stage_comms_fail:
+  - Stage comms fail
+  - false
+  dp_vac_comms_fail:
+  - Vac comms fail
+  - false
+  dp_bsd_mode:
+  - BSD Mode
+  - Compo
+  dp_vp_optibeam:
+  - VP Optibeam
+  - false
+  dp_hese2_fitted:
+  - HE-SE2 Fitted
+  - false
+  dp_mgs_evac_state:
+  - MGS Evacuation State
+  - false
+  dp_gis_shutdown_state:
+  - GIS Shutdown State
+  - Normal
+  dp_optibeam_state:
+  - OptiBeam
+  - false
+  dp_runupstate:
+  - Beam State
+  - Beam On
+  dp_operating_mode:
+  - Operating Mode
+  - Normal
+  dp_c3reversal:
+  - C3 Reversal
+  - Normal
+  dp_scanrate:
+  - Scan Speed
+  - 11
+  dp_calmode:
+  - Cal Mode
+  - false
+  dp_stem_seg_mode:
+  - STEM Seg. Mode
+  - false
+  dp_vacstatus:
+  - Vac Status
+  - Ready
+  dp_column_chamber_valve:
+  - Column Chamber valve
+  - Open
+  dp_column_pumping:
+  - Column pumping
+  - Ready
+  dp_noise_reduction:
+  - Noise Reduction
+  - Pixel Avg.
+  dp_left_frozen:
+  - All Frozen
+  - true
+  dp_cc_status:
+  - CC Status
+  dp_ar_gun_state:
+  - Argon Gun is
+  - false
+  dp_out_type:
+  - Output To
+  - Display/File
+  dp_vac_mode:
+  - Vacuum Mode
+  dp_fib_imaging:
+  - FIB Imaging
+  - SEM
+  dp_fib_gun_state:
+  - FIB Gun State
+  - false
+  ap_c3:
+  - C3 Lens I
+  - 899.75
+  - mA
+  ap_c2:
+  - C2 Lens I
+  - 0
+  - µA
+  ap_c1:
+  - C1 Lens I
+  - 0
+  - µA
+  ap_stageangle:
+  - Stage Angle
+  - 161.6
+  - °
+  ap_scanorthog:
+  - Scan Orth corrn
+  - 1.3
+  - °
+  ap_scanrotation:
+  - Scan Rotation
+  - °
+  ap_wd:
+  - WD
+  ap_mag:
+  - Mag
+  - 500
+  - X
+  ap_mag_comp_ampl:
+  - Mag Comp. Amplitude
+  - 37.0
+  - '%'
+  ap_brightness:
+  - Brightness
+  - '%'
+  ap_manualcurrent:
+  - Fil I Target
+  - 2.289
+  - A
+  ap_manualkv:
+  - EHT Target
+  - 10.0
+  - kV
+  ap_usermaxcurrent:
+  - Fil I (Usermax)
+  - 4.0
+  - A
+  ap_iprobe:
+  - I Probe
+  ap_emissionzoom:
+  - Emission Zoom
+  - 100
+  ap_frame_time:
+  - Cycle Time
+  - 1.5
+  - Mins
+  ap_line_time:
+  - Line Time
+  ap_fcf_tilt:
+  - FCF Tilt Angle
+  - 0.0
+  - °
+  ap_tilt_angle:
+  - Tilt Angle
+  - 0.0
+  - °
+  ap_tilt_axis:
+  - Tilt Axis
+  - 90.0
+  - °
+  ap_c3rem:
+  - C3 Rem
+  - 0.0137
+  ap_c3cal:
+  - C3 Cal
+  - 0.939
+  ap_c2rem:
+  - C2 Rem
+  - 0.0318
+  ap_c2cal:
+  - C2 Cal
+  - 1.063
+  ap_c1rem:
+  - C1 Rem
+  - 0.0105
+  ap_c1cal:
+  - C1 Cal
+  - 0.958
+  ap_mag_comp_offset:
+  - Mag Comp. Offset
+  - 509
+  ap_stig_x:
+  - Stigmation X
+  - '%'
+  ap_apertureposn_y:
+  - Aperture Posn Y
+  - 1.0
+  - mm
+  ap_apertureposn_x:
+  - Aperture Posn X
+  - 5.0
+  - mm
+  ap_aperturesize:
+  - Aperture Size
+  ap_zoompos_y:
+  - Zoom Posn Y
+  - 192
+  ap_zoompos_x:
+  - Zoom Posn X
+  - 128
+  ap_beamshift_y:
+  - Beam Shift Y
+  - '%'
+  ap_beamshift_x:
+  - Beam Shift X
+  - '%'
+  ap_guntilt_y:
+  - Gun Tilt Y
+  - 0.0
+  - '%'
+  ap_guntilt_x:
+  - Gun Tilt X
+  - 0.0
+  - '%'
+  ap_gunshift_y:
+  - Gun Shift Y
+  - 0.0
+  - '%'
+  ap_gunshift_x:
+  - Gun Shift X
+  - 0.0
+  - '%'
+  ap_magcalheight:
+  - Mag Cal Actual Height
+  - 0.0
+  - nm
+  ap_magcalwidth:
+  - Mag Cal Actual Width
+  - 0.0
+  - nm
+  ap_red_raster_h:
+  - Red.Raster Height
+  - 142
+  ap_red_raster_w:
+  - Red.Raster Width
+  - 520
+  ap_red_raster_posn_y:
+  - Red.Raster Posn Y
+  - 314
+  ap_red_raster_posn_x:
+  - Red.Raster Posn X
+  - 270
+  ap_focus_rotation_comp:
+  - Focus Rotation comp.
+  - -0.01
+  - kV
+  ap_dual_mag_offset_y:
+  - Dual Mag Offset Y
+  - 2.0
+  ap_dual_mag_offset_x:
+  - Dual Mag Offset X
+  - 0.0
+  ap_spot_posn_y:
+  - Spot at Y
+  - 192
+  ap_spot_posn_x:
+  - Spot at X
+  - 256
+  ap_zoom_factor:
+  - Zoom factor
+  - 2.0
+  ap_stig_y:
+  - Stigmation Y
+  - '%'
+  ap_ppb_3:
+  - Pb 4
+  - 0.0
+  - °
+  ap_ppb_2:
+  - Pb 3
+  - 0.0
+  - °
+  ap_ppb_1:
+  - Pb 2
+  - 0.0
+  - °
+  ap_ppb_0:
+  - Pb 1
+  - 0.0
+  - °
+  ap_ppa_3:
+  - Pa 4
+  - 0.0
+  - nm
+  ap_ppa_2:
+  - Pa 3
+  - 0.0
+  - nm
+  ap_ppa_1:
+  - Pa 2
+  - 0.0
+  - nm
+  ap_ppa_0:
+  - Pa 1
+  - 0.0
+  - nm
+  ap_radial_3:
+  - Da 4
+  - 0.0
+  - nm
+  ap_radial_2:
+  - Da 3
+  - 0.0
+  - nm
+  ap_radial_1:
+  - Da 2
+  - 0.0
+  - nm
+  ap_radial_0:
+  - Da 1
+  - 0.0
+  - nm
+  ap_angular_3:
+  - Aa 4
+  - 0.0
+  - kV
+  ap_angular_2:
+  - Aa 3
+  - 0.0
+  - kV
+  ap_angular_1:
+  - Aa 2
+  - 0.0
+  - °
+  ap_angular_0:
+  - Aa 1
+  - 0.0
+  - °
+  ap_stage_fields_y:
+  - Stage fields Y
+  - 1
+  ap_stage_fields_x:
+  - Stage fields X
+  - 1
+  ap_stage_scan_angle:
+  - Stage scan angle
+  - 0.0
+  - °
+  ap_stage_vector_z:
+  - Stage vector Z
+  - 0.0
+  - '%'
+  ap_stage_vector_y:
+  - Stage vector Y
+  - 0.0
+  - '%'
+  ap_stage_vector_x:
+  - Stage vector X
+  - 0.0
+  - '%'
+  ap_stage_goto_z:
+  - Stage goto Z
+  - 0.0
+  - mm
+  ap_stage_goto_y:
+  - Stage goto Y
+  - 0.0
+  - mm
+  ap_stage_goto_x:
+  - Stage goto X
+  - 0.0
+  - mm
+  ap_profile_w:
+  - Profile width
+  - 0.0
+  - nm
+  ap_eht_set_max:
+  - EHT set maximum
+  - 30.0
+  - kV
+  ap_beam_current:
+  - Beam Current
+  - 80.0
+  - µA
+  ap_pixel_size:
+  - Pixel Size
+  - 223.3
+  - nm
+  ap_column_vac:
+  - Gun Vacuum
+  - Pa
+  ap_system_vac:
+  - System Vacuum
+  - Pa
+  ap_stage_low_z:
+  - Stage low Z
+  - 0.0
+  - mm
+  ap_stage_low_y:
+  - Stage low Y
+  - 0.0
+  - mm
+  ap_stage_low_x:
+  - Stage low X
+  - 0.0
+  - mm
+  ap_stage_high_z:
+  - Stage high Z
+  - 50.0
+  - mm
+  ap_stage_high_y:
+  - Stage high Y
+  - 130.0
+  - mm
+  ap_stage_high_x:
+  - Stage high X
+  - 130.0
+  - mm
+  ap_stage_at_field_y:
+  - Stage at field Y
+  - 1
+  ap_stage_at_field_x:
+  - Stage at field X
+  - 1
+  ap_stage_goto_field_y:
+  - Stage goto field Y
+  - 1
+  ap_stage_goto_field_x:
+  - Stage goto field X
+  - 1
+  ap_stage_field_size_y:
+  - Stage field size Y
+  - 0.0
+  - mm
+  ap_stage_field_size_x:
+  - Stage field size X
+  - 0.0
+  - mm
+  ap_contrast:
+  - Contrast
+  - '%'
+  ap_offset:
+  - Offset A
+  - 0.0
+  - '%'
+  ap_gain:
+  - Gain A
+  - 100.0
+  - '%'
+  ap_gamma:
+  - Gamma
+  - 1.0
+  ap_line_int_count:
+  - Line int. count
+  ap_frame_int_count:
+  - Frames to Int.
+  - 0
+  ap_frame_average_count:
+  - Frames to average
+  ap_k2:
+  - Mix Signal
+  - 0.0
+  ap_k1:
+  - Signal
+  - 1.0
+  ap_scm:
+  - Specimen I
+  - 0.0
+  - pA
+  ap_mag1:
+  - Mag Z1
+  - 1.0
+  ap_mag0:
+  - Mag Z0
+  - 1.0
+  ap_collector_bias:
+  - Collector Bias
+  - 300
+  - V
+  ap_auto_contrast:
+  - Auto C Target
+  - 47.0
+  - '%'
+  ap_auto_bright:
+  - Auto B Target
+  - 52.2
+  - '%'
+  ap_frame_ampl:
+  - Frame Ampl Cal.
+  - 0
+  ap_implied_offset:
+  - Offset B
+  - 0.0
+  - '%'
+  ap_implied_gain:
+  - Gain B
+  - 100.0
+  - '%'
+  ap_filament_age:
+  - Filament Age
+  - 5066.87
+  - Hours
+  ap_beam_offset_y:
+  - Beam Offset Y
+  - -8.88
+  - µm
+  ap_beam_offset_x:
+  - Beam Offset X
+  - 7.858
+  - µm
+  ap_height:
+  - Height
+  ap_width:
+  - Width
+  ap_conjugate:
+  - Conjugate posn.
+  - -164.0
+  - mm
+  ap_dual_mag_y_slope:
+  - Dual Mag Gain Y
+  - 666.0
+  ap_alias_wd:
+  - Focus
+  - 9.9
+  - mm
+  ap_dual_mag_slope:
+  - Dual Mag Gain X
+  - 665.9
+  ap_minmag:
+  - Min Mag
+  - 23
+  - X
+  ap_spotsize:
+  - Spot Size
+  - 1
+  ap_line_average_count:
+  - Line Avg.Count
+  ap_photo_number:
+  - Photo No.
+  - 18660
+  ap_scan_offset_y:
+  - Scan Y cal.
+  - 0
+  ap_scan_offset_x:
+  - Scan X cal.
+  - 0
+  ap_field_overlap:
+  - Field Overlap
+  - 0.0
+  - '%'
+  ap_xtalk21:
+  - Xtalk21
+  - 0.0
+  ap_xtalk12:
+  - Xtalk12
+  - 0.0
+  ap_min_wd:
+  - Focus scan min
+  - 1
+  - mm
+  ap_max_wd:
+  - Focus scan max
+  - 40
+  - mm
+  ap_area_fraction:
+  - Area Fraction
+  - 0.0
+  - '%'
+  ap_white_detect:
+  - White Threshold
+  - 100.0
+  - '%'
+  ap_black_detect:
+  - Black Threshold
+  - 0.0
+  - '%'
+  ap_eht_set_min:
+  - EHT Set minimum
+  - 0.01
+  - kV
+  ap_mag_shift_y:
+  - Mag Shift Cal Y
+  - -12.0
+  ap_mag_shift_x:
+  - Mag Shift Cal X
+  - -10.0
+  ap_stage_vector_t:
+  - Stage vector T
+  - 0.0
+  - '%'
+  ap_stage_vector_r:
+  - Stage vector R
+  - 0.0
+  - '%'
+  ap_stage_goto_t:
+  - Stage goto T
+  - 0.0
+  - °
+  ap_stage_goto_r:
+  - Stage goto R
+  - 0.0
+  - °
+  ap_beam_time:
+  - Beam Time
+  - 9442.56
+  - Hours
+  ap_spot:
+  - Spot signal
+  - 0
+  ap_actualext:
+  - Extractor V
+  - 5.07
+  - kV
+  ap_hcstage_temp:
+  - Peltier Temp
+  - 20.0
+  - °C
+  ap_stage_low_t:
+  - Stage low T
+  - -4.0
+  - °
+  ap_stage_high_t:
+  - Stage high T
+  - 70.0
+  - °
+  ap_nominalfil:
+  - Nominal Fil I
+  - 2.29
+  - A
+  ap_nominalext:
+  - Nominal extractor V
+  - 5.07
+  - kV
+  ap_extcurrent:
+  - Ext I Monitor
+  - 84.5
+  - µA
+  ap_actuallens:
+  - Liner Tube
+  - 8.0
+  - kV
+  ap_actualsupp:
+  - Suppressor V
+  - 300
+  - V
+  ap_manualext:
+  - Extractor V Target
+  - 5.07
+  - kV
+  ap_test_val:
+  - Test Val
+  - 0.0
+  ap_test_n:
+  - Test No.
+  - 0
+  ap_gun_y:
+  - Gun at Y
+  - 36.0
+  - '%'
+  ap_gun_x:
+  - Gun at X
+  - -62.6
+  - '%'
+  ap_aperture_y:
+  - Aperture at Y
+  - -31.9
+  - '%'
+  ap_aperture_x:
+  - Aperture at X
+  - 70.6
+  - '%'
+  ap_aperture_align_y:
+  - Aperture Align Y
+  - -6.8
+  - '%'
+  ap_aperture_align_x:
+  - Aperture Align X
+  - 3.3
+  - '%'
+  ap_gunalign_y:
+  - Gun Align Y
+  - 0.0
+  - '%'
+  ap_gunalign_x:
+  - Gun Align X
+  - 0.0
+  - '%'
+  ap_chamber_pressure:
+  - Chamber
+  - Pa
+  ap_hp_target:
+  - VP Target
+  - 10
+  - Pa
+  ap_stage_goto_m:
+  - Stage goto M
+  - 0.0
+  - mm
+  ap_max_extractor_v:
+  - Max Extractor V
+  - 6.0
+  - kV
+  ap_eht_cal_30kv:
+  - EHT Cal@30KV
+  - 30.22
+  - kV
+  ap_eht_cal_24kv:
+  - EHT Cal@24KV
+  - 24.18
+  - kV
+  ap_eht_cal_10kv:
+  - EHT Cal@10KV
+  - 10.08
+  - kV
+  ap_eht_cal_100:
+  - EHT Cal@0.1KV
+  - 108
+  - V
+  ap_cursor_height:
+  - Cursor Height
+  - 0.0
+  - nm
+  ap_cursor_width:
+  - Cursor Width
+  - 0.0
+  - nm
+  ap_profile_top:
+  - Profile Top
+  - 300
+  ap_min_ext:
+  - Min Extractor V
+  - 3.7
+  - kV
+  ap_manuallens:
+  - Liner Target
+  - 8.0
+  - kV
+  ap_manualsupp:
+  - Suppressor V Target
+  - 300
+  - V
+  ap_ppa_5:
+  - Pa 6
+  - 0.0
+  - nm
+  ap_ppa_4:
+  - Pa 5
+  - 0.0
+  - nm
+  ap_profile_w2:
+  - Profile Width 2
+  - 0.0
+  - nm
+  ap_profile_w1:
+  - Profile Width 1
+  - 0.0
+  - nm
+  ap_mag_gain_y:
+  - Mag Gain Cal Y
+  - 753.0
+  ap_mag_gain_x:
+  - Mag Gain Cal X
+  - 752.0
+  ap_stage_vector_m:
+  - Stage Vector M
+  - 0.0
+  - '%'
+  ap_stage_high_m:
+  - Stage high M
+  - 0.0
+  - mm
+  ap_stage_low_m:
+  - Stage low M
+  - 0.0
+  - mm
+  ap_h_5:
+  - H 6
+  - 0.0
+  - nm
+  ap_h_4:
+  - H 5
+  - 0.0
+  - nm
+  ap_h_3:
+  - H 4
+  - 0.0
+  - nm
+  ap_h_2:
+  - H 3
+  - 0.0
+  - nm
+  ap_h_1:
+  - H 2
+  - 0.0
+  - nm
+  ap_h_0:
+  - H 1
+  - 0.0
+  - nm
+  ap_ppb_6:
+  - Pb 7
+  - 0.0
+  - °
+  ap_ppb_5:
+  - Pb 6
+  - 0.0
+  - °
+  ap_ppb_4:
+  - Pb 5
+  - 0.0
+  - °
+  ap_ppa_9:
+  - Pa 10
+  - 0.0
+  - nm
+  ap_ppa_8:
+  - Pa 9
+  - 0.0
+  - nm
+  ap_ppa_7:
+  - Pa 8
+  - 0.0
+  - nm
+  ap_ppa_6:
+  - Pa 7
+  - 0.0
+  - nm
+  ap_water_temp:
+  - EO Temp
+  - 21.2
+  - °C
+  ap_fcf_setting:
+  - FCF Setting
+  - 0.0
+  - '%'
+  ap_v_9:
+  - V 10
+  - 0.0
+  - nm
+  ap_v_8:
+  - V 9
+  - 0.0
+  - nm
+  ap_v_7:
+  - V 8
+  - 0.0
+  - nm
+  ap_v_6:
+  - V 7
+  - 0.0
+  - nm
+  ap_v_5:
+  - V 6
+  - 0.0
+  - nm
+  ap_v_4:
+  - V 5
+  - 0.0
+  - nm
+  ap_v_3:
+  - V 4
+  - 0.0
+  - nm
+  ap_v_2:
+  - V 3
+  - 0.0
+  - nm
+  ap_v_1:
+  - V 2
+  - 0.0
+  - nm
+  ap_v_0:
+  - V 1
+  - 0.0
+  - nm
+  ap_h_9:
+  - H 10
+  - 0.0
+  - nm
+  ap_h_8:
+  - H 9
+  - 0.0
+  - nm
+  ap_h_7:
+  - H 8
+  - 0.0
+  - nm
+  ap_h_6:
+  - H 7
+  - 0.0
+  - nm
+  ap_stage_delta_m:
+  - Stage Delta M
+  - 0.0
+  - mm
+  ap_stage_delta_r:
+  - Stage Delta R
+  - 0.0
+  - °
+  ap_stage_delta_t:
+  - Stage Delta T
+  - 0.0
+  - °
+  ap_stage_delta_z:
+  - Stage Delta Z
+  - 0.0
+  - mm
+  ap_stage_delta_y:
+  - Stage Delta Y
+  - 0.0
+  - mm
+  ap_stage_delta_x:
+  - Stage Delta X
+  - 0.0
+  - mm
+  ap_spacer_thickness:
+  - Spacer Thickness
+  - 0.0
+  - mm
+  ap_stage_centre_y:
+  - Stage Centre Y
+  - 65.0
+  - mm
+  ap_stage_centre_x:
+  - Stage Centre X
+  - 65.0
+  - mm
+  ap_sample_height:
+  - Compu. Height
+  - 0.0
+  - mm
+  ap_water_temp_limit:
+  - EO Temp Limit
+  - 35.0
+  - °C
+  ap_image_pixel_size:
+  - Image Pixel Size
+  ap_radial_area_1:
+  - Db 2
+  - 0.0
+  - nm²
+  ap_radial_area_0:
+  - Db 1
+  - 0.0
+  - nm²
+  ap_user_max_eht:
+  - User Max EHT
+  - 29.0
+  - kV
+  ap_prof2_x2:
+  - Profile 2 X2
+  - 0
+  ap_prof2_x1:
+  - Profile 2 X1
+  - 0
+  ap_prof1_x2:
+  - Profile 1 X2
+  - 0
+  ap_prof1_x1:
+  - Profile 1 X1
+  - 0
+  ap_semiangle:
+  - Semi Angle
+  - 0.0
+  - µrad
+  ap_spot_x_cal:
+  - Spot X Cal
+  - 2
+  ap_ccd_illumination:
+  - CCD Illum.
+  - 80.0
+  - '%'
+  ap_radial_area_3:
+  - Db 4
+  - 0.0
+  - nm²
+  ap_radial_area_2:
+  - Db 3
+  - 0.0
+  - nm²
+  ap_vp_limit:
+  - VP LaB6 Limit
+  - 274
+  - Pa
+  ap_hrru_number:
+  - HRRU No.
+  - 0
+  ap_print_number:
+  - Print No.
+  - 0
+  ap_file_number:
+  - File No
+  - 33612
+  ap_specimen_height:
+  - Specimen Height
+  - 0
+  - mm
+  ap_compu_tilt_error:
+  - Compu. Tilt Error
+  - 0.0
+  ap_fib_eht_actual:
+  - FIB EHT
+  - 0.0
+  - kV
+  ap_fib_eht_target:
+  - FIB EHT Target
+  - 0.0
+  - kV
+  ap_esd_excitation:
+  - ESD Excitation
+  - 0.0
+  - '%'
+  ap_esd_lower_y:
+  - ESD Lower Y
+  - 0.0
+  - '%'
+  ap_esd_lower_x:
+  - ESD Lower X
+  - 0.0
+  - '%'
+  ap_esd_upper_y:
+  - ESD Upper Y
+  - 0.0
+  - '%'
+  ap_esd_upper_x:
+  - ESD Upper X
+  - 0.0
+  - '%'
+  ap_stage_low_r:
+  - Stage low R
+  - -380.0
+  - °
+  ap_stage_high_r:
+  - Stage high R
+  - 380.0
+  - °
+  ap_stig_cal_y:
+  - Stig. Cal Y
+  - 2.6
+  - '%'
+  ap_stig_cal_x:
+  - Stig. Cal X
+  - 2.7
+  - '%'
+  ap_opt_semiangle:
+  - Opt. Semi Angle
+  - 0.0
+  - µrad
+  ap_fib_condenser:
+  - FIB Condenser
+  - 0
+  - V
+  ap_fib_ext_actual:
+  - FIB Extractor
+  - 0.0
+  - kV
+  ap_fib_ext_target:
+  - FIB Extr.Target
+  - 0.0
+  - kV
+  ap_fib_aperture_align_y:
+  - FIB Aper.Align Y
+  - 0.0
+  ap_fib_aperture_align_x:
+  - FIB Aper.Align X
+  - 0.0
+  ap_fib_scan_rotation:
+  - FIB Scan Rot
+  - 0.0
+  - °
+  ap_fib_beam_shift_y:
+  - FIB Beam Shift Y
+  - 0.0
+  - nm
+  ap_fib_beam_shift_x:
+  - FIB Beam Shift X
+  - 0.0
+  - nm
+  ap_fib_stigmator_y:
+  - FIB Stig Y
+  - 0.0
+  - '%'
+  ap_fib_stigmator_x:
+  - FIB Stig X
+  - 0.0
+  - '%'
+  ap_fib_magnification:
+  - FIB Mag
+  - 0
+  - X
+  ap_fib_objective_potential:
+  - FIB Objective
+  - 0
+  - V
+  ap_fib_fil_v_target:
+  - FIB Fil V target
+  - 0.0
+  - V
+  ap_fib_fil_i_target:
+  - FIB Fil I Target
+  - 0
+  - µA
+  ap_fib_fil_v:
+  - FIB Fil Voltage
+  - 0.0
+  - V
+  ap_fib_fil_i:
+  - FIB Fil Current
+  - 0
+  - µA
+  ap_frame_counter:
+  - Frame Counter
+  - 22670
+  ap_fib_emission_current:
+  - FIB Emission I
+  - 0.0
+  - µA
+  ap_fib_suppressor_target:
+  - FIB Suppressor Target
+  - 0
+  - V
+  ap_fib_shift_correction_x:
+  - FIB Shift Correction X
+  - 0.0
+  - nm
+  ap_humidity_target:
+  - Humidity Target
+  - 0.0
+  - '%'
+  ap_humidity:
+  - Humidity
+  - 0.0
+  - '%'
+  ap_peltier_target:
+  - Peltier Target
+  - 20.0
+  - °C
+  ap_free_wd:
+  - Free WD
+  - 9.9
+  - mm
+  ap_fib_stig_y_centre_y:
+  - FIB Stig Y Centre Y
+  - 0.0
+  ap_fib_stig_y_centre_x:
+  - FIB Stig Y Centre X
+  - 0.0
+  ap_fib_drift_y:
+  - FIB Drift Y
+  - 0.0
+  - nm
+  ap_fib_drift_x:
+  - FIB Drift X
+  - 0.0
+  - nm
+  ap_fib_stig_x_centre_y:
+  - FIB Stig X Centre Y
+  - 0.0
+  ap_fib_stig_x_centre_x:
+  - FIB Stig X Centre X
+  - 0.0
+  ap_fib_emission_target:
+  - FIB Emission Target
+  - 0.0
+  - µA
+  ap_fib_suppressor:
+  - FIB Suppressor
+  - 0
+  - V
+  ap_purge_min:
+  - Purge Min
+  - 133
+  - Pa
+  ap_purge_max:
+  - Purge Max
+  - 1066
+  - Pa
+  ap_purge_cycles:
+  - Purge cycles
+  - 2
+  ap_fib_sem_angle:
+  - FIB SEM Angle
+  - 54.0
+  - °
+  ap_sem_level_at_tilt:
+  - SEM Level @
+  - 0.0
+  - °
+  ap_dc_max_attempts:
+  - Drift Max Tries
+  - 10
+  ap_dc_min_conf:
+  - Drift Min Conf
+  - 50.0
+  - '%'
+  ap_dc_max_pix_error:
+  - Drift Max.Pix.Error
+  - 1
+  ap_ep_target:
+  - EP Target
+  - 10
+  - Pa
+  ap_fib_shift_correction_y:
+  - FIB Shift Correction Y
+  - 0.0
+  - nm
+  ap_fib_focus:
+  - FIB Focus
+  - 0.0
+  ap_hsync_delay:
+  - HSync delay
+  - 0
+  - ns
+  ap_piezo_at_y:
+  - Piezo at Y
+  - 0.0
+  - µm
+  ap_piezo_at_x:
+  - Piezo at X
+  - 0.0
+  - µm
+  ap_esb_grid_max:
+  - ESB Grid Max
+  - 1500
+  - V
+  ap_esb_grid:
+  - ESB Grid
+  - 0
+  - V
+  ap_fm_quadriture:
+  - Field Mode Quadriture
+  - -1
+  ap_fm_orthog:
+  - Field Mode Orthog
+  - -1.0
+  - °
+  ap_fm_angle:
+  - Field Mode Angle
+  - -1.0
+  - °
+  ap_fib_heating_limit:
+  - FIB Heating Limit
+  - 0
+  - µA
+  ap_epd_low:
+  - EPD Low Limit
+  - 0
+  ap_epd_high:
+  - EPD High Limit
+  - 0
+  ap_vac_ready_at:
+  - Vac Ready @
+  - 0.005
+  - Pa
+  ap_fib_tilt_comp:
+  - FIB Tilt Comp
+  - 0.0
+  - °
+  ap_mill_list_elapsed_time:
+  - Mill List Elapsed Time
+  - 0
+  - ms
+  ap_mill_list_total_time:
+  - Mill List Total Time
+  - 0
+  - ms
+  ap_fib_pixel_size:
+  - FIB Pixel Size
+  - 0.0
+  - fm
+  ap_line_counter:
+  - Line Counter
+  - 767
+  ap_fib_slice_angle:
+  - Slice Angle
+  - 0.0
+  - °
+  ap_fib_slice_height:
+  - Slice Height
+  - 0.0
+  - nm
+  ap_fib_slice_width:
+  - Slice Width
+  - 0.0
+  - nm
+  ap_fib_slice_y:
+  - Slice Y
+  - 0.0
+  - nm
+  ap_fib_slice_x:
+  - Slice X
+  - 0.0
+  - nm
+  ap_fib_slice_index:
+  - Slice Index
+  - 0
+  ap_fisheye_quadriture:
+  - Fisheye quadriture
+  - 1000
+  ap_fisheye_orthog:
+  - Fisheye Orthog
+  - 0.0
+  - °
+  ap_fisheye_angle:
+  - Fisheye Angle
+  - 0.0
+  - °
+  ap_contrastz1:
+  - Contrast B
+  - 30.0
+  - '%'
+  ap_contrastz0:
+  - Contrast A
+  - 98.0
+  - '%'
+  ap_brightnessz1:
+  - Brightness B
+  - 49.5
+  - '%'
+  ap_brightnessz0:
+  - Brightness A
+  - 38.9
+  - '%'
+  ap_defect_id:
+  - Defect ID
+  - 0
+  ap_fib_gun_pressure:
+  - FIB Gun Pressure
+  - 0.0
+  - Pa
+  ap_stage_xm_angle:
+  - Stage X+M Angle
+  - 8.0
+  - °
+  ap_mill_item_elapsed_time:
+  - Mill Item Elapsed Time
+  - 0
+  - ms
+  ap_mill_item_total_time:
+  - Mill Item Total Time
+  - 0
+  - ms
+  ap_fib_min_autoheat_current:
+  - FIB Min. Autoheat Current
+  - 0
+  - µA
+  ap_stage_xm_r:
+  - Stage X+M Rotation
+  - 0.0
+  - °
+  ap_fib_nudge_step:
+  - FIB Nudge Step
+  - 0.0
+  - nm
+  ap_holder_height:
+  - Holder Height
+  - 16.2
+  - mm
+  ap_holder_length:
+  - Holder Length
+  - 0.0
+  - mm
+  ap_holder_width:
+  - Holder Width
+  - 0.0
+  - mm
+  ap_holder_diameter:
+  - Holder Diameter
+  - 50.0
+  - mm
+  ap_si_factor:
+  - SmartImage Sharpening
+  - 0.0
+  - '%'
+  ap_si_threshold:
+  - SmartImage Threshold
+  - 0.0
+  - '%'
+  ap_si_enhancement:
+  - SmartImage Contrast
+  - 0.0
+  - '%'
+  ap_compu_tilt_offset:
+  - Compu. Tilt Offset
+  - 0.0
+  - mm
+  ap_laser_finder_illum:
+  - Laser Illumination
+  - 0.0
+  - '%'
+  ap_fib_condenser_actual:
+  - FIB Condenser actual
+  - 0
+  - V
+  ap_vpse2_bias:
+  - VPSE G3 Bias
+  - 60.0
+  - '%'
+  ap_epse_bias:
+  - EPSE Bias
+  - 0.0
+  - '%'
+  ap_esb_grid_is:
+  - ESB Grid is
+  - 0
+  - V
+  ap_liner_cal_at_10kv:
+  - Liner Cal @ 10KV
+  - 9887
+  - V
+  ap_liner_cal_at_100v:
+  - Liner cal @ 100V
+  - 98
+  - V
+  ap_si_topography:
+  - SmartImage Topography
+  - 0.0
+  - '%'
+  ap_piezo_exchange_y:
+  - Piezo Exchange Y
+  - 0.0
+  - µm
+  ap_piezo_exchange_x:
+  - Piezo Exchange X
+  - 0.0
+  - µm
+  ap_specimen_diameter:
+  - Specimen Diameter
+  - 10
+  - mm
+  ap_fib_track_wd_delta:
+  - FIB Track WD Delta
+  - 0.0
+  - nm
+  ap_ion_convertor_voltage:
+  - Convertor Voltage
+  - 0.0
+  - kV
+  ap_ion_collector_voltage:
+  - Collector Voltage
+  - 0.0
+  - kV
+  ap_fib_source_lifetime:
+  - FIB Source Lifetime
+  - 0.0
+  - µAh
+  ap_fib_probe_current_actual:
+  - FIB Probe Current Actual
+  - 0.0
+  - pA
+  ap_fib_objective_actual:
+  - FIB Objective Actual
+  - 0
+  - V
+  ap_ar_v_int_actual:
+  - Argon V Int is
+  - 0
+  - V
+  ap_ar_v_int:
+  - Argon V Int
+  - 0
+  - V
+  ap_ar_gas_flow_actual:
+  - Argon Gas Flow is
+  - 0.0
+  - '%'
+  ap_ar_gas_flow:
+  - Argon Gas Flow
+  - 0.0
+  - '%'
+  ap_ar_objective_actual:
+  - Argon Objective is
+  - 0
+  - V
+  ap_ar_objective:
+  - Argon Objective
+  - 0
+  - V
+  ap_ar_condenser_actual:
+  - Argon Condenser is
+  - 0
+  - V
+  ap_ar_condenser:
+  - Argon Condenser
+  - 0
+  - V
+  ap_ar_discharge_current:
+  - Argon Discharge I is
+  - 0.0
+  - µA
+  ap_ar_discharge_actual:
+  - Argon Discharge is
+  - 0
+  - V
+  ap_ar_discharge:
+  - Argon Discharge
+  - 0
+  - V
+  ap_ar_acc_actual:
+  - Argon Energy is
+  - 0
+  - V
+  ap_ar_acc:
+  - Argon Energy
+  - 0
+  - V
+  ap_ar_mag:
+  - Argon Magnification
+  - 0
+  - X
+  ap_ar_beam_shift_y:
+  - Argon Beam Shift Y
+  - 0.0
+  - nm
+  ap_ar_beam_shift_x:
+  - Argon Beam Shift X
+  - 0.0
+  - nm
+  ap_ar_shift_ratio_y:
+  - Argon Shift Ratio Y
+  - 0.0
+  ap_ar_shift_ratio_x:
+  - Argon Shift Ratio X
+  - 0.0
+  ap_ar_xy_ratio:
+  - Argon XY Ratio
+  - 0.0
+  ap_ar_mag_factor:
+  - Argon Mag Factor
+  - 0.0
+  - nm
+  ap_ar_pixel_size:
+  - Argon Pixel Size
+  - 0.0
+  - fm
+  ap_ar_angle:
+  - Argon Column Angle
+  - 0.0
+  - °
+  ap_ar_acc_i:
+  - Argon Acc I is
+  - 0.0
+  - µA
+  ap_ar_extractor_actual:
+  - Argon Extractor is
+  - 0
+  - V
+  ap_ar_extractor:
+  - Argon Extractor
+  - 0
+  - V
+  ap_ar_mill_progress:
+  - Argon Mill Progress
+  - 0.0
+  - '%'
+  ap_align1_y:
+  - Align 1 Y
+  - 0.0
+  - '%'
+  ap_align1_x:
+  - Align 1 X
+  - 0.0
+  - '%'
+  ap_cc_pressure:
+  - CC Pressure
+  ap_pirani_pressure:
+  - Pirani Pressure
+  - 0.0
+  - Pa
+  ap_jazz_back_grid:
+  - Back Grid
+  - 0
+  - V
+  ap_jazz_front_grid:
+  - Front Grid
+  - 0
+  - V
+  ap_stage_bias_voltage:
+  - Stage Bias Volts
+  - 0.0
+  - V
+  ap_fib_abs_delta_beam_shift_y:
+  - FIB Abs Beam Shift Y
+  - 0.0
+  - nm
+  ap_fib_abs_delta_beam_shift_x:
+  - FIB Abs Beam Shift X
+  - 0.0
+  - nm
+  ap_piezo_goto_y:
+  - Piezo Goto Y
+  - 0.0
+  - µm
+  ap_piezo_goto_x:
+  - Piezo Goto X
+  - 0.0
+  - µm
+  ap_stage_at_z:
+  - Stage at Z
+  ap_stage_at_y:
+  - Stage at Y
+  ap_stage_at_x:
+  - Stage at X
+  ap_sample_at_y:
+  - Sample at Y
+  - 0.0
+  ap_sample_at_x:
+  - Sample at X
+  - 0.0
+  ap_stage_at_t:
+  - Stage at T
+  - °
+  ap_stage_at_r:
+  - Stage at R
+  - °
+  ap_actualcurrent:
+  - Fil I
+  - 2.289
+  - A
+  ap_actualkv:
+  - EHT
+  ap_stage_at_m:
+  - Stage at M
+  ap_date:
+  - Date
+  - 24 Apr 2017
+  ap_time:
+  - Time
+  - '15:04:32'
+  sv_sample_id:
+  - Sample ID
+  - ''
+  sv_image_path:
+  - Images
+  - d:\image\julie\0\
+  sv_version:
+  - Version
+  - 'V05.05.00.00 : 22-Nov-11'
+  sv_serial_number:
+  - Serial No.
+  - ULTRA 55-26-53
+  sv_user_text:
+  - User Text
+  - ''
+  sv_operator:
+  - Operator
+  - ''
+  sv_user_name:
+  - User Name
+  sv_file_name:
+  - File Name
+  - 0,5k 2 high.tif
+Image:
+  ElectronOpticsSettings:
+    Aperture:
+    - Number: 4
+      Diameter:
+        Value: 60.0
+        Unit: µm
+  BeamScanSettings:
+    Rotation: 0.0
+    LineTime: 115.86
+    LineTimeUnit: ms
+    Integration:
+    - Unit: Line
+      Method: Sum
+      Number: 1
+    - Unit: Frame
+      Method: Average
+      Number: 1
+    - Unit: Line
+      Method: Average
+      Number: 1
+    FieldOfView:
+      Y:
+        Value: 171.5
+        Unit: µm
+      X:
+        Value: 228.7
+        Unit: µm
+    RotationUnit: deg
+  ElectronBeamSettings:
+    WorkingDistance:
+      Value: 9.9
+      Unit: mm
+    Current:
+      Value: 200.0
+      Unit: nA
+    Stigmator:
+      X: 6.6
+      Y: -15.3
+    Shift:
+      Y: -64.7
+      X: 58.0
+    AccelerationVoltage:
+      Value: 10.0
+      Unit: kV
+  AcquisitionDate: '2017-04-24T15:04:32'
+GenericDetector:
+  Name: BSD
+  ID: Detector:0
+Plane:
+  PixelDwellTime: 100
+  PixelDwellTimeUnit: ns
+  RawStage:
+    PositionZ: 42.905
+    PositionZUnit: mm
+    PositionY: 42.2815
+    PositionYUnit: mm
+    PositionX: 66.7455
+    PositionXUnit: mm
+    Tilt: 0.0
+    Rotation: 261.6
+    PositionM: 0.0
+    PositionMUnit: mm
+    TiltUnit: deg
+    RotationUnit: deg
+Instrument:
+  Vacuum:
+    ChargeCompensation:
+      Type: None
+      GasInjectionChannel: None
+      Enabled: false
+      Pressure:
+        Value: 0.0
+        Unit: '%'
+    VacuumMode: High Vacuum
+    GunVacuum: 1.36e-06
+    SystemVacuum: 0.00332
+    SampleVacuum: 0.0
+LightPath:
+  GenericDetectorSettings:
+    Brightness: 38.9
+    Contrast: 98.0
+    ID: Detector:0
+Pixels:
+  PhysicalSizeX: 223.3
+  PhysicalSizeY: 223.3
+  PhysicalSizeXUnit: nm
+  PhysicalSizeYUnit: nm
+Experimenter:
+  UserName: GUEST
+XResolution: 1.0
+YResolution: 1.0
+AcquisitionSoftware:
+  Version: 05.05.00.00
+  Name: SmartSEM
+SourceMap:
+  NewSubfileType: NewSubfileType
+  ImageWidth: ImageWidth
+  ImageLength: ImageLength
+  BitsPerSample[0]: BitsPerSample[0]
+  BitsPerSample[1]: BitsPerSample[1]
+  BitsPerSample[2]: BitsPerSample[2]
+  PhotometricInterpretation: PhotometricInterpretation
+  Channel.SamplesPerPixel: SamplesPerPixel
+  ResolutionUnit: ResolutionUnit
+  CZ_SEM.[0]: CZ_SEM.[0]
+  CZ_SEM.[1]: CZ_SEM.[1]
+  CZ_SEM.[2]: CZ_SEM.[2]
+  CZ_SEM.[3]: CZ_SEM.[3]
+  CZ_SEM.[4]: CZ_SEM.[4]
+  CZ_SEM.[5]: CZ_SEM.[5]
+  CZ_SEM.[6]: CZ_SEM.[6]
+  CZ_SEM.[7]: CZ_SEM.[7]
+  CZ_SEM.[8]: CZ_SEM.[8]
+  CZ_SEM.[9]: CZ_SEM.[9]
+  CZ_SEM.[10]: CZ_SEM.[10]
+  CZ_SEM.[11]: CZ_SEM.[11]
+  CZ_SEM.[12]: CZ_SEM.[12]
+  CZ_SEM.[13]: CZ_SEM.[13]
+  CZ_SEM.[14]: CZ_SEM.[14]
+  CZ_SEM.[15]: CZ_SEM.[15]
+  CZ_SEM.[16]: CZ_SEM.[16]
+  CZ_SEM.[17]: CZ_SEM.[17]
+  CZ_SEM.[18]: CZ_SEM.[18]
+  CZ_SEM.[19]: CZ_SEM.[19]
+  CZ_SEM.[20]: CZ_SEM.[20]
+  CZ_SEM.[21]: CZ_SEM.[21]
+  CZ_SEM.[22]: CZ_SEM.[22]
+  CZ_SEM.[23]: CZ_SEM.[23]
+  CZ_SEM.[24]: CZ_SEM.[24]
+  CZ_SEM.[25]: CZ_SEM.[25]
+  CZ_SEM.[26]: CZ_SEM.[26]
+  CZ_SEM.[27]: CZ_SEM.[27]
+  CZ_SEM.[28]: CZ_SEM.[28]
+  CZ_SEM.[29]: CZ_SEM.[29]
+  CZ_SEM.[30]: CZ_SEM.[30]
+  CZ_SEM.[31]: CZ_SEM.[31]
+  CZ_SEM.[32]: CZ_SEM.[32]
+  CZ_SEM.[33]: CZ_SEM.[33]
+  CZ_SEM.[34]: CZ_SEM.[34]
+  CZ_SEM.dp_ehtcommsfail[0]: CZ_SEM.dp_ehtcommsfail[0]
+  CZ_SEM.dp_ehtcommsfail[1]: CZ_SEM.dp_ehtcommsfail[1]
+  CZ_SEM.dp_newfilament[0]: CZ_SEM.dp_newfilament[0]
+  CZ_SEM.dp_newfilament[1]: CZ_SEM.dp_newfilament[1]
+  CZ_SEM.dp_anode[0]: CZ_SEM.dp_anode[0]
+  CZ_SEM.dp_anode[1]: CZ_SEM.dp_anode[1]
+  CZ_SEM.dp_filament_type[0]: CZ_SEM.dp_filament_type[0]
+  CZ_SEM.dp_filament_type[1]: CZ_SEM.dp_filament_type[1]
+  CZ_SEM.dp_optimode[0]: CZ_SEM.dp_optimode[0]
+  CZ_SEM.dp_optimode[1]: CZ_SEM.dp_optimode[1]
+  CZ_SEM.dp_optiresmode[0]: CZ_SEM.dp_optiresmode[0]
+  CZ_SEM.dp_optiresmode[1]: CZ_SEM.dp_optiresmode[1]
+  CZ_SEM.dp_optibeam[0]: CZ_SEM.dp_optibeam[0]
+  CZ_SEM.dp_optibeam[1]: CZ_SEM.dp_optibeam[1]
+  CZ_SEM.dp_stigbalance[0]: CZ_SEM.dp_stigbalance[0]
+  CZ_SEM.dp_stigbalance[1]: CZ_SEM.dp_stigbalance[1]
+  CZ_SEM.dp_zoom[0]: CZ_SEM.dp_zoom[0]
+  CZ_SEM.dp_zoom[1]: CZ_SEM.dp_zoom[1]
+  CZ_SEM.dp_aperture_state[0]: CZ_SEM.dp_aperture_state[0]
+  CZ_SEM.dp_aperture_state[1]: CZ_SEM.dp_aperture_state[1]
+  CZ_SEM.dp_opt_aperture[0]: CZ_SEM.dp_opt_aperture[0]
+  CZ_SEM.dp_opt_aperture[1]: CZ_SEM.dp_opt_aperture[1]
+  Image.ElectronOpticsSettings.Aperture[0].Number: CZ_SEM.dp_aperture[1]
+  CZ_SEM.dp_aperture[0]: CZ_SEM.dp_aperture[0]
+  CZ_SEM.dp_dynfocus[0]: CZ_SEM.dp_dynfocus[0]
+  CZ_SEM.dp_dynfocus[1]: CZ_SEM.dp_dynfocus[1]
+  CZ_SEM.dp_beam_blanked[0]: CZ_SEM.dp_beam_blanked[0]
+  CZ_SEM.dp_beam_blanked[1]: CZ_SEM.dp_beam_blanked[1]
+  CZ_SEM.dp_stage_is[0]: CZ_SEM.dp_stage_is[0]
+  CZ_SEM.dp_stage_is[1]: CZ_SEM.dp_stage_is[1]
+  CZ_SEM.dp_stage_init[0]: CZ_SEM.dp_stage_init[0]
+  CZ_SEM.dp_stage_init[1]: CZ_SEM.dp_stage_init[1]
+  CZ_SEM.dp_out_dev[0]: CZ_SEM.dp_out_dev[0]
+  CZ_SEM.dp_out_dev[1]: CZ_SEM.dp_out_dev[1]
+  CZ_SEM.dp_mag_cal[0]: CZ_SEM.dp_mag_cal[0]
+  CZ_SEM.dp_mag_cal[1]: CZ_SEM.dp_mag_cal[1]
+  CZ_SEM.dp_pixel_size[0]: CZ_SEM.dp_pixel_size[0]
+  CZ_SEM.dp_pixel_size[1]: CZ_SEM.dp_pixel_size[1]
+  CZ_SEM.dp_eht_vac_ready[0]: CZ_SEM.dp_eht_vac_ready[0]
+  CZ_SEM.dp_eht_vac_ready[1]: CZ_SEM.dp_eht_vac_ready[1]
+  CZ_SEM.dp_eht_reset[0]: CZ_SEM.dp_eht_reset[0]
+  CZ_SEM.dp_eht_reset[1]: CZ_SEM.dp_eht_reset[1]
+  CZ_SEM.dp_eht_tripped[0]: CZ_SEM.dp_eht_tripped[0]
+  CZ_SEM.dp_eht_tripped[1]: CZ_SEM.dp_eht_tripped[1]
+  CZ_SEM.dp_fil_blown[0]: CZ_SEM.dp_fil_blown[0]
+  CZ_SEM.dp_fil_blown[1]: CZ_SEM.dp_fil_blown[1]
+  CZ_SEM.dp_display_channels[0]: CZ_SEM.dp_display_channels[0]
+  CZ_SEM.dp_display_channels[1]: CZ_SEM.dp_display_channels[1]
+  CZ_SEM.dp_line_scan[0]: CZ_SEM.dp_line_scan[0]
+  CZ_SEM.dp_line_scan[1]: CZ_SEM.dp_line_scan[1]
+  CZ_SEM.dp_spot[0]: CZ_SEM.dp_spot[0]
+  CZ_SEM.dp_spot[1]: CZ_SEM.dp_spot[1]
+  CZ_SEM.dp_windowing[0]: CZ_SEM.dp_windowing[0]
+  CZ_SEM.dp_windowing[1]: CZ_SEM.dp_windowing[1]
+  CZ_SEM.dp_vent_inhibited[0]: CZ_SEM.dp_vent_inhibited[0]
+  CZ_SEM.dp_vent_inhibited[1]: CZ_SEM.dp_vent_inhibited[1]
+  CZ_SEM.dp_gate_valve[0]: CZ_SEM.dp_gate_valve[0]
+  CZ_SEM.dp_gate_valve[1]: CZ_SEM.dp_gate_valve[1]
+  CZ_SEM.dp_4qbsd[0]: CZ_SEM.dp_4qbsd[0]
+  CZ_SEM.dp_4qbsd[1]: CZ_SEM.dp_4qbsd[1]
+  CZ_SEM.dp_4qbsd_gain[0]: CZ_SEM.dp_4qbsd_gain[0]
+  CZ_SEM.dp_4qbsd_gain[1]: CZ_SEM.dp_4qbsd_gain[1]
+  CZ_SEM.dp_4qbsd_visible[0]: CZ_SEM.dp_4qbsd_visible[0]
+  CZ_SEM.dp_4qbsd_visible[1]: CZ_SEM.dp_4qbsd_visible[1]
+  CZ_SEM.dp_4qbsd_q4[0]: CZ_SEM.dp_4qbsd_q4[0]
+  CZ_SEM.dp_4qbsd_q4[1]: CZ_SEM.dp_4qbsd_q4[1]
+  CZ_SEM.dp_4qbsd_q3[0]: CZ_SEM.dp_4qbsd_q3[0]
+  CZ_SEM.dp_4qbsd_q3[1]: CZ_SEM.dp_4qbsd_q3[1]
+  CZ_SEM.dp_4qbsd_q2[0]: CZ_SEM.dp_4qbsd_q2[0]
+  CZ_SEM.dp_4qbsd_q2[1]: CZ_SEM.dp_4qbsd_q2[1]
+  CZ_SEM.dp_4qbsd_q1[0]: CZ_SEM.dp_4qbsd_q1[0]
+  CZ_SEM.dp_4qbsd_q1[1]: CZ_SEM.dp_4qbsd_q1[1]
+  CZ_SEM.dp_gate_valve_position[0]: CZ_SEM.dp_gate_valve_position[0]
+  CZ_SEM.dp_gate_valve_position[1]: CZ_SEM.dp_gate_valve_position[1]
+  CZ_SEM.dp_auto_video[0]: CZ_SEM.dp_auto_video[0]
+  CZ_SEM.dp_auto_video[1]: CZ_SEM.dp_auto_video[1]
+  CZ_SEM.dp_invert[0]: CZ_SEM.dp_invert[0]
+  CZ_SEM.dp_invert[1]: CZ_SEM.dp_invert[1]
+  CZ_SEM.dp_mixing[0]: CZ_SEM.dp_mixing[0]
+  CZ_SEM.dp_mixing[1]: CZ_SEM.dp_mixing[1]
+  GenericDetector.Name: CZ_SEM.dp_detector_channel[1]
+  CZ_SEM.dp_detector_channel[0]: CZ_SEM.dp_detector_channel[0]
+  CZ_SEM.dp_zone[0]: CZ_SEM.dp_zone[0]
+  CZ_SEM.dp_zone[1]: CZ_SEM.dp_zone[1]
+  CZ_SEM.dp_image_store[0]: CZ_SEM.dp_image_store[0]
+  CZ_SEM.dp_image_store[1]: CZ_SEM.dp_image_store[1]
+  CZ_SEM.dp_stage_tilted[0]: CZ_SEM.dp_stage_tilted[0]
+  CZ_SEM.dp_stage_tilted[1]: CZ_SEM.dp_stage_tilted[1]
+  CZ_SEM.dp_z1[0]: CZ_SEM.dp_z1[0]
+  CZ_SEM.dp_z1[1]: CZ_SEM.dp_z1[1]
+  CZ_SEM.dp_z0[0]: CZ_SEM.dp_z0[0]
+  CZ_SEM.dp_z0[1]: CZ_SEM.dp_z0[1]
+  CZ_SEM.dp_freeze_status[0]: CZ_SEM.dp_freeze_status[0]
+  CZ_SEM.dp_freeze_status[1]: CZ_SEM.dp_freeze_status[1]
+  CZ_SEM.dp_freeze_on[0]: CZ_SEM.dp_freeze_on[0]
+  CZ_SEM.dp_freeze_on[1]: CZ_SEM.dp_freeze_on[1]
+  CZ_SEM.dp_channel[0]: CZ_SEM.dp_channel[0]
+  CZ_SEM.dp_channel[1]: CZ_SEM.dp_channel[1]
+  CZ_SEM.dp_right_frozen[0]: CZ_SEM.dp_right_frozen[0]
+  CZ_SEM.dp_right_frozen[1]: CZ_SEM.dp_right_frozen[1]
+  CZ_SEM.dp_column_type[0]: CZ_SEM.dp_column_type[0]
+  CZ_SEM.dp_column_type[1]: CZ_SEM.dp_column_type[1]
+  CZ_SEM.dp_tilted[0]: CZ_SEM.dp_tilted[0]
+  CZ_SEM.dp_tilted[1]: CZ_SEM.dp_tilted[1]
+  CZ_SEM.dp_vent_invalid_reason[0]: CZ_SEM.dp_vent_invalid_reason[0]
+  CZ_SEM.dp_vent_invalid_reason[1]: CZ_SEM.dp_vent_invalid_reason[1]
+  CZ_SEM.dp_scint[0]: CZ_SEM.dp_scint[0]
+  CZ_SEM.dp_scint[1]: CZ_SEM.dp_scint[1]
+  CZ_SEM.dp_scan_orthog[0]: CZ_SEM.dp_scan_orthog[0]
+  CZ_SEM.dp_scan_orthog[1]: CZ_SEM.dp_scan_orthog[1]
+  CZ_SEM.dp_scan_rot[0]: CZ_SEM.dp_scan_rot[0]
+  CZ_SEM.dp_scan_rot[1]: CZ_SEM.dp_scan_rot[1]
+  CZ_SEM.dp_tilt_correction[0]: CZ_SEM.dp_tilt_correction[0]
+  CZ_SEM.dp_tilt_correction[1]: CZ_SEM.dp_tilt_correction[1]
+  CZ_SEM.dp_implied_invert[0]: CZ_SEM.dp_implied_invert[0]
+  CZ_SEM.dp_implied_invert[1]: CZ_SEM.dp_implied_invert[1]
+  CZ_SEM.dp_implied_detector[0]: CZ_SEM.dp_implied_detector[0]
+  CZ_SEM.dp_implied_detector[1]: CZ_SEM.dp_implied_detector[1]
+  CZ_SEM.dp_main_detector[0]: CZ_SEM.dp_main_detector[0]
+  CZ_SEM.dp_main_detector[1]: CZ_SEM.dp_main_detector[1]
+  CZ_SEM.dp_best_aperture[0]: CZ_SEM.dp_best_aperture[0]
+  CZ_SEM.dp_best_aperture[1]: CZ_SEM.dp_best_aperture[1]
+  CZ_SEM.dp_column_isolated[0]: CZ_SEM.dp_column_isolated[0]
+  CZ_SEM.dp_column_isolated[1]: CZ_SEM.dp_column_isolated[1]
+  CZ_SEM.dp_c3_rot_sign[0]: CZ_SEM.dp_c3_rot_sign[0]
+  CZ_SEM.dp_c3_rot_sign[1]: CZ_SEM.dp_c3_rot_sign[1]
+  CZ_SEM.dp_scm_range[0]: CZ_SEM.dp_scm_range[0]
+  CZ_SEM.dp_scm_range[1]: CZ_SEM.dp_scm_range[1]
+  CZ_SEM.dp_calibration[0]: CZ_SEM.dp_calibration[0]
+  CZ_SEM.dp_calibration[1]: CZ_SEM.dp_calibration[1]
+  CZ_SEM.dp_ext_scan_control[0]: CZ_SEM.dp_ext_scan_control[0]
+  CZ_SEM.dp_ext_scan_control[1]: CZ_SEM.dp_ext_scan_control[1]
+  CZ_SEM.dp_all_zones[0]: CZ_SEM.dp_all_zones[0]
+  CZ_SEM.dp_all_zones[1]: CZ_SEM.dp_all_zones[1]
+  CZ_SEM.dp_mag_range[0]: CZ_SEM.dp_mag_range[0]
+  CZ_SEM.dp_mag_range[1]: CZ_SEM.dp_mag_range[1]
+  CZ_SEM.dp_stage_angle[0]: CZ_SEM.dp_stage_angle[0]
+  CZ_SEM.dp_stage_angle[1]: CZ_SEM.dp_stage_angle[1]
+  CZ_SEM.dp_c3_rot_correction[0]: CZ_SEM.dp_c3_rot_correction[0]
+  CZ_SEM.dp_c3_rot_correction[1]: CZ_SEM.dp_c3_rot_correction[1]
+  CZ_SEM.dp_low_mag[0]: CZ_SEM.dp_low_mag[0]
+  CZ_SEM.dp_low_mag[1]: CZ_SEM.dp_low_mag[1]
+  CZ_SEM.dp_monitor[0]: CZ_SEM.dp_monitor[0]
+  CZ_SEM.dp_monitor[1]: CZ_SEM.dp_monitor[1]
+  CZ_SEM.dp_conjugate[0]: CZ_SEM.dp_conjugate[0]
+  CZ_SEM.dp_conjugate[1]: CZ_SEM.dp_conjugate[1]
+  CZ_SEM.dp_column_mode[0]: CZ_SEM.dp_column_mode[0]
+  CZ_SEM.dp_column_mode[1]: CZ_SEM.dp_column_mode[1]
+  CZ_SEM.dp_frozen[0]: CZ_SEM.dp_frozen[0]
+  CZ_SEM.dp_frozen[1]: CZ_SEM.dp_frozen[1]
+  CZ_SEM.dp_lut_mode[0]: CZ_SEM.dp_lut_mode[0]
+  CZ_SEM.dp_lut_mode[1]: CZ_SEM.dp_lut_mode[1]
+  CZ_SEM.dp_saturate_at[0]: CZ_SEM.dp_saturate_at[0]
+  CZ_SEM.dp_saturate_at[1]: CZ_SEM.dp_saturate_at[1]
+  CZ_SEM.dp_freeze_blanks[0]: CZ_SEM.dp_freeze_blanks[0]
+  CZ_SEM.dp_freeze_blanks[1]: CZ_SEM.dp_freeze_blanks[1]
+  CZ_SEM.dp_output_reduction[0]: CZ_SEM.dp_output_reduction[0]
+  CZ_SEM.dp_output_reduction[1]: CZ_SEM.dp_output_reduction[1]
+  CZ_SEM.dp_image_detect[0]: CZ_SEM.dp_image_detect[0]
+  CZ_SEM.dp_image_detect[1]: CZ_SEM.dp_image_detect[1]
+  CZ_SEM.dp_extractor_trip[0]: CZ_SEM.dp_extractor_trip[0]
+  CZ_SEM.dp_extractor_trip[1]: CZ_SEM.dp_extractor_trip[1]
+  CZ_SEM.dp_ebbu_mode[0]: CZ_SEM.dp_ebbu_mode[0]
+  CZ_SEM.dp_ebbu_mode[1]: CZ_SEM.dp_ebbu_mode[1]
+  CZ_SEM.dp_crosshairs[0]: CZ_SEM.dp_crosshairs[0]
+  CZ_SEM.dp_crosshairs[1]: CZ_SEM.dp_crosshairs[1]
+  CZ_SEM.dp_fixed_aperture[0]: CZ_SEM.dp_fixed_aperture[0]
+  CZ_SEM.dp_fixed_aperture[1]: CZ_SEM.dp_fixed_aperture[1]
+  CZ_SEM.dp_track_z[0]: CZ_SEM.dp_track_z[0]
+  CZ_SEM.dp_track_z[1]: CZ_SEM.dp_track_z[1]
+  CZ_SEM.dp_sem[0]: CZ_SEM.dp_sem[0]
+  CZ_SEM.dp_sem[1]: CZ_SEM.dp_sem[1]
+  CZ_SEM.dp_supervisor[0]: CZ_SEM.dp_supervisor[0]
+  CZ_SEM.dp_supervisor[1]: CZ_SEM.dp_supervisor[1]
+  CZ_SEM.dp_user_mag_cal[0]: CZ_SEM.dp_user_mag_cal[0]
+  CZ_SEM.dp_user_mag_cal[1]: CZ_SEM.dp_user_mag_cal[1]
+  CZ_SEM.dp_condenser[0]: CZ_SEM.dp_condenser[0]
+  CZ_SEM.dp_condenser[1]: CZ_SEM.dp_condenser[1]
+  CZ_SEM.dp_input_lut_mode[0]: CZ_SEM.dp_input_lut_mode[0]
+  CZ_SEM.dp_input_lut_mode[1]: CZ_SEM.dp_input_lut_mode[1]
+  CZ_SEM.dp_scangen[0]: CZ_SEM.dp_scangen[0]
+  CZ_SEM.dp_scangen[1]: CZ_SEM.dp_scangen[1]
+  Plane.PixelDwellTime: CZ_SEM.dp_dwell_time[1]
+  Plane.PixelDwellTimeUnit: CZ_SEM.dp_dwell_time[2]
+  CZ_SEM.dp_dwell_time[0]: CZ_SEM.dp_dwell_time[0]
+  CZ_SEM.dp_user[0]: CZ_SEM.dp_user[0]
+  CZ_SEM.dp_user[1]: CZ_SEM.dp_user[1]
+  CZ_SEM.dp_scm_status[0]: CZ_SEM.dp_scm_status[0]
+  CZ_SEM.dp_scm_status[1]: CZ_SEM.dp_scm_status[1]
+  CZ_SEM.dp_partial_vent[0]: CZ_SEM.dp_partial_vent[0]
+  CZ_SEM.dp_partial_vent[1]: CZ_SEM.dp_partial_vent[1]
+  CZ_SEM.dp_compucentric_mode[0]: CZ_SEM.dp_compucentric_mode[0]
+  CZ_SEM.dp_compucentric_mode[1]: CZ_SEM.dp_compucentric_mode[1]
+  CZ_SEM.dp_water_ok[0]: CZ_SEM.dp_water_ok[0]
+  CZ_SEM.dp_water_ok[1]: CZ_SEM.dp_water_ok[1]
+  CZ_SEM.dp_use_ref_mag[0]: CZ_SEM.dp_use_ref_mag[0]
+  CZ_SEM.dp_use_ref_mag[1]: CZ_SEM.dp_use_ref_mag[1]
+  CZ_SEM.dp_sample_holder[0]: CZ_SEM.dp_sample_holder[0]
+  CZ_SEM.dp_sample_holder[1]: CZ_SEM.dp_sample_holder[1]
+  CZ_SEM.dp_vpse[0]: CZ_SEM.dp_vpse[0]
+  CZ_SEM.dp_vpse[1]: CZ_SEM.dp_vpse[1]
+  CZ_SEM.dp_scangen_type[0]: CZ_SEM.dp_scangen_type[0]
+  CZ_SEM.dp_scangen_type[1]: CZ_SEM.dp_scangen_type[1]
+  CZ_SEM.dp_frame_grabber[0]: CZ_SEM.dp_frame_grabber[0]
+  CZ_SEM.dp_frame_grabber[1]: CZ_SEM.dp_frame_grabber[1]
+  CZ_SEM.dp_bsd_auto[0]: CZ_SEM.dp_bsd_auto[0]
+  CZ_SEM.dp_bsd_auto[1]: CZ_SEM.dp_bsd_auto[1]
+  CZ_SEM.dp_electron_counting[0]: CZ_SEM.dp_electron_counting[0]
+  CZ_SEM.dp_electron_counting[1]: CZ_SEM.dp_electron_counting[1]
+  CZ_SEM.dp_fib_present[0]: CZ_SEM.dp_fib_present[0]
+  CZ_SEM.dp_fib_present[1]: CZ_SEM.dp_fib_present[1]
+  CZ_SEM.dp_high_current[0]: CZ_SEM.dp_high_current[0]
+  CZ_SEM.dp_high_current[1]: CZ_SEM.dp_high_current[1]
+  CZ_SEM.dp_flood_state[0]: CZ_SEM.dp_flood_state[0]
+  CZ_SEM.dp_flood_state[1]: CZ_SEM.dp_flood_state[1]
+  CZ_SEM.dp_humidity_valve[0]: CZ_SEM.dp_humidity_valve[0]
+  CZ_SEM.dp_humidity_valve[1]: CZ_SEM.dp_humidity_valve[1]
+  CZ_SEM.dp_dual_monitor[0]: CZ_SEM.dp_dual_monitor[0]
+  CZ_SEM.dp_dual_monitor[1]: CZ_SEM.dp_dual_monitor[1]
+  CZ_SEM.dp_fixed_aperture2[0]: CZ_SEM.dp_fixed_aperture2[0]
+  CZ_SEM.dp_fixed_aperture2[1]: CZ_SEM.dp_fixed_aperture2[1]
+  CZ_SEM.dp_mains_sync[0]: CZ_SEM.dp_mains_sync[0]
+  CZ_SEM.dp_mains_sync[1]: CZ_SEM.dp_mains_sync[1]
+  CZ_SEM.dp_fib_mill_probe[0]: CZ_SEM.dp_fib_mill_probe[0]
+  CZ_SEM.dp_fib_mill_probe[1]: CZ_SEM.dp_fib_mill_probe[1]
+  CZ_SEM.dp_fib_image_probe[0]: CZ_SEM.dp_fib_image_probe[0]
+  CZ_SEM.dp_fib_image_probe[1]: CZ_SEM.dp_fib_image_probe[1]
+  CZ_SEM.dp_fib_probe[0]: CZ_SEM.dp_fib_probe[0]
+  CZ_SEM.dp_fib_probe[1]: CZ_SEM.dp_fib_probe[1]
+  CZ_SEM.dp_fib_blanked[0]: CZ_SEM.dp_fib_blanked[0]
+  CZ_SEM.dp_fib_blanked[1]: CZ_SEM.dp_fib_blanked[1]
+  CZ_SEM.dp_fib_mode[0]: CZ_SEM.dp_fib_mode[0]
+  CZ_SEM.dp_fib_mode[1]: CZ_SEM.dp_fib_mode[1]
+  CZ_SEM.dp_fast_mode[0]: CZ_SEM.dp_fast_mode[0]
+  CZ_SEM.dp_fast_mode[1]: CZ_SEM.dp_fast_mode[1]
+  CZ_SEM.dp_condenser_reversed[0]: CZ_SEM.dp_condenser_reversed[0]
+  CZ_SEM.dp_condenser_reversed[1]: CZ_SEM.dp_condenser_reversed[1]
+  CZ_SEM.dp_peltier[0]: CZ_SEM.dp_peltier[0]
+  CZ_SEM.dp_peltier[1]: CZ_SEM.dp_peltier[1]
+  CZ_SEM.dp_final_lens[0]: CZ_SEM.dp_final_lens[0]
+  CZ_SEM.dp_final_lens[1]: CZ_SEM.dp_final_lens[1]
+  CZ_SEM.dp_cls_valve[0]: CZ_SEM.dp_cls_valve[0]
+  CZ_SEM.dp_cls_valve[1]: CZ_SEM.dp_cls_valve[1]
+  CZ_SEM.dp_fib_suppressor[0]: CZ_SEM.dp_fib_suppressor[0]
+  CZ_SEM.dp_fib_suppressor[1]: CZ_SEM.dp_fib_suppressor[1]
+  CZ_SEM.dp_dc_sem_state[0]: CZ_SEM.dp_dc_sem_state[0]
+  CZ_SEM.dp_dc_sem_state[1]: CZ_SEM.dp_dc_sem_state[1]
+  CZ_SEM.dp_image_saved[0]: CZ_SEM.dp_image_saved[0]
+  CZ_SEM.dp_image_saved[1]: CZ_SEM.dp_image_saved[1]
+  CZ_SEM.dp_fib_gun_valve[0]: CZ_SEM.dp_fib_gun_valve[0]
+  CZ_SEM.dp_fib_gun_valve[1]: CZ_SEM.dp_fib_gun_valve[1]
+  CZ_SEM.dp_fib_lock_mag[0]: CZ_SEM.dp_fib_lock_mag[0]
+  CZ_SEM.dp_fib_lock_mag[1]: CZ_SEM.dp_fib_lock_mag[1]
+  CZ_SEM.dp_fib_scan[0]: CZ_SEM.dp_fib_scan[0]
+  CZ_SEM.dp_fib_scan[1]: CZ_SEM.dp_fib_scan[1]
+  CZ_SEM.dp_ep_mode[0]: CZ_SEM.dp_ep_mode[0]
+  CZ_SEM.dp_ep_mode[1]: CZ_SEM.dp_ep_mode[1]
+  CZ_SEM.dp_stem_auto[0]: CZ_SEM.dp_stem_auto[0]
+  CZ_SEM.dp_stem_auto[1]: CZ_SEM.dp_stem_auto[1]
+  CZ_SEM.dp_stem_gain[0]: CZ_SEM.dp_stem_gain[0]
+  CZ_SEM.dp_stem_gain[1]: CZ_SEM.dp_stem_gain[1]
+  CZ_SEM.dp_stem_fast[0]: CZ_SEM.dp_stem_fast[0]
+  CZ_SEM.dp_stem_fast[1]: CZ_SEM.dp_stem_fast[1]
+  CZ_SEM.dp_stem_q3[0]: CZ_SEM.dp_stem_q3[0]
+  CZ_SEM.dp_stem_q3[1]: CZ_SEM.dp_stem_q3[1]
+  CZ_SEM.dp_stem_q2[0]: CZ_SEM.dp_stem_q2[0]
+  CZ_SEM.dp_stem_q2[1]: CZ_SEM.dp_stem_q2[1]
+  CZ_SEM.dp_stem_q1[0]: CZ_SEM.dp_stem_q1[0]
+  CZ_SEM.dp_stem_q1[1]: CZ_SEM.dp_stem_q1[1]
+  CZ_SEM.dp_field_mode[0]: CZ_SEM.dp_field_mode[0]
+  CZ_SEM.dp_field_mode[1]: CZ_SEM.dp_field_mode[1]
+  CZ_SEM.dp_end_detection[0]: CZ_SEM.dp_end_detection[0]
+  CZ_SEM.dp_end_detection[1]: CZ_SEM.dp_end_detection[1]
+  CZ_SEM.dp_use_epd[0]: CZ_SEM.dp_use_epd[0]
+  CZ_SEM.dp_use_epd[1]: CZ_SEM.dp_use_epd[1]
+  CZ_SEM.dp_fib_extractor_conflict[0]: CZ_SEM.dp_fib_extractor_conflict[0]
+  CZ_SEM.dp_fib_extractor_conflict[1]: CZ_SEM.dp_fib_extractor_conflict[1]
+  CZ_SEM.dp_large_beamshift[0]: CZ_SEM.dp_large_beamshift[0]
+  CZ_SEM.dp_large_beamshift[1]: CZ_SEM.dp_large_beamshift[1]
+  CZ_SEM.dp_user_level[0]: CZ_SEM.dp_user_level[0]
+  CZ_SEM.dp_user_level[1]: CZ_SEM.dp_user_level[1]
+  CZ_SEM.dp_fisheye_mode[0]: CZ_SEM.dp_fisheye_mode[0]
+  CZ_SEM.dp_fisheye_mode[1]: CZ_SEM.dp_fisheye_mode[1]
+  CZ_SEM.dp_safe_stem_valid[0]: CZ_SEM.dp_safe_stem_valid[0]
+  CZ_SEM.dp_safe_stem_valid[1]: CZ_SEM.dp_safe_stem_valid[1]
+  CZ_SEM.dp_quattro_bandwidth[0]: CZ_SEM.dp_quattro_bandwidth[0]
+  CZ_SEM.dp_quattro_bandwidth[1]: CZ_SEM.dp_quattro_bandwidth[1]
+  CZ_SEM.dp_fisheye_fitted[0]: CZ_SEM.dp_fisheye_fitted[0]
+  CZ_SEM.dp_fisheye_fitted[1]: CZ_SEM.dp_fisheye_fitted[1]
+  CZ_SEM.dp_user_align[0]: CZ_SEM.dp_user_align[0]
+  CZ_SEM.dp_user_align[1]: CZ_SEM.dp_user_align[1]
+  CZ_SEM.dp_signalaz1[0]: CZ_SEM.dp_signalaz1[0]
+  CZ_SEM.dp_signalaz1[1]: CZ_SEM.dp_signalaz1[1]
+  CZ_SEM.dp_signalaz0[0]: CZ_SEM.dp_signalaz0[0]
+  CZ_SEM.dp_signalaz0[1]: CZ_SEM.dp_signalaz0[1]
+  CZ_SEM.dp_custom_holder[0]: CZ_SEM.dp_custom_holder[0]
+  CZ_SEM.dp_custom_holder[1]: CZ_SEM.dp_custom_holder[1]
+  CZ_SEM.dp_gis_channel[0]: CZ_SEM.dp_gis_channel[0]
+  CZ_SEM.dp_gis_channel[1]: CZ_SEM.dp_gis_channel[1]
+  CZ_SEM.dp_epse_electrode[0]: CZ_SEM.dp_epse_electrode[0]
+  CZ_SEM.dp_epse_electrode[1]: CZ_SEM.dp_epse_electrode[1]
+  CZ_SEM.dp_colour_mode[0]: CZ_SEM.dp_colour_mode[0]
+  CZ_SEM.dp_colour_mode[1]: CZ_SEM.dp_colour_mode[1]
+  CZ_SEM.dp_recipe[0]: CZ_SEM.dp_recipe[0]
+  CZ_SEM.dp_recipe[1]: CZ_SEM.dp_recipe[1]
+  CZ_SEM.dp_si_noise_reduction[0]: CZ_SEM.dp_si_noise_reduction[0]
+  CZ_SEM.dp_si_noise_reduction[1]: CZ_SEM.dp_si_noise_reduction[1]
+  CZ_SEM.dp_fib_track_wd[0]: CZ_SEM.dp_fib_track_wd[0]
+  CZ_SEM.dp_fib_track_wd[1]: CZ_SEM.dp_fib_track_wd[1]
+  CZ_SEM.dp_si_source[0]: CZ_SEM.dp_si_source[0]
+  CZ_SEM.dp_si_source[1]: CZ_SEM.dp_si_source[1]
+  CZ_SEM.dp_bsd_fast_scan[0]: CZ_SEM.dp_bsd_fast_scan[0]
+  CZ_SEM.dp_bsd_fast_scan[1]: CZ_SEM.dp_bsd_fast_scan[1]
+  CZ_SEM.dp_peltier_photo[0]: CZ_SEM.dp_peltier_photo[0]
+  CZ_SEM.dp_peltier_photo[1]: CZ_SEM.dp_peltier_photo[1]
+  CZ_SEM.dp_coolstage_type[0]: CZ_SEM.dp_coolstage_type[0]
+  CZ_SEM.dp_coolstage_type[1]: CZ_SEM.dp_coolstage_type[1]
+  CZ_SEM.dp_scd_bandwidth[0]: CZ_SEM.dp_scd_bandwidth[0]
+  CZ_SEM.dp_scd_bandwidth[1]: CZ_SEM.dp_scd_bandwidth[1]
+  CZ_SEM.dp_scd_auto[0]: CZ_SEM.dp_scd_auto[0]
+  CZ_SEM.dp_scd_auto[1]: CZ_SEM.dp_scd_auto[1]
+  CZ_SEM.dp_scd_gain[0]: CZ_SEM.dp_scd_gain[0]
+  CZ_SEM.dp_scd_gain[1]: CZ_SEM.dp_scd_gain[1]
+  CZ_SEM.dp_fib_mag_range[0]: CZ_SEM.dp_fib_mag_range[0]
+  CZ_SEM.dp_fib_mag_range[1]: CZ_SEM.dp_fib_mag_range[1]
+  CZ_SEM.dp_epse_bandwidth[0]: CZ_SEM.dp_epse_bandwidth[0]
+  CZ_SEM.dp_epse_bandwidth[1]: CZ_SEM.dp_epse_bandwidth[1]
+  CZ_SEM.dp_epse_auto[0]: CZ_SEM.dp_epse_auto[0]
+  CZ_SEM.dp_epse_auto[1]: CZ_SEM.dp_epse_auto[1]
+  CZ_SEM.dp_epse_gain[0]: CZ_SEM.dp_epse_gain[0]
+  CZ_SEM.dp_epse_gain[1]: CZ_SEM.dp_epse_gain[1]
+  CZ_SEM.dp_fib_error[0]: CZ_SEM.dp_fib_error[0]
+  CZ_SEM.dp_fib_error[1]: CZ_SEM.dp_fib_error[1]
+  CZ_SEM.dp_igp_enabled[0]: CZ_SEM.dp_igp_enabled[0]
+  CZ_SEM.dp_igp_enabled[1]: CZ_SEM.dp_igp_enabled[1]
+  CZ_SEM.dp_optiprobe[0]: CZ_SEM.dp_optiprobe[0]
+  CZ_SEM.dp_optiprobe[1]: CZ_SEM.dp_optiprobe[1]
+  CZ_SEM.dp_fib_wide_view[0]: CZ_SEM.dp_fib_wide_view[0]
+  CZ_SEM.dp_fib_wide_view[1]: CZ_SEM.dp_fib_wide_view[1]
+  CZ_SEM.dp_fib_column[0]: CZ_SEM.dp_fib_column[0]
+  CZ_SEM.dp_fib_column[1]: CZ_SEM.dp_fib_column[1]
+  CZ_SEM.dp_ar_gun[0]: CZ_SEM.dp_ar_gun[0]
+  CZ_SEM.dp_ar_gun[1]: CZ_SEM.dp_ar_gun[1]
+  CZ_SEM.dp_ion_detector_mode[0]: CZ_SEM.dp_ion_detector_mode[0]
+  CZ_SEM.dp_ion_detector_mode[1]: CZ_SEM.dp_ion_detector_mode[1]
+  CZ_SEM.dp_ar_mill[0]: CZ_SEM.dp_ar_mill[0]
+  CZ_SEM.dp_ar_mill[1]: CZ_SEM.dp_ar_mill[1]
+  CZ_SEM.dp_vpse2[0]: CZ_SEM.dp_vpse2[0]
+  CZ_SEM.dp_vpse2[1]: CZ_SEM.dp_vpse2[1]
+  CZ_SEM.dp_4qbsd_q5[0]: CZ_SEM.dp_4qbsd_q5[0]
+  CZ_SEM.dp_4qbsd_q5[1]: CZ_SEM.dp_4qbsd_q5[1]
+  CZ_SEM.dp_jazz_gain[0]: CZ_SEM.dp_jazz_gain[0]
+  CZ_SEM.dp_jazz_gain[1]: CZ_SEM.dp_jazz_gain[1]
+  CZ_SEM.dp_peltier_type[0]: CZ_SEM.dp_peltier_type[0]
+  CZ_SEM.dp_peltier_type[1]: CZ_SEM.dp_peltier_type[1]
+  CZ_SEM.dp_ar_mfcvalve[0]: CZ_SEM.dp_ar_mfcvalve[0]
+  CZ_SEM.dp_ar_mfcvalve[1]: CZ_SEM.dp_ar_mfcvalve[1]
+  CZ_SEM.dp_jazz_bandwidth[0]: CZ_SEM.dp_jazz_bandwidth[0]
+  CZ_SEM.dp_jazz_bandwidth[1]: CZ_SEM.dp_jazz_bandwidth[1]
+  CZ_SEM.dp_ar_scan[0]: CZ_SEM.dp_ar_scan[0]
+  CZ_SEM.dp_ar_scan[1]: CZ_SEM.dp_ar_scan[1]
+  Instrument.Vacuum.ChargeCompensation.Type: CZ_SEM.dp_cc_type[1]
+  CZ_SEM.dp_cc_type[0]: CZ_SEM.dp_cc_type[0]
+  CZ_SEM.dp_bakeout_full[0]: CZ_SEM.dp_bakeout_full[0]
+  CZ_SEM.dp_bakeout_full[1]: CZ_SEM.dp_bakeout_full[1]
+  Instrument.Vacuum.ChargeCompensation.GasInjectionChannel: CZ_SEM.dp_cc_on_gis_channel[1]
+  CZ_SEM.dp_cc_on_gis_channel[0]: CZ_SEM.dp_cc_on_gis_channel[0]
+  CZ_SEM.dp_stage_bias[0]: CZ_SEM.dp_stage_bias[0]
+  CZ_SEM.dp_stage_bias[1]: CZ_SEM.dp_stage_bias[1]
+  CZ_SEM.dp_stage_comms_fail[0]: CZ_SEM.dp_stage_comms_fail[0]
+  CZ_SEM.dp_stage_comms_fail[1]: CZ_SEM.dp_stage_comms_fail[1]
+  CZ_SEM.dp_vac_comms_fail[0]: CZ_SEM.dp_vac_comms_fail[0]
+  CZ_SEM.dp_vac_comms_fail[1]: CZ_SEM.dp_vac_comms_fail[1]
+  CZ_SEM.dp_bsd_mode[0]: CZ_SEM.dp_bsd_mode[0]
+  CZ_SEM.dp_bsd_mode[1]: CZ_SEM.dp_bsd_mode[1]
+  CZ_SEM.dp_vp_optibeam[0]: CZ_SEM.dp_vp_optibeam[0]
+  CZ_SEM.dp_vp_optibeam[1]: CZ_SEM.dp_vp_optibeam[1]
+  CZ_SEM.dp_hese2_fitted[0]: CZ_SEM.dp_hese2_fitted[0]
+  CZ_SEM.dp_hese2_fitted[1]: CZ_SEM.dp_hese2_fitted[1]
+  CZ_SEM.dp_mgs_evac_state[0]: CZ_SEM.dp_mgs_evac_state[0]
+  CZ_SEM.dp_mgs_evac_state[1]: CZ_SEM.dp_mgs_evac_state[1]
+  CZ_SEM.dp_gis_shutdown_state[0]: CZ_SEM.dp_gis_shutdown_state[0]
+  CZ_SEM.dp_gis_shutdown_state[1]: CZ_SEM.dp_gis_shutdown_state[1]
+  CZ_SEM.dp_optibeam_state[0]: CZ_SEM.dp_optibeam_state[0]
+  CZ_SEM.dp_optibeam_state[1]: CZ_SEM.dp_optibeam_state[1]
+  CZ_SEM.dp_runupstate[0]: CZ_SEM.dp_runupstate[0]
+  CZ_SEM.dp_runupstate[1]: CZ_SEM.dp_runupstate[1]
+  CZ_SEM.dp_operating_mode[0]: CZ_SEM.dp_operating_mode[0]
+  CZ_SEM.dp_operating_mode[1]: CZ_SEM.dp_operating_mode[1]
+  CZ_SEM.dp_c3reversal[0]: CZ_SEM.dp_c3reversal[0]
+  CZ_SEM.dp_c3reversal[1]: CZ_SEM.dp_c3reversal[1]
+  CZ_SEM.dp_scanrate[0]: CZ_SEM.dp_scanrate[0]
+  CZ_SEM.dp_scanrate[1]: CZ_SEM.dp_scanrate[1]
+  CZ_SEM.dp_calmode[0]: CZ_SEM.dp_calmode[0]
+  CZ_SEM.dp_calmode[1]: CZ_SEM.dp_calmode[1]
+  CZ_SEM.dp_stem_seg_mode[0]: CZ_SEM.dp_stem_seg_mode[0]
+  CZ_SEM.dp_stem_seg_mode[1]: CZ_SEM.dp_stem_seg_mode[1]
+  CZ_SEM.dp_vacstatus[0]: CZ_SEM.dp_vacstatus[0]
+  CZ_SEM.dp_vacstatus[1]: CZ_SEM.dp_vacstatus[1]
+  CZ_SEM.dp_column_chamber_valve[0]: CZ_SEM.dp_column_chamber_valve[0]
+  CZ_SEM.dp_column_chamber_valve[1]: CZ_SEM.dp_column_chamber_valve[1]
+  CZ_SEM.dp_column_pumping[0]: CZ_SEM.dp_column_pumping[0]
+  CZ_SEM.dp_column_pumping[1]: CZ_SEM.dp_column_pumping[1]
+  CZ_SEM.dp_noise_reduction[0]: CZ_SEM.dp_noise_reduction[0]
+  CZ_SEM.dp_noise_reduction[1]: CZ_SEM.dp_noise_reduction[1]
+  CZ_SEM.dp_left_frozen[0]: CZ_SEM.dp_left_frozen[0]
+  CZ_SEM.dp_left_frozen[1]: CZ_SEM.dp_left_frozen[1]
+  Instrument.Vacuum.ChargeCompensation.Enabled: CZ_SEM.dp_cc_status[1]
+  CZ_SEM.dp_cc_status[0]: CZ_SEM.dp_cc_status[0]
+  CZ_SEM.dp_ar_gun_state[0]: CZ_SEM.dp_ar_gun_state[0]
+  CZ_SEM.dp_ar_gun_state[1]: CZ_SEM.dp_ar_gun_state[1]
+  CZ_SEM.dp_out_type[0]: CZ_SEM.dp_out_type[0]
+  CZ_SEM.dp_out_type[1]: CZ_SEM.dp_out_type[1]
+  Instrument.Vacuum.VacuumMode: CZ_SEM.dp_vac_mode[1]
+  CZ_SEM.dp_vac_mode[0]: CZ_SEM.dp_vac_mode[0]
+  CZ_SEM.dp_fib_imaging[0]: CZ_SEM.dp_fib_imaging[0]
+  CZ_SEM.dp_fib_imaging[1]: CZ_SEM.dp_fib_imaging[1]
+  CZ_SEM.dp_fib_gun_state[0]: CZ_SEM.dp_fib_gun_state[0]
+  CZ_SEM.dp_fib_gun_state[1]: CZ_SEM.dp_fib_gun_state[1]
+  CZ_SEM.ap_c3[0]: CZ_SEM.ap_c3[0]
+  CZ_SEM.ap_c3[1]: CZ_SEM.ap_c3[1]
+  CZ_SEM.ap_c3[2]: CZ_SEM.ap_c3[2]
+  CZ_SEM.ap_c2[0]: CZ_SEM.ap_c2[0]
+  CZ_SEM.ap_c2[1]: CZ_SEM.ap_c2[1]
+  CZ_SEM.ap_c2[2]: CZ_SEM.ap_c2[2]
+  CZ_SEM.ap_c1[0]: CZ_SEM.ap_c1[0]
+  CZ_SEM.ap_c1[1]: CZ_SEM.ap_c1[1]
+  CZ_SEM.ap_c1[2]: CZ_SEM.ap_c1[2]
+  CZ_SEM.ap_stageangle[0]: CZ_SEM.ap_stageangle[0]
+  CZ_SEM.ap_stageangle[1]: CZ_SEM.ap_stageangle[1]
+  CZ_SEM.ap_stageangle[2]: CZ_SEM.ap_stageangle[2]
+  CZ_SEM.ap_scanorthog[0]: CZ_SEM.ap_scanorthog[0]
+  CZ_SEM.ap_scanorthog[1]: CZ_SEM.ap_scanorthog[1]
+  CZ_SEM.ap_scanorthog[2]: CZ_SEM.ap_scanorthog[2]
+  Image.BeamScanSettings.Rotation: CZ_SEM.ap_scanrotation[1]
+  CZ_SEM.ap_scanrotation[0]: CZ_SEM.ap_scanrotation[0]
+  CZ_SEM.ap_scanrotation[1]: CZ_SEM.ap_scanrotation[2]
+  Image.ElectronBeamSettings.WorkingDistance.Value: CZ_SEM.ap_wd[1]
+  Image.ElectronBeamSettings.WorkingDistance.Unit: CZ_SEM.ap_wd[2]
+  CZ_SEM.ap_wd[0]: CZ_SEM.ap_wd[0]
+  CZ_SEM.ap_mag[0]: CZ_SEM.ap_mag[0]
+  CZ_SEM.ap_mag[1]: CZ_SEM.ap_mag[1]
+  CZ_SEM.ap_mag[2]: CZ_SEM.ap_mag[2]
+  CZ_SEM.ap_mag_comp_ampl[0]: CZ_SEM.ap_mag_comp_ampl[0]
+  CZ_SEM.ap_mag_comp_ampl[1]: CZ_SEM.ap_mag_comp_ampl[1]
+  CZ_SEM.ap_mag_comp_ampl[2]: CZ_SEM.ap_mag_comp_ampl[2]
+  LightPath.GenericDetectorSettings.Brightness: CZ_SEM.ap_brightness[1]
+  CZ_SEM.ap_brightness[0]: CZ_SEM.ap_brightness[0]
+  CZ_SEM.ap_brightness[1]: CZ_SEM.ap_brightness[2]
+  CZ_SEM.ap_manualcurrent[0]: CZ_SEM.ap_manualcurrent[0]
+  CZ_SEM.ap_manualcurrent[1]: CZ_SEM.ap_manualcurrent[1]
+  CZ_SEM.ap_manualcurrent[2]: CZ_SEM.ap_manualcurrent[2]
+  CZ_SEM.ap_manualkv[0]: CZ_SEM.ap_manualkv[0]
+  CZ_SEM.ap_manualkv[1]: CZ_SEM.ap_manualkv[1]
+  CZ_SEM.ap_manualkv[2]: CZ_SEM.ap_manualkv[2]
+  CZ_SEM.ap_usermaxcurrent[0]: CZ_SEM.ap_usermaxcurrent[0]
+  CZ_SEM.ap_usermaxcurrent[1]: CZ_SEM.ap_usermaxcurrent[1]
+  CZ_SEM.ap_usermaxcurrent[2]: CZ_SEM.ap_usermaxcurrent[2]
+  Image.ElectronBeamSettings.Current.Value: CZ_SEM.ap_iprobe[1]
+  Image.ElectronBeamSettings.Current.Unit: CZ_SEM.ap_iprobe[2]
+  CZ_SEM.ap_iprobe[0]: CZ_SEM.ap_iprobe[0]
+  CZ_SEM.ap_emissionzoom[0]: CZ_SEM.ap_emissionzoom[0]
+  CZ_SEM.ap_emissionzoom[1]: CZ_SEM.ap_emissionzoom[1]
+  CZ_SEM.ap_frame_time[0]: CZ_SEM.ap_frame_time[0]
+  CZ_SEM.ap_frame_time[1]: CZ_SEM.ap_frame_time[1]
+  CZ_SEM.ap_frame_time[2]: CZ_SEM.ap_frame_time[2]
+  Image.BeamScanSettings.LineTime: CZ_SEM.ap_line_time[1]
+  Image.BeamScanSettings.LineTimeUnit: CZ_SEM.ap_line_time[2]
+  CZ_SEM.ap_line_time[0]: CZ_SEM.ap_line_time[0]
+  CZ_SEM.ap_fcf_tilt[0]: CZ_SEM.ap_fcf_tilt[0]
+  CZ_SEM.ap_fcf_tilt[1]: CZ_SEM.ap_fcf_tilt[1]
+  CZ_SEM.ap_fcf_tilt[2]: CZ_SEM.ap_fcf_tilt[2]
+  CZ_SEM.ap_tilt_angle[0]: CZ_SEM.ap_tilt_angle[0]
+  CZ_SEM.ap_tilt_angle[1]: CZ_SEM.ap_tilt_angle[1]
+  CZ_SEM.ap_tilt_angle[2]: CZ_SEM.ap_tilt_angle[2]
+  CZ_SEM.ap_tilt_axis[0]: CZ_SEM.ap_tilt_axis[0]
+  CZ_SEM.ap_tilt_axis[1]: CZ_SEM.ap_tilt_axis[1]
+  CZ_SEM.ap_tilt_axis[2]: CZ_SEM.ap_tilt_axis[2]
+  CZ_SEM.ap_c3rem[0]: CZ_SEM.ap_c3rem[0]
+  CZ_SEM.ap_c3rem[1]: CZ_SEM.ap_c3rem[1]
+  CZ_SEM.ap_c3cal[0]: CZ_SEM.ap_c3cal[0]
+  CZ_SEM.ap_c3cal[1]: CZ_SEM.ap_c3cal[1]
+  CZ_SEM.ap_c2rem[0]: CZ_SEM.ap_c2rem[0]
+  CZ_SEM.ap_c2rem[1]: CZ_SEM.ap_c2rem[1]
+  CZ_SEM.ap_c2cal[0]: CZ_SEM.ap_c2cal[0]
+  CZ_SEM.ap_c2cal[1]: CZ_SEM.ap_c2cal[1]
+  CZ_SEM.ap_c1rem[0]: CZ_SEM.ap_c1rem[0]
+  CZ_SEM.ap_c1rem[1]: CZ_SEM.ap_c1rem[1]
+  CZ_SEM.ap_c1cal[0]: CZ_SEM.ap_c1cal[0]
+  CZ_SEM.ap_c1cal[1]: CZ_SEM.ap_c1cal[1]
+  CZ_SEM.ap_mag_comp_offset[0]: CZ_SEM.ap_mag_comp_offset[0]
+  CZ_SEM.ap_mag_comp_offset[1]: CZ_SEM.ap_mag_comp_offset[1]
+  Image.ElectronBeamSettings.Stigmator.X: CZ_SEM.ap_stig_x[1]
+  CZ_SEM.ap_stig_x[0]: CZ_SEM.ap_stig_x[0]
+  CZ_SEM.ap_stig_x[1]: CZ_SEM.ap_stig_x[2]
+  CZ_SEM.ap_apertureposn_y[0]: CZ_SEM.ap_apertureposn_y[0]
+  CZ_SEM.ap_apertureposn_y[1]: CZ_SEM.ap_apertureposn_y[1]
+  CZ_SEM.ap_apertureposn_y[2]: CZ_SEM.ap_apertureposn_y[2]
+  CZ_SEM.ap_apertureposn_x[0]: CZ_SEM.ap_apertureposn_x[0]
+  CZ_SEM.ap_apertureposn_x[1]: CZ_SEM.ap_apertureposn_x[1]
+  CZ_SEM.ap_apertureposn_x[2]: CZ_SEM.ap_apertureposn_x[2]
+  Image.ElectronOpticsSettings.Aperture[0].Diameter.Value: CZ_SEM.ap_aperturesize[1]
+  Image.ElectronOpticsSettings.Aperture[0].Diameter.Unit: CZ_SEM.ap_aperturesize[2]
+  CZ_SEM.ap_aperturesize[0]: CZ_SEM.ap_aperturesize[0]
+  CZ_SEM.ap_zoompos_y[0]: CZ_SEM.ap_zoompos_y[0]
+  CZ_SEM.ap_zoompos_y[1]: CZ_SEM.ap_zoompos_y[1]
+  CZ_SEM.ap_zoompos_x[0]: CZ_SEM.ap_zoompos_x[0]
+  CZ_SEM.ap_zoompos_x[1]: CZ_SEM.ap_zoompos_x[1]
+  Image.ElectronBeamSettings.Shift.Y: CZ_SEM.ap_beamshift_y[1]
+  CZ_SEM.ap_beamshift_y[0]: CZ_SEM.ap_beamshift_y[0]
+  CZ_SEM.ap_beamshift_y[1]: CZ_SEM.ap_beamshift_y[2]
+  Image.ElectronBeamSettings.Shift.X: CZ_SEM.ap_beamshift_x[1]
+  CZ_SEM.ap_beamshift_x[0]: CZ_SEM.ap_beamshift_x[0]
+  CZ_SEM.ap_beamshift_x[1]: CZ_SEM.ap_beamshift_x[2]
+  CZ_SEM.ap_guntilt_y[0]: CZ_SEM.ap_guntilt_y[0]
+  CZ_SEM.ap_guntilt_y[1]: CZ_SEM.ap_guntilt_y[1]
+  CZ_SEM.ap_guntilt_y[2]: CZ_SEM.ap_guntilt_y[2]
+  CZ_SEM.ap_guntilt_x[0]: CZ_SEM.ap_guntilt_x[0]
+  CZ_SEM.ap_guntilt_x[1]: CZ_SEM.ap_guntilt_x[1]
+  CZ_SEM.ap_guntilt_x[2]: CZ_SEM.ap_guntilt_x[2]
+  CZ_SEM.ap_gunshift_y[0]: CZ_SEM.ap_gunshift_y[0]
+  CZ_SEM.ap_gunshift_y[1]: CZ_SEM.ap_gunshift_y[1]
+  CZ_SEM.ap_gunshift_y[2]: CZ_SEM.ap_gunshift_y[2]
+  CZ_SEM.ap_gunshift_x[0]: CZ_SEM.ap_gunshift_x[0]
+  CZ_SEM.ap_gunshift_x[1]: CZ_SEM.ap_gunshift_x[1]
+  CZ_SEM.ap_gunshift_x[2]: CZ_SEM.ap_gunshift_x[2]
+  CZ_SEM.ap_magcalheight[0]: CZ_SEM.ap_magcalheight[0]
+  CZ_SEM.ap_magcalheight[1]: CZ_SEM.ap_magcalheight[1]
+  CZ_SEM.ap_magcalheight[2]: CZ_SEM.ap_magcalheight[2]
+  CZ_SEM.ap_magcalwidth[0]: CZ_SEM.ap_magcalwidth[0]
+  CZ_SEM.ap_magcalwidth[1]: CZ_SEM.ap_magcalwidth[1]
+  CZ_SEM.ap_magcalwidth[2]: CZ_SEM.ap_magcalwidth[2]
+  CZ_SEM.ap_red_raster_h[0]: CZ_SEM.ap_red_raster_h[0]
+  CZ_SEM.ap_red_raster_h[1]: CZ_SEM.ap_red_raster_h[1]
+  CZ_SEM.ap_red_raster_w[0]: CZ_SEM.ap_red_raster_w[0]
+  CZ_SEM.ap_red_raster_w[1]: CZ_SEM.ap_red_raster_w[1]
+  CZ_SEM.ap_red_raster_posn_y[0]: CZ_SEM.ap_red_raster_posn_y[0]
+  CZ_SEM.ap_red_raster_posn_y[1]: CZ_SEM.ap_red_raster_posn_y[1]
+  CZ_SEM.ap_red_raster_posn_x[0]: CZ_SEM.ap_red_raster_posn_x[0]
+  CZ_SEM.ap_red_raster_posn_x[1]: CZ_SEM.ap_red_raster_posn_x[1]
+  CZ_SEM.ap_focus_rotation_comp[0]: CZ_SEM.ap_focus_rotation_comp[0]
+  CZ_SEM.ap_focus_rotation_comp[1]: CZ_SEM.ap_focus_rotation_comp[1]
+  CZ_SEM.ap_focus_rotation_comp[2]: CZ_SEM.ap_focus_rotation_comp[2]
+  CZ_SEM.ap_dual_mag_offset_y[0]: CZ_SEM.ap_dual_mag_offset_y[0]
+  CZ_SEM.ap_dual_mag_offset_y[1]: CZ_SEM.ap_dual_mag_offset_y[1]
+  CZ_SEM.ap_dual_mag_offset_x[0]: CZ_SEM.ap_dual_mag_offset_x[0]
+  CZ_SEM.ap_dual_mag_offset_x[1]: CZ_SEM.ap_dual_mag_offset_x[1]
+  CZ_SEM.ap_spot_posn_y[0]: CZ_SEM.ap_spot_posn_y[0]
+  CZ_SEM.ap_spot_posn_y[1]: CZ_SEM.ap_spot_posn_y[1]
+  CZ_SEM.ap_spot_posn_x[0]: CZ_SEM.ap_spot_posn_x[0]
+  CZ_SEM.ap_spot_posn_x[1]: CZ_SEM.ap_spot_posn_x[1]
+  CZ_SEM.ap_zoom_factor[0]: CZ_SEM.ap_zoom_factor[0]
+  CZ_SEM.ap_zoom_factor[1]: CZ_SEM.ap_zoom_factor[1]
+  Image.ElectronBeamSettings.Stigmator.Y: CZ_SEM.ap_stig_y[1]
+  CZ_SEM.ap_stig_y[0]: CZ_SEM.ap_stig_y[0]
+  CZ_SEM.ap_stig_y[1]: CZ_SEM.ap_stig_y[2]
+  CZ_SEM.ap_ppb_3[0]: CZ_SEM.ap_ppb_3[0]
+  CZ_SEM.ap_ppb_3[1]: CZ_SEM.ap_ppb_3[1]
+  CZ_SEM.ap_ppb_3[2]: CZ_SEM.ap_ppb_3[2]
+  CZ_SEM.ap_ppb_2[0]: CZ_SEM.ap_ppb_2[0]
+  CZ_SEM.ap_ppb_2[1]: CZ_SEM.ap_ppb_2[1]
+  CZ_SEM.ap_ppb_2[2]: CZ_SEM.ap_ppb_2[2]
+  CZ_SEM.ap_ppb_1[0]: CZ_SEM.ap_ppb_1[0]
+  CZ_SEM.ap_ppb_1[1]: CZ_SEM.ap_ppb_1[1]
+  CZ_SEM.ap_ppb_1[2]: CZ_SEM.ap_ppb_1[2]
+  CZ_SEM.ap_ppb_0[0]: CZ_SEM.ap_ppb_0[0]
+  CZ_SEM.ap_ppb_0[1]: CZ_SEM.ap_ppb_0[1]
+  CZ_SEM.ap_ppb_0[2]: CZ_SEM.ap_ppb_0[2]
+  CZ_SEM.ap_ppa_3[0]: CZ_SEM.ap_ppa_3[0]
+  CZ_SEM.ap_ppa_3[1]: CZ_SEM.ap_ppa_3[1]
+  CZ_SEM.ap_ppa_3[2]: CZ_SEM.ap_ppa_3[2]
+  CZ_SEM.ap_ppa_2[0]: CZ_SEM.ap_ppa_2[0]
+  CZ_SEM.ap_ppa_2[1]: CZ_SEM.ap_ppa_2[1]
+  CZ_SEM.ap_ppa_2[2]: CZ_SEM.ap_ppa_2[2]
+  CZ_SEM.ap_ppa_1[0]: CZ_SEM.ap_ppa_1[0]
+  CZ_SEM.ap_ppa_1[1]: CZ_SEM.ap_ppa_1[1]
+  CZ_SEM.ap_ppa_1[2]: CZ_SEM.ap_ppa_1[2]
+  CZ_SEM.ap_ppa_0[0]: CZ_SEM.ap_ppa_0[0]
+  CZ_SEM.ap_ppa_0[1]: CZ_SEM.ap_ppa_0[1]
+  CZ_SEM.ap_ppa_0[2]: CZ_SEM.ap_ppa_0[2]
+  CZ_SEM.ap_radial_3[0]: CZ_SEM.ap_radial_3[0]
+  CZ_SEM.ap_radial_3[1]: CZ_SEM.ap_radial_3[1]
+  CZ_SEM.ap_radial_3[2]: CZ_SEM.ap_radial_3[2]
+  CZ_SEM.ap_radial_2[0]: CZ_SEM.ap_radial_2[0]
+  CZ_SEM.ap_radial_2[1]: CZ_SEM.ap_radial_2[1]
+  CZ_SEM.ap_radial_2[2]: CZ_SEM.ap_radial_2[2]
+  CZ_SEM.ap_radial_1[0]: CZ_SEM.ap_radial_1[0]
+  CZ_SEM.ap_radial_1[1]: CZ_SEM.ap_radial_1[1]
+  CZ_SEM.ap_radial_1[2]: CZ_SEM.ap_radial_1[2]
+  CZ_SEM.ap_radial_0[0]: CZ_SEM.ap_radial_0[0]
+  CZ_SEM.ap_radial_0[1]: CZ_SEM.ap_radial_0[1]
+  CZ_SEM.ap_radial_0[2]: CZ_SEM.ap_radial_0[2]
+  CZ_SEM.ap_angular_3[0]: CZ_SEM.ap_angular_3[0]
+  CZ_SEM.ap_angular_3[1]: CZ_SEM.ap_angular_3[1]
+  CZ_SEM.ap_angular_3[2]: CZ_SEM.ap_angular_3[2]
+  CZ_SEM.ap_angular_2[0]: CZ_SEM.ap_angular_2[0]
+  CZ_SEM.ap_angular_2[1]: CZ_SEM.ap_angular_2[1]
+  CZ_SEM.ap_angular_2[2]: CZ_SEM.ap_angular_2[2]
+  CZ_SEM.ap_angular_1[0]: CZ_SEM.ap_angular_1[0]
+  CZ_SEM.ap_angular_1[1]: CZ_SEM.ap_angular_1[1]
+  CZ_SEM.ap_angular_1[2]: CZ_SEM.ap_angular_1[2]
+  CZ_SEM.ap_angular_0[0]: CZ_SEM.ap_angular_0[0]
+  CZ_SEM.ap_angular_0[1]: CZ_SEM.ap_angular_0[1]
+  CZ_SEM.ap_angular_0[2]: CZ_SEM.ap_angular_0[2]
+  CZ_SEM.ap_stage_fields_y[0]: CZ_SEM.ap_stage_fields_y[0]
+  CZ_SEM.ap_stage_fields_y[1]: CZ_SEM.ap_stage_fields_y[1]
+  CZ_SEM.ap_stage_fields_x[0]: CZ_SEM.ap_stage_fields_x[0]
+  CZ_SEM.ap_stage_fields_x[1]: CZ_SEM.ap_stage_fields_x[1]
+  CZ_SEM.ap_stage_scan_angle[0]: CZ_SEM.ap_stage_scan_angle[0]
+  CZ_SEM.ap_stage_scan_angle[1]: CZ_SEM.ap_stage_scan_angle[1]
+  CZ_SEM.ap_stage_scan_angle[2]: CZ_SEM.ap_stage_scan_angle[2]
+  CZ_SEM.ap_stage_vector_z[0]: CZ_SEM.ap_stage_vector_z[0]
+  CZ_SEM.ap_stage_vector_z[1]: CZ_SEM.ap_stage_vector_z[1]
+  CZ_SEM.ap_stage_vector_z[2]: CZ_SEM.ap_stage_vector_z[2]
+  CZ_SEM.ap_stage_vector_y[0]: CZ_SEM.ap_stage_vector_y[0]
+  CZ_SEM.ap_stage_vector_y[1]: CZ_SEM.ap_stage_vector_y[1]
+  CZ_SEM.ap_stage_vector_y[2]: CZ_SEM.ap_stage_vector_y[2]
+  CZ_SEM.ap_stage_vector_x[0]: CZ_SEM.ap_stage_vector_x[0]
+  CZ_SEM.ap_stage_vector_x[1]: CZ_SEM.ap_stage_vector_x[1]
+  CZ_SEM.ap_stage_vector_x[2]: CZ_SEM.ap_stage_vector_x[2]
+  CZ_SEM.ap_stage_goto_z[0]: CZ_SEM.ap_stage_goto_z[0]
+  CZ_SEM.ap_stage_goto_z[1]: CZ_SEM.ap_stage_goto_z[1]
+  CZ_SEM.ap_stage_goto_z[2]: CZ_SEM.ap_stage_goto_z[2]
+  CZ_SEM.ap_stage_goto_y[0]: CZ_SEM.ap_stage_goto_y[0]
+  CZ_SEM.ap_stage_goto_y[1]: CZ_SEM.ap_stage_goto_y[1]
+  CZ_SEM.ap_stage_goto_y[2]: CZ_SEM.ap_stage_goto_y[2]
+  CZ_SEM.ap_stage_goto_x[0]: CZ_SEM.ap_stage_goto_x[0]
+  CZ_SEM.ap_stage_goto_x[1]: CZ_SEM.ap_stage_goto_x[1]
+  CZ_SEM.ap_stage_goto_x[2]: CZ_SEM.ap_stage_goto_x[2]
+  CZ_SEM.ap_profile_w[0]: CZ_SEM.ap_profile_w[0]
+  CZ_SEM.ap_profile_w[1]: CZ_SEM.ap_profile_w[1]
+  CZ_SEM.ap_profile_w[2]: CZ_SEM.ap_profile_w[2]
+  CZ_SEM.ap_eht_set_max[0]: CZ_SEM.ap_eht_set_max[0]
+  CZ_SEM.ap_eht_set_max[1]: CZ_SEM.ap_eht_set_max[1]
+  CZ_SEM.ap_eht_set_max[2]: CZ_SEM.ap_eht_set_max[2]
+  CZ_SEM.ap_beam_current[0]: CZ_SEM.ap_beam_current[0]
+  CZ_SEM.ap_beam_current[1]: CZ_SEM.ap_beam_current[1]
+  CZ_SEM.ap_beam_current[2]: CZ_SEM.ap_beam_current[2]
+  CZ_SEM.ap_pixel_size[0]: CZ_SEM.ap_pixel_size[0]
+  CZ_SEM.ap_pixel_size[1]: CZ_SEM.ap_pixel_size[1]
+  CZ_SEM.ap_pixel_size[2]: CZ_SEM.ap_pixel_size[2]
+  Instrument.Vacuum.GunVacuum: CZ_SEM.ap_column_vac[1]
+  CZ_SEM.ap_column_vac[0]: CZ_SEM.ap_column_vac[0]
+  CZ_SEM.ap_column_vac[1]: CZ_SEM.ap_column_vac[2]
+  Instrument.Vacuum.SystemVacuum: CZ_SEM.ap_system_vac[1]
+  CZ_SEM.ap_system_vac[0]: CZ_SEM.ap_system_vac[0]
+  CZ_SEM.ap_system_vac[1]: CZ_SEM.ap_system_vac[2]
+  CZ_SEM.ap_stage_low_z[0]: CZ_SEM.ap_stage_low_z[0]
+  CZ_SEM.ap_stage_low_z[1]: CZ_SEM.ap_stage_low_z[1]
+  CZ_SEM.ap_stage_low_z[2]: CZ_SEM.ap_stage_low_z[2]
+  CZ_SEM.ap_stage_low_y[0]: CZ_SEM.ap_stage_low_y[0]
+  CZ_SEM.ap_stage_low_y[1]: CZ_SEM.ap_stage_low_y[1]
+  CZ_SEM.ap_stage_low_y[2]: CZ_SEM.ap_stage_low_y[2]
+  CZ_SEM.ap_stage_low_x[0]: CZ_SEM.ap_stage_low_x[0]
+  CZ_SEM.ap_stage_low_x[1]: CZ_SEM.ap_stage_low_x[1]
+  CZ_SEM.ap_stage_low_x[2]: CZ_SEM.ap_stage_low_x[2]
+  CZ_SEM.ap_stage_high_z[0]: CZ_SEM.ap_stage_high_z[0]
+  CZ_SEM.ap_stage_high_z[1]: CZ_SEM.ap_stage_high_z[1]
+  CZ_SEM.ap_stage_high_z[2]: CZ_SEM.ap_stage_high_z[2]
+  CZ_SEM.ap_stage_high_y[0]: CZ_SEM.ap_stage_high_y[0]
+  CZ_SEM.ap_stage_high_y[1]: CZ_SEM.ap_stage_high_y[1]
+  CZ_SEM.ap_stage_high_y[2]: CZ_SEM.ap_stage_high_y[2]
+  CZ_SEM.ap_stage_high_x[0]: CZ_SEM.ap_stage_high_x[0]
+  CZ_SEM.ap_stage_high_x[1]: CZ_SEM.ap_stage_high_x[1]
+  CZ_SEM.ap_stage_high_x[2]: CZ_SEM.ap_stage_high_x[2]
+  CZ_SEM.ap_stage_at_field_y[0]: CZ_SEM.ap_stage_at_field_y[0]
+  CZ_SEM.ap_stage_at_field_y[1]: CZ_SEM.ap_stage_at_field_y[1]
+  CZ_SEM.ap_stage_at_field_x[0]: CZ_SEM.ap_stage_at_field_x[0]
+  CZ_SEM.ap_stage_at_field_x[1]: CZ_SEM.ap_stage_at_field_x[1]
+  CZ_SEM.ap_stage_goto_field_y[0]: CZ_SEM.ap_stage_goto_field_y[0]
+  CZ_SEM.ap_stage_goto_field_y[1]: CZ_SEM.ap_stage_goto_field_y[1]
+  CZ_SEM.ap_stage_goto_field_x[0]: CZ_SEM.ap_stage_goto_field_x[0]
+  CZ_SEM.ap_stage_goto_field_x[1]: CZ_SEM.ap_stage_goto_field_x[1]
+  CZ_SEM.ap_stage_field_size_y[0]: CZ_SEM.ap_stage_field_size_y[0]
+  CZ_SEM.ap_stage_field_size_y[1]: CZ_SEM.ap_stage_field_size_y[1]
+  CZ_SEM.ap_stage_field_size_y[2]: CZ_SEM.ap_stage_field_size_y[2]
+  CZ_SEM.ap_stage_field_size_x[0]: CZ_SEM.ap_stage_field_size_x[0]
+  CZ_SEM.ap_stage_field_size_x[1]: CZ_SEM.ap_stage_field_size_x[1]
+  CZ_SEM.ap_stage_field_size_x[2]: CZ_SEM.ap_stage_field_size_x[2]
+  LightPath.GenericDetectorSettings.Contrast: CZ_SEM.ap_contrast[1]
+  CZ_SEM.ap_contrast[0]: CZ_SEM.ap_contrast[0]
+  CZ_SEM.ap_contrast[1]: CZ_SEM.ap_contrast[2]
+  CZ_SEM.ap_offset[0]: CZ_SEM.ap_offset[0]
+  CZ_SEM.ap_offset[1]: CZ_SEM.ap_offset[1]
+  CZ_SEM.ap_offset[2]: CZ_SEM.ap_offset[2]
+  CZ_SEM.ap_gain[0]: CZ_SEM.ap_gain[0]
+  CZ_SEM.ap_gain[1]: CZ_SEM.ap_gain[1]
+  CZ_SEM.ap_gain[2]: CZ_SEM.ap_gain[2]
+  CZ_SEM.ap_gamma[0]: CZ_SEM.ap_gamma[0]
+  CZ_SEM.ap_gamma[1]: CZ_SEM.ap_gamma[1]
+  Image.BeamScanSettings.Integration[0].Unit:
+  - CZ_SEM.ap_line_int_count[1]
+  Image.BeamScanSettings.Integration[0].Method:
+  - CZ_SEM.ap_line_int_count[1]
+  Image.BeamScanSettings.Integration[0].Number: CZ_SEM.ap_line_int_count[1]
+  CZ_SEM.ap_line_int_count[0]: CZ_SEM.ap_line_int_count[0]
+  CZ_SEM.ap_frame_int_count[0]: CZ_SEM.ap_frame_int_count[0]
+  CZ_SEM.ap_frame_int_count[1]: CZ_SEM.ap_frame_int_count[1]
+  Image.BeamScanSettings.Integration[1].Unit:
+  - CZ_SEM.ap_frame_average_count[1]
+  Image.BeamScanSettings.Integration[1].Method:
+  - CZ_SEM.ap_frame_average_count[1]
+  Image.BeamScanSettings.Integration[1].Number: CZ_SEM.ap_frame_average_count[1]
+  CZ_SEM.ap_frame_average_count[0]: CZ_SEM.ap_frame_average_count[0]
+  CZ_SEM.ap_k2[0]: CZ_SEM.ap_k2[0]
+  CZ_SEM.ap_k2[1]: CZ_SEM.ap_k2[1]
+  CZ_SEM.ap_k1[0]: CZ_SEM.ap_k1[0]
+  CZ_SEM.ap_k1[1]: CZ_SEM.ap_k1[1]
+  CZ_SEM.ap_scm[0]: CZ_SEM.ap_scm[0]
+  CZ_SEM.ap_scm[1]: CZ_SEM.ap_scm[1]
+  CZ_SEM.ap_scm[2]: CZ_SEM.ap_scm[2]
+  CZ_SEM.ap_mag1[0]: CZ_SEM.ap_mag1[0]
+  CZ_SEM.ap_mag1[1]: CZ_SEM.ap_mag1[1]
+  CZ_SEM.ap_mag0[0]: CZ_SEM.ap_mag0[0]
+  CZ_SEM.ap_mag0[1]: CZ_SEM.ap_mag0[1]
+  CZ_SEM.ap_collector_bias[0]: CZ_SEM.ap_collector_bias[0]
+  CZ_SEM.ap_collector_bias[1]: CZ_SEM.ap_collector_bias[1]
+  CZ_SEM.ap_collector_bias[2]: CZ_SEM.ap_collector_bias[2]
+  CZ_SEM.ap_auto_contrast[0]: CZ_SEM.ap_auto_contrast[0]
+  CZ_SEM.ap_auto_contrast[1]: CZ_SEM.ap_auto_contrast[1]
+  CZ_SEM.ap_auto_contrast[2]: CZ_SEM.ap_auto_contrast[2]
+  CZ_SEM.ap_auto_bright[0]: CZ_SEM.ap_auto_bright[0]
+  CZ_SEM.ap_auto_bright[1]: CZ_SEM.ap_auto_bright[1]
+  CZ_SEM.ap_auto_bright[2]: CZ_SEM.ap_auto_bright[2]
+  CZ_SEM.ap_frame_ampl[0]: CZ_SEM.ap_frame_ampl[0]
+  CZ_SEM.ap_frame_ampl[1]: CZ_SEM.ap_frame_ampl[1]
+  CZ_SEM.ap_implied_offset[0]: CZ_SEM.ap_implied_offset[0]
+  CZ_SEM.ap_implied_offset[1]: CZ_SEM.ap_implied_offset[1]
+  CZ_SEM.ap_implied_offset[2]: CZ_SEM.ap_implied_offset[2]
+  CZ_SEM.ap_implied_gain[0]: CZ_SEM.ap_implied_gain[0]
+  CZ_SEM.ap_implied_gain[1]: CZ_SEM.ap_implied_gain[1]
+  CZ_SEM.ap_implied_gain[2]: CZ_SEM.ap_implied_gain[2]
+  CZ_SEM.ap_filament_age[0]: CZ_SEM.ap_filament_age[0]
+  CZ_SEM.ap_filament_age[1]: CZ_SEM.ap_filament_age[1]
+  CZ_SEM.ap_filament_age[2]: CZ_SEM.ap_filament_age[2]
+  CZ_SEM.ap_beam_offset_y[0]: CZ_SEM.ap_beam_offset_y[0]
+  CZ_SEM.ap_beam_offset_y[1]: CZ_SEM.ap_beam_offset_y[1]
+  CZ_SEM.ap_beam_offset_y[2]: CZ_SEM.ap_beam_offset_y[2]
+  CZ_SEM.ap_beam_offset_x[0]: CZ_SEM.ap_beam_offset_x[0]
+  CZ_SEM.ap_beam_offset_x[1]: CZ_SEM.ap_beam_offset_x[1]
+  CZ_SEM.ap_beam_offset_x[2]: CZ_SEM.ap_beam_offset_x[2]
+  Image.BeamScanSettings.FieldOfView.Y.Value: CZ_SEM.ap_height[1]
+  Image.BeamScanSettings.FieldOfView.Y.Unit: CZ_SEM.ap_height[2]
+  CZ_SEM.ap_height[0]: CZ_SEM.ap_height[0]
+  Image.BeamScanSettings.FieldOfView.X.Value: CZ_SEM.ap_width[1]
+  Image.BeamScanSettings.FieldOfView.X.Unit: CZ_SEM.ap_width[2]
+  CZ_SEM.ap_width[0]: CZ_SEM.ap_width[0]
+  CZ_SEM.ap_conjugate[0]: CZ_SEM.ap_conjugate[0]
+  CZ_SEM.ap_conjugate[1]: CZ_SEM.ap_conjugate[1]
+  CZ_SEM.ap_conjugate[2]: CZ_SEM.ap_conjugate[2]
+  CZ_SEM.ap_dual_mag_y_slope[0]: CZ_SEM.ap_dual_mag_y_slope[0]
+  CZ_SEM.ap_dual_mag_y_slope[1]: CZ_SEM.ap_dual_mag_y_slope[1]
+  CZ_SEM.ap_alias_wd[0]: CZ_SEM.ap_alias_wd[0]
+  CZ_SEM.ap_alias_wd[1]: CZ_SEM.ap_alias_wd[1]
+  CZ_SEM.ap_alias_wd[2]: CZ_SEM.ap_alias_wd[2]
+  CZ_SEM.ap_dual_mag_slope[0]: CZ_SEM.ap_dual_mag_slope[0]
+  CZ_SEM.ap_dual_mag_slope[1]: CZ_SEM.ap_dual_mag_slope[1]
+  CZ_SEM.ap_minmag[0]: CZ_SEM.ap_minmag[0]
+  CZ_SEM.ap_minmag[1]: CZ_SEM.ap_minmag[1]
+  CZ_SEM.ap_minmag[2]: CZ_SEM.ap_minmag[2]
+  CZ_SEM.ap_spotsize[0]: CZ_SEM.ap_spotsize[0]
+  CZ_SEM.ap_spotsize[1]: CZ_SEM.ap_spotsize[1]
+  Image.BeamScanSettings.Integration[2].Unit:
+  - CZ_SEM.ap_line_average_count[1]
+  Image.BeamScanSettings.Integration[2].Method:
+  - CZ_SEM.ap_line_average_count[1]
+  Image.BeamScanSettings.Integration[2].Number: CZ_SEM.ap_line_average_count[1]
+  CZ_SEM.ap_line_average_count[0]: CZ_SEM.ap_line_average_count[0]
+  CZ_SEM.ap_photo_number[0]: CZ_SEM.ap_photo_number[0]
+  CZ_SEM.ap_photo_number[1]: CZ_SEM.ap_photo_number[1]
+  CZ_SEM.ap_scan_offset_y[0]: CZ_SEM.ap_scan_offset_y[0]
+  CZ_SEM.ap_scan_offset_y[1]: CZ_SEM.ap_scan_offset_y[1]
+  CZ_SEM.ap_scan_offset_x[0]: CZ_SEM.ap_scan_offset_x[0]
+  CZ_SEM.ap_scan_offset_x[1]: CZ_SEM.ap_scan_offset_x[1]
+  CZ_SEM.ap_field_overlap[0]: CZ_SEM.ap_field_overlap[0]
+  CZ_SEM.ap_field_overlap[1]: CZ_SEM.ap_field_overlap[1]
+  CZ_SEM.ap_field_overlap[2]: CZ_SEM.ap_field_overlap[2]
+  CZ_SEM.ap_xtalk21[0]: CZ_SEM.ap_xtalk21[0]
+  CZ_SEM.ap_xtalk21[1]: CZ_SEM.ap_xtalk21[1]
+  CZ_SEM.ap_xtalk12[0]: CZ_SEM.ap_xtalk12[0]
+  CZ_SEM.ap_xtalk12[1]: CZ_SEM.ap_xtalk12[1]
+  CZ_SEM.ap_min_wd[0]: CZ_SEM.ap_min_wd[0]
+  CZ_SEM.ap_min_wd[1]: CZ_SEM.ap_min_wd[1]
+  CZ_SEM.ap_min_wd[2]: CZ_SEM.ap_min_wd[2]
+  CZ_SEM.ap_max_wd[0]: CZ_SEM.ap_max_wd[0]
+  CZ_SEM.ap_max_wd[1]: CZ_SEM.ap_max_wd[1]
+  CZ_SEM.ap_max_wd[2]: CZ_SEM.ap_max_wd[2]
+  CZ_SEM.ap_area_fraction[0]: CZ_SEM.ap_area_fraction[0]
+  CZ_SEM.ap_area_fraction[1]: CZ_SEM.ap_area_fraction[1]
+  CZ_SEM.ap_area_fraction[2]: CZ_SEM.ap_area_fraction[2]
+  CZ_SEM.ap_white_detect[0]: CZ_SEM.ap_white_detect[0]
+  CZ_SEM.ap_white_detect[1]: CZ_SEM.ap_white_detect[1]
+  CZ_SEM.ap_white_detect[2]: CZ_SEM.ap_white_detect[2]
+  CZ_SEM.ap_black_detect[0]: CZ_SEM.ap_black_detect[0]
+  CZ_SEM.ap_black_detect[1]: CZ_SEM.ap_black_detect[1]
+  CZ_SEM.ap_black_detect[2]: CZ_SEM.ap_black_detect[2]
+  CZ_SEM.ap_eht_set_min[0]: CZ_SEM.ap_eht_set_min[0]
+  CZ_SEM.ap_eht_set_min[1]: CZ_SEM.ap_eht_set_min[1]
+  CZ_SEM.ap_eht_set_min[2]: CZ_SEM.ap_eht_set_min[2]
+  CZ_SEM.ap_mag_shift_y[0]: CZ_SEM.ap_mag_shift_y[0]
+  CZ_SEM.ap_mag_shift_y[1]: CZ_SEM.ap_mag_shift_y[1]
+  CZ_SEM.ap_mag_shift_x[0]: CZ_SEM.ap_mag_shift_x[0]
+  CZ_SEM.ap_mag_shift_x[1]: CZ_SEM.ap_mag_shift_x[1]
+  CZ_SEM.ap_stage_vector_t[0]: CZ_SEM.ap_stage_vector_t[0]
+  CZ_SEM.ap_stage_vector_t[1]: CZ_SEM.ap_stage_vector_t[1]
+  CZ_SEM.ap_stage_vector_t[2]: CZ_SEM.ap_stage_vector_t[2]
+  CZ_SEM.ap_stage_vector_r[0]: CZ_SEM.ap_stage_vector_r[0]
+  CZ_SEM.ap_stage_vector_r[1]: CZ_SEM.ap_stage_vector_r[1]
+  CZ_SEM.ap_stage_vector_r[2]: CZ_SEM.ap_stage_vector_r[2]
+  CZ_SEM.ap_stage_goto_t[0]: CZ_SEM.ap_stage_goto_t[0]
+  CZ_SEM.ap_stage_goto_t[1]: CZ_SEM.ap_stage_goto_t[1]
+  CZ_SEM.ap_stage_goto_t[2]: CZ_SEM.ap_stage_goto_t[2]
+  CZ_SEM.ap_stage_goto_r[0]: CZ_SEM.ap_stage_goto_r[0]
+  CZ_SEM.ap_stage_goto_r[1]: CZ_SEM.ap_stage_goto_r[1]
+  CZ_SEM.ap_stage_goto_r[2]: CZ_SEM.ap_stage_goto_r[2]
+  CZ_SEM.ap_beam_time[0]: CZ_SEM.ap_beam_time[0]
+  CZ_SEM.ap_beam_time[1]: CZ_SEM.ap_beam_time[1]
+  CZ_SEM.ap_beam_time[2]: CZ_SEM.ap_beam_time[2]
+  CZ_SEM.ap_spot[0]: CZ_SEM.ap_spot[0]
+  CZ_SEM.ap_spot[1]: CZ_SEM.ap_spot[1]
+  CZ_SEM.ap_actualext[0]: CZ_SEM.ap_actualext[0]
+  CZ_SEM.ap_actualext[1]: CZ_SEM.ap_actualext[1]
+  CZ_SEM.ap_actualext[2]: CZ_SEM.ap_actualext[2]
+  CZ_SEM.ap_hcstage_temp[0]: CZ_SEM.ap_hcstage_temp[0]
+  CZ_SEM.ap_hcstage_temp[1]: CZ_SEM.ap_hcstage_temp[1]
+  CZ_SEM.ap_hcstage_temp[2]: CZ_SEM.ap_hcstage_temp[2]
+  CZ_SEM.ap_stage_low_t[0]: CZ_SEM.ap_stage_low_t[0]
+  CZ_SEM.ap_stage_low_t[1]: CZ_SEM.ap_stage_low_t[1]
+  CZ_SEM.ap_stage_low_t[2]: CZ_SEM.ap_stage_low_t[2]
+  CZ_SEM.ap_stage_high_t[0]: CZ_SEM.ap_stage_high_t[0]
+  CZ_SEM.ap_stage_high_t[1]: CZ_SEM.ap_stage_high_t[1]
+  CZ_SEM.ap_stage_high_t[2]: CZ_SEM.ap_stage_high_t[2]
+  CZ_SEM.ap_nominalfil[0]: CZ_SEM.ap_nominalfil[0]
+  CZ_SEM.ap_nominalfil[1]: CZ_SEM.ap_nominalfil[1]
+  CZ_SEM.ap_nominalfil[2]: CZ_SEM.ap_nominalfil[2]
+  CZ_SEM.ap_nominalext[0]: CZ_SEM.ap_nominalext[0]
+  CZ_SEM.ap_nominalext[1]: CZ_SEM.ap_nominalext[1]
+  CZ_SEM.ap_nominalext[2]: CZ_SEM.ap_nominalext[2]
+  CZ_SEM.ap_extcurrent[0]: CZ_SEM.ap_extcurrent[0]
+  CZ_SEM.ap_extcurrent[1]: CZ_SEM.ap_extcurrent[1]
+  CZ_SEM.ap_extcurrent[2]: CZ_SEM.ap_extcurrent[2]
+  CZ_SEM.ap_actuallens[0]: CZ_SEM.ap_actuallens[0]
+  CZ_SEM.ap_actuallens[1]: CZ_SEM.ap_actuallens[1]
+  CZ_SEM.ap_actuallens[2]: CZ_SEM.ap_actuallens[2]
+  CZ_SEM.ap_actualsupp[0]: CZ_SEM.ap_actualsupp[0]
+  CZ_SEM.ap_actualsupp[1]: CZ_SEM.ap_actualsupp[1]
+  CZ_SEM.ap_actualsupp[2]: CZ_SEM.ap_actualsupp[2]
+  CZ_SEM.ap_manualext[0]: CZ_SEM.ap_manualext[0]
+  CZ_SEM.ap_manualext[1]: CZ_SEM.ap_manualext[1]
+  CZ_SEM.ap_manualext[2]: CZ_SEM.ap_manualext[2]
+  CZ_SEM.ap_test_val[0]: CZ_SEM.ap_test_val[0]
+  CZ_SEM.ap_test_val[1]: CZ_SEM.ap_test_val[1]
+  CZ_SEM.ap_test_n[0]: CZ_SEM.ap_test_n[0]
+  CZ_SEM.ap_test_n[1]: CZ_SEM.ap_test_n[1]
+  CZ_SEM.ap_gun_y[0]: CZ_SEM.ap_gun_y[0]
+  CZ_SEM.ap_gun_y[1]: CZ_SEM.ap_gun_y[1]
+  CZ_SEM.ap_gun_y[2]: CZ_SEM.ap_gun_y[2]
+  CZ_SEM.ap_gun_x[0]: CZ_SEM.ap_gun_x[0]
+  CZ_SEM.ap_gun_x[1]: CZ_SEM.ap_gun_x[1]
+  CZ_SEM.ap_gun_x[2]: CZ_SEM.ap_gun_x[2]
+  CZ_SEM.ap_aperture_y[0]: CZ_SEM.ap_aperture_y[0]
+  CZ_SEM.ap_aperture_y[1]: CZ_SEM.ap_aperture_y[1]
+  CZ_SEM.ap_aperture_y[2]: CZ_SEM.ap_aperture_y[2]
+  CZ_SEM.ap_aperture_x[0]: CZ_SEM.ap_aperture_x[0]
+  CZ_SEM.ap_aperture_x[1]: CZ_SEM.ap_aperture_x[1]
+  CZ_SEM.ap_aperture_x[2]: CZ_SEM.ap_aperture_x[2]
+  CZ_SEM.ap_aperture_align_y[0]: CZ_SEM.ap_aperture_align_y[0]
+  CZ_SEM.ap_aperture_align_y[1]: CZ_SEM.ap_aperture_align_y[1]
+  CZ_SEM.ap_aperture_align_y[2]: CZ_SEM.ap_aperture_align_y[2]
+  CZ_SEM.ap_aperture_align_x[0]: CZ_SEM.ap_aperture_align_x[0]
+  CZ_SEM.ap_aperture_align_x[1]: CZ_SEM.ap_aperture_align_x[1]
+  CZ_SEM.ap_aperture_align_x[2]: CZ_SEM.ap_aperture_align_x[2]
+  CZ_SEM.ap_gunalign_y[0]: CZ_SEM.ap_gunalign_y[0]
+  CZ_SEM.ap_gunalign_y[1]: CZ_SEM.ap_gunalign_y[1]
+  CZ_SEM.ap_gunalign_y[2]: CZ_SEM.ap_gunalign_y[2]
+  CZ_SEM.ap_gunalign_x[0]: CZ_SEM.ap_gunalign_x[0]
+  CZ_SEM.ap_gunalign_x[1]: CZ_SEM.ap_gunalign_x[1]
+  CZ_SEM.ap_gunalign_x[2]: CZ_SEM.ap_gunalign_x[2]
+  Instrument.Vacuum.SampleVacuum: CZ_SEM.ap_chamber_pressure[1]
+  CZ_SEM.ap_chamber_pressure[0]: CZ_SEM.ap_chamber_pressure[0]
+  CZ_SEM.ap_chamber_pressure[1]: CZ_SEM.ap_chamber_pressure[2]
+  CZ_SEM.ap_hp_target[0]: CZ_SEM.ap_hp_target[0]
+  CZ_SEM.ap_hp_target[1]: CZ_SEM.ap_hp_target[1]
+  CZ_SEM.ap_hp_target[2]: CZ_SEM.ap_hp_target[2]
+  CZ_SEM.ap_stage_goto_m[0]: CZ_SEM.ap_stage_goto_m[0]
+  CZ_SEM.ap_stage_goto_m[1]: CZ_SEM.ap_stage_goto_m[1]
+  CZ_SEM.ap_stage_goto_m[2]: CZ_SEM.ap_stage_goto_m[2]
+  CZ_SEM.ap_max_extractor_v[0]: CZ_SEM.ap_max_extractor_v[0]
+  CZ_SEM.ap_max_extractor_v[1]: CZ_SEM.ap_max_extractor_v[1]
+  CZ_SEM.ap_max_extractor_v[2]: CZ_SEM.ap_max_extractor_v[2]
+  CZ_SEM.ap_eht_cal_30kv[0]: CZ_SEM.ap_eht_cal_30kv[0]
+  CZ_SEM.ap_eht_cal_30kv[1]: CZ_SEM.ap_eht_cal_30kv[1]
+  CZ_SEM.ap_eht_cal_30kv[2]: CZ_SEM.ap_eht_cal_30kv[2]
+  CZ_SEM.ap_eht_cal_24kv[0]: CZ_SEM.ap_eht_cal_24kv[0]
+  CZ_SEM.ap_eht_cal_24kv[1]: CZ_SEM.ap_eht_cal_24kv[1]
+  CZ_SEM.ap_eht_cal_24kv[2]: CZ_SEM.ap_eht_cal_24kv[2]
+  CZ_SEM.ap_eht_cal_10kv[0]: CZ_SEM.ap_eht_cal_10kv[0]
+  CZ_SEM.ap_eht_cal_10kv[1]: CZ_SEM.ap_eht_cal_10kv[1]
+  CZ_SEM.ap_eht_cal_10kv[2]: CZ_SEM.ap_eht_cal_10kv[2]
+  CZ_SEM.ap_eht_cal_100[0]: CZ_SEM.ap_eht_cal_100[0]
+  CZ_SEM.ap_eht_cal_100[1]: CZ_SEM.ap_eht_cal_100[1]
+  CZ_SEM.ap_eht_cal_100[2]: CZ_SEM.ap_eht_cal_100[2]
+  CZ_SEM.ap_cursor_height[0]: CZ_SEM.ap_cursor_height[0]
+  CZ_SEM.ap_cursor_height[1]: CZ_SEM.ap_cursor_height[1]
+  CZ_SEM.ap_cursor_height[2]: CZ_SEM.ap_cursor_height[2]
+  CZ_SEM.ap_cursor_width[0]: CZ_SEM.ap_cursor_width[0]
+  CZ_SEM.ap_cursor_width[1]: CZ_SEM.ap_cursor_width[1]
+  CZ_SEM.ap_cursor_width[2]: CZ_SEM.ap_cursor_width[2]
+  CZ_SEM.ap_profile_top[0]: CZ_SEM.ap_profile_top[0]
+  CZ_SEM.ap_profile_top[1]: CZ_SEM.ap_profile_top[1]
+  CZ_SEM.ap_min_ext[0]: CZ_SEM.ap_min_ext[0]
+  CZ_SEM.ap_min_ext[1]: CZ_SEM.ap_min_ext[1]
+  CZ_SEM.ap_min_ext[2]: CZ_SEM.ap_min_ext[2]
+  CZ_SEM.ap_manuallens[0]: CZ_SEM.ap_manuallens[0]
+  CZ_SEM.ap_manuallens[1]: CZ_SEM.ap_manuallens[1]
+  CZ_SEM.ap_manuallens[2]: CZ_SEM.ap_manuallens[2]
+  CZ_SEM.ap_manualsupp[0]: CZ_SEM.ap_manualsupp[0]
+  CZ_SEM.ap_manualsupp[1]: CZ_SEM.ap_manualsupp[1]
+  CZ_SEM.ap_manualsupp[2]: CZ_SEM.ap_manualsupp[2]
+  CZ_SEM.ap_ppa_5[0]: CZ_SEM.ap_ppa_5[0]
+  CZ_SEM.ap_ppa_5[1]: CZ_SEM.ap_ppa_5[1]
+  CZ_SEM.ap_ppa_5[2]: CZ_SEM.ap_ppa_5[2]
+  CZ_SEM.ap_ppa_4[0]: CZ_SEM.ap_ppa_4[0]
+  CZ_SEM.ap_ppa_4[1]: CZ_SEM.ap_ppa_4[1]
+  CZ_SEM.ap_ppa_4[2]: CZ_SEM.ap_ppa_4[2]
+  CZ_SEM.ap_profile_w2[0]: CZ_SEM.ap_profile_w2[0]
+  CZ_SEM.ap_profile_w2[1]: CZ_SEM.ap_profile_w2[1]
+  CZ_SEM.ap_profile_w2[2]: CZ_SEM.ap_profile_w2[2]
+  CZ_SEM.ap_profile_w1[0]: CZ_SEM.ap_profile_w1[0]
+  CZ_SEM.ap_profile_w1[1]: CZ_SEM.ap_profile_w1[1]
+  CZ_SEM.ap_profile_w1[2]: CZ_SEM.ap_profile_w1[2]
+  CZ_SEM.ap_mag_gain_y[0]: CZ_SEM.ap_mag_gain_y[0]
+  CZ_SEM.ap_mag_gain_y[1]: CZ_SEM.ap_mag_gain_y[1]
+  CZ_SEM.ap_mag_gain_x[0]: CZ_SEM.ap_mag_gain_x[0]
+  CZ_SEM.ap_mag_gain_x[1]: CZ_SEM.ap_mag_gain_x[1]
+  CZ_SEM.ap_stage_vector_m[0]: CZ_SEM.ap_stage_vector_m[0]
+  CZ_SEM.ap_stage_vector_m[1]: CZ_SEM.ap_stage_vector_m[1]
+  CZ_SEM.ap_stage_vector_m[2]: CZ_SEM.ap_stage_vector_m[2]
+  CZ_SEM.ap_stage_high_m[0]: CZ_SEM.ap_stage_high_m[0]
+  CZ_SEM.ap_stage_high_m[1]: CZ_SEM.ap_stage_high_m[1]
+  CZ_SEM.ap_stage_high_m[2]: CZ_SEM.ap_stage_high_m[2]
+  CZ_SEM.ap_stage_low_m[0]: CZ_SEM.ap_stage_low_m[0]
+  CZ_SEM.ap_stage_low_m[1]: CZ_SEM.ap_stage_low_m[1]
+  CZ_SEM.ap_stage_low_m[2]: CZ_SEM.ap_stage_low_m[2]
+  CZ_SEM.ap_h_5[0]: CZ_SEM.ap_h_5[0]
+  CZ_SEM.ap_h_5[1]: CZ_SEM.ap_h_5[1]
+  CZ_SEM.ap_h_5[2]: CZ_SEM.ap_h_5[2]
+  CZ_SEM.ap_h_4[0]: CZ_SEM.ap_h_4[0]
+  CZ_SEM.ap_h_4[1]: CZ_SEM.ap_h_4[1]
+  CZ_SEM.ap_h_4[2]: CZ_SEM.ap_h_4[2]
+  CZ_SEM.ap_h_3[0]: CZ_SEM.ap_h_3[0]
+  CZ_SEM.ap_h_3[1]: CZ_SEM.ap_h_3[1]
+  CZ_SEM.ap_h_3[2]: CZ_SEM.ap_h_3[2]
+  CZ_SEM.ap_h_2[0]: CZ_SEM.ap_h_2[0]
+  CZ_SEM.ap_h_2[1]: CZ_SEM.ap_h_2[1]
+  CZ_SEM.ap_h_2[2]: CZ_SEM.ap_h_2[2]
+  CZ_SEM.ap_h_1[0]: CZ_SEM.ap_h_1[0]
+  CZ_SEM.ap_h_1[1]: CZ_SEM.ap_h_1[1]
+  CZ_SEM.ap_h_1[2]: CZ_SEM.ap_h_1[2]
+  CZ_SEM.ap_h_0[0]: CZ_SEM.ap_h_0[0]
+  CZ_SEM.ap_h_0[1]: CZ_SEM.ap_h_0[1]
+  CZ_SEM.ap_h_0[2]: CZ_SEM.ap_h_0[2]
+  CZ_SEM.ap_ppb_6[0]: CZ_SEM.ap_ppb_6[0]
+  CZ_SEM.ap_ppb_6[1]: CZ_SEM.ap_ppb_6[1]
+  CZ_SEM.ap_ppb_6[2]: CZ_SEM.ap_ppb_6[2]
+  CZ_SEM.ap_ppb_5[0]: CZ_SEM.ap_ppb_5[0]
+  CZ_SEM.ap_ppb_5[1]: CZ_SEM.ap_ppb_5[1]
+  CZ_SEM.ap_ppb_5[2]: CZ_SEM.ap_ppb_5[2]
+  CZ_SEM.ap_ppb_4[0]: CZ_SEM.ap_ppb_4[0]
+  CZ_SEM.ap_ppb_4[1]: CZ_SEM.ap_ppb_4[1]
+  CZ_SEM.ap_ppb_4[2]: CZ_SEM.ap_ppb_4[2]
+  CZ_SEM.ap_ppa_9[0]: CZ_SEM.ap_ppa_9[0]
+  CZ_SEM.ap_ppa_9[1]: CZ_SEM.ap_ppa_9[1]
+  CZ_SEM.ap_ppa_9[2]: CZ_SEM.ap_ppa_9[2]
+  CZ_SEM.ap_ppa_8[0]: CZ_SEM.ap_ppa_8[0]
+  CZ_SEM.ap_ppa_8[1]: CZ_SEM.ap_ppa_8[1]
+  CZ_SEM.ap_ppa_8[2]: CZ_SEM.ap_ppa_8[2]
+  CZ_SEM.ap_ppa_7[0]: CZ_SEM.ap_ppa_7[0]
+  CZ_SEM.ap_ppa_7[1]: CZ_SEM.ap_ppa_7[1]
+  CZ_SEM.ap_ppa_7[2]: CZ_SEM.ap_ppa_7[2]
+  CZ_SEM.ap_ppa_6[0]: CZ_SEM.ap_ppa_6[0]
+  CZ_SEM.ap_ppa_6[1]: CZ_SEM.ap_ppa_6[1]
+  CZ_SEM.ap_ppa_6[2]: CZ_SEM.ap_ppa_6[2]
+  CZ_SEM.ap_water_temp[0]: CZ_SEM.ap_water_temp[0]
+  CZ_SEM.ap_water_temp[1]: CZ_SEM.ap_water_temp[1]
+  CZ_SEM.ap_water_temp[2]: CZ_SEM.ap_water_temp[2]
+  CZ_SEM.ap_fcf_setting[0]: CZ_SEM.ap_fcf_setting[0]
+  CZ_SEM.ap_fcf_setting[1]: CZ_SEM.ap_fcf_setting[1]
+  CZ_SEM.ap_fcf_setting[2]: CZ_SEM.ap_fcf_setting[2]
+  CZ_SEM.ap_v_9[0]: CZ_SEM.ap_v_9[0]
+  CZ_SEM.ap_v_9[1]: CZ_SEM.ap_v_9[1]
+  CZ_SEM.ap_v_9[2]: CZ_SEM.ap_v_9[2]
+  CZ_SEM.ap_v_8[0]: CZ_SEM.ap_v_8[0]
+  CZ_SEM.ap_v_8[1]: CZ_SEM.ap_v_8[1]
+  CZ_SEM.ap_v_8[2]: CZ_SEM.ap_v_8[2]
+  CZ_SEM.ap_v_7[0]: CZ_SEM.ap_v_7[0]
+  CZ_SEM.ap_v_7[1]: CZ_SEM.ap_v_7[1]
+  CZ_SEM.ap_v_7[2]: CZ_SEM.ap_v_7[2]
+  CZ_SEM.ap_v_6[0]: CZ_SEM.ap_v_6[0]
+  CZ_SEM.ap_v_6[1]: CZ_SEM.ap_v_6[1]
+  CZ_SEM.ap_v_6[2]: CZ_SEM.ap_v_6[2]
+  CZ_SEM.ap_v_5[0]: CZ_SEM.ap_v_5[0]
+  CZ_SEM.ap_v_5[1]: CZ_SEM.ap_v_5[1]
+  CZ_SEM.ap_v_5[2]: CZ_SEM.ap_v_5[2]
+  CZ_SEM.ap_v_4[0]: CZ_SEM.ap_v_4[0]
+  CZ_SEM.ap_v_4[1]: CZ_SEM.ap_v_4[1]
+  CZ_SEM.ap_v_4[2]: CZ_SEM.ap_v_4[2]
+  CZ_SEM.ap_v_3[0]: CZ_SEM.ap_v_3[0]
+  CZ_SEM.ap_v_3[1]: CZ_SEM.ap_v_3[1]
+  CZ_SEM.ap_v_3[2]: CZ_SEM.ap_v_3[2]
+  CZ_SEM.ap_v_2[0]: CZ_SEM.ap_v_2[0]
+  CZ_SEM.ap_v_2[1]: CZ_SEM.ap_v_2[1]
+  CZ_SEM.ap_v_2[2]: CZ_SEM.ap_v_2[2]
+  CZ_SEM.ap_v_1[0]: CZ_SEM.ap_v_1[0]
+  CZ_SEM.ap_v_1[1]: CZ_SEM.ap_v_1[1]
+  CZ_SEM.ap_v_1[2]: CZ_SEM.ap_v_1[2]
+  CZ_SEM.ap_v_0[0]: CZ_SEM.ap_v_0[0]
+  CZ_SEM.ap_v_0[1]: CZ_SEM.ap_v_0[1]
+  CZ_SEM.ap_v_0[2]: CZ_SEM.ap_v_0[2]
+  CZ_SEM.ap_h_9[0]: CZ_SEM.ap_h_9[0]
+  CZ_SEM.ap_h_9[1]: CZ_SEM.ap_h_9[1]
+  CZ_SEM.ap_h_9[2]: CZ_SEM.ap_h_9[2]
+  CZ_SEM.ap_h_8[0]: CZ_SEM.ap_h_8[0]
+  CZ_SEM.ap_h_8[1]: CZ_SEM.ap_h_8[1]
+  CZ_SEM.ap_h_8[2]: CZ_SEM.ap_h_8[2]
+  CZ_SEM.ap_h_7[0]: CZ_SEM.ap_h_7[0]
+  CZ_SEM.ap_h_7[1]: CZ_SEM.ap_h_7[1]
+  CZ_SEM.ap_h_7[2]: CZ_SEM.ap_h_7[2]
+  CZ_SEM.ap_h_6[0]: CZ_SEM.ap_h_6[0]
+  CZ_SEM.ap_h_6[1]: CZ_SEM.ap_h_6[1]
+  CZ_SEM.ap_h_6[2]: CZ_SEM.ap_h_6[2]
+  CZ_SEM.ap_stage_delta_m[0]: CZ_SEM.ap_stage_delta_m[0]
+  CZ_SEM.ap_stage_delta_m[1]: CZ_SEM.ap_stage_delta_m[1]
+  CZ_SEM.ap_stage_delta_m[2]: CZ_SEM.ap_stage_delta_m[2]
+  CZ_SEM.ap_stage_delta_r[0]: CZ_SEM.ap_stage_delta_r[0]
+  CZ_SEM.ap_stage_delta_r[1]: CZ_SEM.ap_stage_delta_r[1]
+  CZ_SEM.ap_stage_delta_r[2]: CZ_SEM.ap_stage_delta_r[2]
+  CZ_SEM.ap_stage_delta_t[0]: CZ_SEM.ap_stage_delta_t[0]
+  CZ_SEM.ap_stage_delta_t[1]: CZ_SEM.ap_stage_delta_t[1]
+  CZ_SEM.ap_stage_delta_t[2]: CZ_SEM.ap_stage_delta_t[2]
+  CZ_SEM.ap_stage_delta_z[0]: CZ_SEM.ap_stage_delta_z[0]
+  CZ_SEM.ap_stage_delta_z[1]: CZ_SEM.ap_stage_delta_z[1]
+  CZ_SEM.ap_stage_delta_z[2]: CZ_SEM.ap_stage_delta_z[2]
+  CZ_SEM.ap_stage_delta_y[0]: CZ_SEM.ap_stage_delta_y[0]
+  CZ_SEM.ap_stage_delta_y[1]: CZ_SEM.ap_stage_delta_y[1]
+  CZ_SEM.ap_stage_delta_y[2]: CZ_SEM.ap_stage_delta_y[2]
+  CZ_SEM.ap_stage_delta_x[0]: CZ_SEM.ap_stage_delta_x[0]
+  CZ_SEM.ap_stage_delta_x[1]: CZ_SEM.ap_stage_delta_x[1]
+  CZ_SEM.ap_stage_delta_x[2]: CZ_SEM.ap_stage_delta_x[2]
+  CZ_SEM.ap_spacer_thickness[0]: CZ_SEM.ap_spacer_thickness[0]
+  CZ_SEM.ap_spacer_thickness[1]: CZ_SEM.ap_spacer_thickness[1]
+  CZ_SEM.ap_spacer_thickness[2]: CZ_SEM.ap_spacer_thickness[2]
+  CZ_SEM.ap_stage_centre_y[0]: CZ_SEM.ap_stage_centre_y[0]
+  CZ_SEM.ap_stage_centre_y[1]: CZ_SEM.ap_stage_centre_y[1]
+  CZ_SEM.ap_stage_centre_y[2]: CZ_SEM.ap_stage_centre_y[2]
+  CZ_SEM.ap_stage_centre_x[0]: CZ_SEM.ap_stage_centre_x[0]
+  CZ_SEM.ap_stage_centre_x[1]: CZ_SEM.ap_stage_centre_x[1]
+  CZ_SEM.ap_stage_centre_x[2]: CZ_SEM.ap_stage_centre_x[2]
+  CZ_SEM.ap_sample_height[0]: CZ_SEM.ap_sample_height[0]
+  CZ_SEM.ap_sample_height[1]: CZ_SEM.ap_sample_height[1]
+  CZ_SEM.ap_sample_height[2]: CZ_SEM.ap_sample_height[2]
+  CZ_SEM.ap_water_temp_limit[0]: CZ_SEM.ap_water_temp_limit[0]
+  CZ_SEM.ap_water_temp_limit[1]: CZ_SEM.ap_water_temp_limit[1]
+  CZ_SEM.ap_water_temp_limit[2]: CZ_SEM.ap_water_temp_limit[2]
+  Pixels.PhysicalSizeX: CZ_SEM.ap_image_pixel_size[1]
+  Pixels.PhysicalSizeY: CZ_SEM.ap_image_pixel_size[1]
+  Pixels.PhysicalSizeXUnit: CZ_SEM.ap_image_pixel_size[2]
+  Pixels.PhysicalSizeYUnit: CZ_SEM.ap_image_pixel_size[2]
+  CZ_SEM.ap_image_pixel_size[0]: CZ_SEM.ap_image_pixel_size[0]
+  CZ_SEM.ap_radial_area_1[0]: CZ_SEM.ap_radial_area_1[0]
+  CZ_SEM.ap_radial_area_1[1]: CZ_SEM.ap_radial_area_1[1]
+  CZ_SEM.ap_radial_area_1[2]: CZ_SEM.ap_radial_area_1[2]
+  CZ_SEM.ap_radial_area_0[0]: CZ_SEM.ap_radial_area_0[0]
+  CZ_SEM.ap_radial_area_0[1]: CZ_SEM.ap_radial_area_0[1]
+  CZ_SEM.ap_radial_area_0[2]: CZ_SEM.ap_radial_area_0[2]
+  CZ_SEM.ap_user_max_eht[0]: CZ_SEM.ap_user_max_eht[0]
+  CZ_SEM.ap_user_max_eht[1]: CZ_SEM.ap_user_max_eht[1]
+  CZ_SEM.ap_user_max_eht[2]: CZ_SEM.ap_user_max_eht[2]
+  CZ_SEM.ap_prof2_x2[0]: CZ_SEM.ap_prof2_x2[0]
+  CZ_SEM.ap_prof2_x2[1]: CZ_SEM.ap_prof2_x2[1]
+  CZ_SEM.ap_prof2_x1[0]: CZ_SEM.ap_prof2_x1[0]
+  CZ_SEM.ap_prof2_x1[1]: CZ_SEM.ap_prof2_x1[1]
+  CZ_SEM.ap_prof1_x2[0]: CZ_SEM.ap_prof1_x2[0]
+  CZ_SEM.ap_prof1_x2[1]: CZ_SEM.ap_prof1_x2[1]
+  CZ_SEM.ap_prof1_x1[0]: CZ_SEM.ap_prof1_x1[0]
+  CZ_SEM.ap_prof1_x1[1]: CZ_SEM.ap_prof1_x1[1]
+  CZ_SEM.ap_semiangle[0]: CZ_SEM.ap_semiangle[0]
+  CZ_SEM.ap_semiangle[1]: CZ_SEM.ap_semiangle[1]
+  CZ_SEM.ap_semiangle[2]: CZ_SEM.ap_semiangle[2]
+  CZ_SEM.ap_spot_x_cal[0]: CZ_SEM.ap_spot_x_cal[0]
+  CZ_SEM.ap_spot_x_cal[1]: CZ_SEM.ap_spot_x_cal[1]
+  CZ_SEM.ap_ccd_illumination[0]: CZ_SEM.ap_ccd_illumination[0]
+  CZ_SEM.ap_ccd_illumination[1]: CZ_SEM.ap_ccd_illumination[1]
+  CZ_SEM.ap_ccd_illumination[2]: CZ_SEM.ap_ccd_illumination[2]
+  CZ_SEM.ap_radial_area_3[0]: CZ_SEM.ap_radial_area_3[0]
+  CZ_SEM.ap_radial_area_3[1]: CZ_SEM.ap_radial_area_3[1]
+  CZ_SEM.ap_radial_area_3[2]: CZ_SEM.ap_radial_area_3[2]
+  CZ_SEM.ap_radial_area_2[0]: CZ_SEM.ap_radial_area_2[0]
+  CZ_SEM.ap_radial_area_2[1]: CZ_SEM.ap_radial_area_2[1]
+  CZ_SEM.ap_radial_area_2[2]: CZ_SEM.ap_radial_area_2[2]
+  CZ_SEM.ap_vp_limit[0]: CZ_SEM.ap_vp_limit[0]
+  CZ_SEM.ap_vp_limit[1]: CZ_SEM.ap_vp_limit[1]
+  CZ_SEM.ap_vp_limit[2]: CZ_SEM.ap_vp_limit[2]
+  CZ_SEM.ap_hrru_number[0]: CZ_SEM.ap_hrru_number[0]
+  CZ_SEM.ap_hrru_number[1]: CZ_SEM.ap_hrru_number[1]
+  CZ_SEM.ap_print_number[0]: CZ_SEM.ap_print_number[0]
+  CZ_SEM.ap_print_number[1]: CZ_SEM.ap_print_number[1]
+  CZ_SEM.ap_file_number[0]: CZ_SEM.ap_file_number[0]
+  CZ_SEM.ap_file_number[1]: CZ_SEM.ap_file_number[1]
+  CZ_SEM.ap_specimen_height[0]: CZ_SEM.ap_specimen_height[0]
+  CZ_SEM.ap_specimen_height[1]: CZ_SEM.ap_specimen_height[1]
+  CZ_SEM.ap_specimen_height[2]: CZ_SEM.ap_specimen_height[2]
+  CZ_SEM.ap_compu_tilt_error[0]: CZ_SEM.ap_compu_tilt_error[0]
+  CZ_SEM.ap_compu_tilt_error[1]: CZ_SEM.ap_compu_tilt_error[1]
+  CZ_SEM.ap_fib_eht_actual[0]: CZ_SEM.ap_fib_eht_actual[0]
+  CZ_SEM.ap_fib_eht_actual[1]: CZ_SEM.ap_fib_eht_actual[1]
+  CZ_SEM.ap_fib_eht_actual[2]: CZ_SEM.ap_fib_eht_actual[2]
+  CZ_SEM.ap_fib_eht_target[0]: CZ_SEM.ap_fib_eht_target[0]
+  CZ_SEM.ap_fib_eht_target[1]: CZ_SEM.ap_fib_eht_target[1]
+  CZ_SEM.ap_fib_eht_target[2]: CZ_SEM.ap_fib_eht_target[2]
+  CZ_SEM.ap_esd_excitation[0]: CZ_SEM.ap_esd_excitation[0]
+  CZ_SEM.ap_esd_excitation[1]: CZ_SEM.ap_esd_excitation[1]
+  CZ_SEM.ap_esd_excitation[2]: CZ_SEM.ap_esd_excitation[2]
+  CZ_SEM.ap_esd_lower_y[0]: CZ_SEM.ap_esd_lower_y[0]
+  CZ_SEM.ap_esd_lower_y[1]: CZ_SEM.ap_esd_lower_y[1]
+  CZ_SEM.ap_esd_lower_y[2]: CZ_SEM.ap_esd_lower_y[2]
+  CZ_SEM.ap_esd_lower_x[0]: CZ_SEM.ap_esd_lower_x[0]
+  CZ_SEM.ap_esd_lower_x[1]: CZ_SEM.ap_esd_lower_x[1]
+  CZ_SEM.ap_esd_lower_x[2]: CZ_SEM.ap_esd_lower_x[2]
+  CZ_SEM.ap_esd_upper_y[0]: CZ_SEM.ap_esd_upper_y[0]
+  CZ_SEM.ap_esd_upper_y[1]: CZ_SEM.ap_esd_upper_y[1]
+  CZ_SEM.ap_esd_upper_y[2]: CZ_SEM.ap_esd_upper_y[2]
+  CZ_SEM.ap_esd_upper_x[0]: CZ_SEM.ap_esd_upper_x[0]
+  CZ_SEM.ap_esd_upper_x[1]: CZ_SEM.ap_esd_upper_x[1]
+  CZ_SEM.ap_esd_upper_x[2]: CZ_SEM.ap_esd_upper_x[2]
+  CZ_SEM.ap_stage_low_r[0]: CZ_SEM.ap_stage_low_r[0]
+  CZ_SEM.ap_stage_low_r[1]: CZ_SEM.ap_stage_low_r[1]
+  CZ_SEM.ap_stage_low_r[2]: CZ_SEM.ap_stage_low_r[2]
+  CZ_SEM.ap_stage_high_r[0]: CZ_SEM.ap_stage_high_r[0]
+  CZ_SEM.ap_stage_high_r[1]: CZ_SEM.ap_stage_high_r[1]
+  CZ_SEM.ap_stage_high_r[2]: CZ_SEM.ap_stage_high_r[2]
+  CZ_SEM.ap_stig_cal_y[0]: CZ_SEM.ap_stig_cal_y[0]
+  CZ_SEM.ap_stig_cal_y[1]: CZ_SEM.ap_stig_cal_y[1]
+  CZ_SEM.ap_stig_cal_y[2]: CZ_SEM.ap_stig_cal_y[2]
+  CZ_SEM.ap_stig_cal_x[0]: CZ_SEM.ap_stig_cal_x[0]
+  CZ_SEM.ap_stig_cal_x[1]: CZ_SEM.ap_stig_cal_x[1]
+  CZ_SEM.ap_stig_cal_x[2]: CZ_SEM.ap_stig_cal_x[2]
+  CZ_SEM.ap_opt_semiangle[0]: CZ_SEM.ap_opt_semiangle[0]
+  CZ_SEM.ap_opt_semiangle[1]: CZ_SEM.ap_opt_semiangle[1]
+  CZ_SEM.ap_opt_semiangle[2]: CZ_SEM.ap_opt_semiangle[2]
+  CZ_SEM.ap_fib_condenser[0]: CZ_SEM.ap_fib_condenser[0]
+  CZ_SEM.ap_fib_condenser[1]: CZ_SEM.ap_fib_condenser[1]
+  CZ_SEM.ap_fib_condenser[2]: CZ_SEM.ap_fib_condenser[2]
+  CZ_SEM.ap_fib_ext_actual[0]: CZ_SEM.ap_fib_ext_actual[0]
+  CZ_SEM.ap_fib_ext_actual[1]: CZ_SEM.ap_fib_ext_actual[1]
+  CZ_SEM.ap_fib_ext_actual[2]: CZ_SEM.ap_fib_ext_actual[2]
+  CZ_SEM.ap_fib_ext_target[0]: CZ_SEM.ap_fib_ext_target[0]
+  CZ_SEM.ap_fib_ext_target[1]: CZ_SEM.ap_fib_ext_target[1]
+  CZ_SEM.ap_fib_ext_target[2]: CZ_SEM.ap_fib_ext_target[2]
+  CZ_SEM.ap_fib_aperture_align_y[0]: CZ_SEM.ap_fib_aperture_align_y[0]
+  CZ_SEM.ap_fib_aperture_align_y[1]: CZ_SEM.ap_fib_aperture_align_y[1]
+  CZ_SEM.ap_fib_aperture_align_x[0]: CZ_SEM.ap_fib_aperture_align_x[0]
+  CZ_SEM.ap_fib_aperture_align_x[1]: CZ_SEM.ap_fib_aperture_align_x[1]
+  CZ_SEM.ap_fib_scan_rotation[0]: CZ_SEM.ap_fib_scan_rotation[0]
+  CZ_SEM.ap_fib_scan_rotation[1]: CZ_SEM.ap_fib_scan_rotation[1]
+  CZ_SEM.ap_fib_scan_rotation[2]: CZ_SEM.ap_fib_scan_rotation[2]
+  CZ_SEM.ap_fib_beam_shift_y[0]: CZ_SEM.ap_fib_beam_shift_y[0]
+  CZ_SEM.ap_fib_beam_shift_y[1]: CZ_SEM.ap_fib_beam_shift_y[1]
+  CZ_SEM.ap_fib_beam_shift_y[2]: CZ_SEM.ap_fib_beam_shift_y[2]
+  CZ_SEM.ap_fib_beam_shift_x[0]: CZ_SEM.ap_fib_beam_shift_x[0]
+  CZ_SEM.ap_fib_beam_shift_x[1]: CZ_SEM.ap_fib_beam_shift_x[1]
+  CZ_SEM.ap_fib_beam_shift_x[2]: CZ_SEM.ap_fib_beam_shift_x[2]
+  CZ_SEM.ap_fib_stigmator_y[0]: CZ_SEM.ap_fib_stigmator_y[0]
+  CZ_SEM.ap_fib_stigmator_y[1]: CZ_SEM.ap_fib_stigmator_y[1]
+  CZ_SEM.ap_fib_stigmator_y[2]: CZ_SEM.ap_fib_stigmator_y[2]
+  CZ_SEM.ap_fib_stigmator_x[0]: CZ_SEM.ap_fib_stigmator_x[0]
+  CZ_SEM.ap_fib_stigmator_x[1]: CZ_SEM.ap_fib_stigmator_x[1]
+  CZ_SEM.ap_fib_stigmator_x[2]: CZ_SEM.ap_fib_stigmator_x[2]
+  CZ_SEM.ap_fib_magnification[0]: CZ_SEM.ap_fib_magnification[0]
+  CZ_SEM.ap_fib_magnification[1]: CZ_SEM.ap_fib_magnification[1]
+  CZ_SEM.ap_fib_magnification[2]: CZ_SEM.ap_fib_magnification[2]
+  CZ_SEM.ap_fib_objective_potential[0]: CZ_SEM.ap_fib_objective_potential[0]
+  CZ_SEM.ap_fib_objective_potential[1]: CZ_SEM.ap_fib_objective_potential[1]
+  CZ_SEM.ap_fib_objective_potential[2]: CZ_SEM.ap_fib_objective_potential[2]
+  CZ_SEM.ap_fib_fil_v_target[0]: CZ_SEM.ap_fib_fil_v_target[0]
+  CZ_SEM.ap_fib_fil_v_target[1]: CZ_SEM.ap_fib_fil_v_target[1]
+  CZ_SEM.ap_fib_fil_v_target[2]: CZ_SEM.ap_fib_fil_v_target[2]
+  CZ_SEM.ap_fib_fil_i_target[0]: CZ_SEM.ap_fib_fil_i_target[0]
+  CZ_SEM.ap_fib_fil_i_target[1]: CZ_SEM.ap_fib_fil_i_target[1]
+  CZ_SEM.ap_fib_fil_i_target[2]: CZ_SEM.ap_fib_fil_i_target[2]
+  CZ_SEM.ap_fib_fil_v[0]: CZ_SEM.ap_fib_fil_v[0]
+  CZ_SEM.ap_fib_fil_v[1]: CZ_SEM.ap_fib_fil_v[1]
+  CZ_SEM.ap_fib_fil_v[2]: CZ_SEM.ap_fib_fil_v[2]
+  CZ_SEM.ap_fib_fil_i[0]: CZ_SEM.ap_fib_fil_i[0]
+  CZ_SEM.ap_fib_fil_i[1]: CZ_SEM.ap_fib_fil_i[1]
+  CZ_SEM.ap_fib_fil_i[2]: CZ_SEM.ap_fib_fil_i[2]
+  CZ_SEM.ap_frame_counter[0]: CZ_SEM.ap_frame_counter[0]
+  CZ_SEM.ap_frame_counter[1]: CZ_SEM.ap_frame_counter[1]
+  CZ_SEM.ap_fib_emission_current[0]: CZ_SEM.ap_fib_emission_current[0]
+  CZ_SEM.ap_fib_emission_current[1]: CZ_SEM.ap_fib_emission_current[1]
+  CZ_SEM.ap_fib_emission_current[2]: CZ_SEM.ap_fib_emission_current[2]
+  CZ_SEM.ap_fib_suppressor_target[0]: CZ_SEM.ap_fib_suppressor_target[0]
+  CZ_SEM.ap_fib_suppressor_target[1]: CZ_SEM.ap_fib_suppressor_target[1]
+  CZ_SEM.ap_fib_suppressor_target[2]: CZ_SEM.ap_fib_suppressor_target[2]
+  CZ_SEM.ap_fib_shift_correction_x[0]: CZ_SEM.ap_fib_shift_correction_x[0]
+  CZ_SEM.ap_fib_shift_correction_x[1]: CZ_SEM.ap_fib_shift_correction_x[1]
+  CZ_SEM.ap_fib_shift_correction_x[2]: CZ_SEM.ap_fib_shift_correction_x[2]
+  CZ_SEM.ap_humidity_target[0]: CZ_SEM.ap_humidity_target[0]
+  CZ_SEM.ap_humidity_target[1]: CZ_SEM.ap_humidity_target[1]
+  CZ_SEM.ap_humidity_target[2]: CZ_SEM.ap_humidity_target[2]
+  CZ_SEM.ap_humidity[0]: CZ_SEM.ap_humidity[0]
+  CZ_SEM.ap_humidity[1]: CZ_SEM.ap_humidity[1]
+  CZ_SEM.ap_humidity[2]: CZ_SEM.ap_humidity[2]
+  CZ_SEM.ap_peltier_target[0]: CZ_SEM.ap_peltier_target[0]
+  CZ_SEM.ap_peltier_target[1]: CZ_SEM.ap_peltier_target[1]
+  CZ_SEM.ap_peltier_target[2]: CZ_SEM.ap_peltier_target[2]
+  CZ_SEM.ap_free_wd[0]: CZ_SEM.ap_free_wd[0]
+  CZ_SEM.ap_free_wd[1]: CZ_SEM.ap_free_wd[1]
+  CZ_SEM.ap_free_wd[2]: CZ_SEM.ap_free_wd[2]
+  CZ_SEM.ap_fib_stig_y_centre_y[0]: CZ_SEM.ap_fib_stig_y_centre_y[0]
+  CZ_SEM.ap_fib_stig_y_centre_y[1]: CZ_SEM.ap_fib_stig_y_centre_y[1]
+  CZ_SEM.ap_fib_stig_y_centre_x[0]: CZ_SEM.ap_fib_stig_y_centre_x[0]
+  CZ_SEM.ap_fib_stig_y_centre_x[1]: CZ_SEM.ap_fib_stig_y_centre_x[1]
+  CZ_SEM.ap_fib_drift_y[0]: CZ_SEM.ap_fib_drift_y[0]
+  CZ_SEM.ap_fib_drift_y[1]: CZ_SEM.ap_fib_drift_y[1]
+  CZ_SEM.ap_fib_drift_y[2]: CZ_SEM.ap_fib_drift_y[2]
+  CZ_SEM.ap_fib_drift_x[0]: CZ_SEM.ap_fib_drift_x[0]
+  CZ_SEM.ap_fib_drift_x[1]: CZ_SEM.ap_fib_drift_x[1]
+  CZ_SEM.ap_fib_drift_x[2]: CZ_SEM.ap_fib_drift_x[2]
+  CZ_SEM.ap_fib_stig_x_centre_y[0]: CZ_SEM.ap_fib_stig_x_centre_y[0]
+  CZ_SEM.ap_fib_stig_x_centre_y[1]: CZ_SEM.ap_fib_stig_x_centre_y[1]
+  CZ_SEM.ap_fib_stig_x_centre_x[0]: CZ_SEM.ap_fib_stig_x_centre_x[0]
+  CZ_SEM.ap_fib_stig_x_centre_x[1]: CZ_SEM.ap_fib_stig_x_centre_x[1]
+  CZ_SEM.ap_fib_emission_target[0]: CZ_SEM.ap_fib_emission_target[0]
+  CZ_SEM.ap_fib_emission_target[1]: CZ_SEM.ap_fib_emission_target[1]
+  CZ_SEM.ap_fib_emission_target[2]: CZ_SEM.ap_fib_emission_target[2]
+  CZ_SEM.ap_fib_suppressor[0]: CZ_SEM.ap_fib_suppressor[0]
+  CZ_SEM.ap_fib_suppressor[1]: CZ_SEM.ap_fib_suppressor[1]
+  CZ_SEM.ap_fib_suppressor[2]: CZ_SEM.ap_fib_suppressor[2]
+  CZ_SEM.ap_purge_min[0]: CZ_SEM.ap_purge_min[0]
+  CZ_SEM.ap_purge_min[1]: CZ_SEM.ap_purge_min[1]
+  CZ_SEM.ap_purge_min[2]: CZ_SEM.ap_purge_min[2]
+  CZ_SEM.ap_purge_max[0]: CZ_SEM.ap_purge_max[0]
+  CZ_SEM.ap_purge_max[1]: CZ_SEM.ap_purge_max[1]
+  CZ_SEM.ap_purge_max[2]: CZ_SEM.ap_purge_max[2]
+  CZ_SEM.ap_purge_cycles[0]: CZ_SEM.ap_purge_cycles[0]
+  CZ_SEM.ap_purge_cycles[1]: CZ_SEM.ap_purge_cycles[1]
+  CZ_SEM.ap_fib_sem_angle[0]: CZ_SEM.ap_fib_sem_angle[0]
+  CZ_SEM.ap_fib_sem_angle[1]: CZ_SEM.ap_fib_sem_angle[1]
+  CZ_SEM.ap_fib_sem_angle[2]: CZ_SEM.ap_fib_sem_angle[2]
+  CZ_SEM.ap_sem_level_at_tilt[0]: CZ_SEM.ap_sem_level_at_tilt[0]
+  CZ_SEM.ap_sem_level_at_tilt[1]: CZ_SEM.ap_sem_level_at_tilt[1]
+  CZ_SEM.ap_sem_level_at_tilt[2]: CZ_SEM.ap_sem_level_at_tilt[2]
+  CZ_SEM.ap_dc_max_attempts[0]: CZ_SEM.ap_dc_max_attempts[0]
+  CZ_SEM.ap_dc_max_attempts[1]: CZ_SEM.ap_dc_max_attempts[1]
+  CZ_SEM.ap_dc_min_conf[0]: CZ_SEM.ap_dc_min_conf[0]
+  CZ_SEM.ap_dc_min_conf[1]: CZ_SEM.ap_dc_min_conf[1]
+  CZ_SEM.ap_dc_min_conf[2]: CZ_SEM.ap_dc_min_conf[2]
+  CZ_SEM.ap_dc_max_pix_error[0]: CZ_SEM.ap_dc_max_pix_error[0]
+  CZ_SEM.ap_dc_max_pix_error[1]: CZ_SEM.ap_dc_max_pix_error[1]
+  CZ_SEM.ap_ep_target[0]: CZ_SEM.ap_ep_target[0]
+  CZ_SEM.ap_ep_target[1]: CZ_SEM.ap_ep_target[1]
+  CZ_SEM.ap_ep_target[2]: CZ_SEM.ap_ep_target[2]
+  CZ_SEM.ap_fib_shift_correction_y[0]: CZ_SEM.ap_fib_shift_correction_y[0]
+  CZ_SEM.ap_fib_shift_correction_y[1]: CZ_SEM.ap_fib_shift_correction_y[1]
+  CZ_SEM.ap_fib_shift_correction_y[2]: CZ_SEM.ap_fib_shift_correction_y[2]
+  CZ_SEM.ap_fib_focus[0]: CZ_SEM.ap_fib_focus[0]
+  CZ_SEM.ap_fib_focus[1]: CZ_SEM.ap_fib_focus[1]
+  CZ_SEM.ap_hsync_delay[0]: CZ_SEM.ap_hsync_delay[0]
+  CZ_SEM.ap_hsync_delay[1]: CZ_SEM.ap_hsync_delay[1]
+  CZ_SEM.ap_hsync_delay[2]: CZ_SEM.ap_hsync_delay[2]
+  CZ_SEM.ap_piezo_at_y[0]: CZ_SEM.ap_piezo_at_y[0]
+  CZ_SEM.ap_piezo_at_y[1]: CZ_SEM.ap_piezo_at_y[1]
+  CZ_SEM.ap_piezo_at_y[2]: CZ_SEM.ap_piezo_at_y[2]
+  CZ_SEM.ap_piezo_at_x[0]: CZ_SEM.ap_piezo_at_x[0]
+  CZ_SEM.ap_piezo_at_x[1]: CZ_SEM.ap_piezo_at_x[1]
+  CZ_SEM.ap_piezo_at_x[2]: CZ_SEM.ap_piezo_at_x[2]
+  CZ_SEM.ap_esb_grid_max[0]: CZ_SEM.ap_esb_grid_max[0]
+  CZ_SEM.ap_esb_grid_max[1]: CZ_SEM.ap_esb_grid_max[1]
+  CZ_SEM.ap_esb_grid_max[2]: CZ_SEM.ap_esb_grid_max[2]
+  CZ_SEM.ap_esb_grid[0]: CZ_SEM.ap_esb_grid[0]
+  CZ_SEM.ap_esb_grid[1]: CZ_SEM.ap_esb_grid[1]
+  CZ_SEM.ap_esb_grid[2]: CZ_SEM.ap_esb_grid[2]
+  CZ_SEM.ap_fm_quadriture[0]: CZ_SEM.ap_fm_quadriture[0]
+  CZ_SEM.ap_fm_quadriture[1]: CZ_SEM.ap_fm_quadriture[1]
+  CZ_SEM.ap_fm_orthog[0]: CZ_SEM.ap_fm_orthog[0]
+  CZ_SEM.ap_fm_orthog[1]: CZ_SEM.ap_fm_orthog[1]
+  CZ_SEM.ap_fm_orthog[2]: CZ_SEM.ap_fm_orthog[2]
+  CZ_SEM.ap_fm_angle[0]: CZ_SEM.ap_fm_angle[0]
+  CZ_SEM.ap_fm_angle[1]: CZ_SEM.ap_fm_angle[1]
+  CZ_SEM.ap_fm_angle[2]: CZ_SEM.ap_fm_angle[2]
+  CZ_SEM.ap_fib_heating_limit[0]: CZ_SEM.ap_fib_heating_limit[0]
+  CZ_SEM.ap_fib_heating_limit[1]: CZ_SEM.ap_fib_heating_limit[1]
+  CZ_SEM.ap_fib_heating_limit[2]: CZ_SEM.ap_fib_heating_limit[2]
+  CZ_SEM.ap_epd_low[0]: CZ_SEM.ap_epd_low[0]
+  CZ_SEM.ap_epd_low[1]: CZ_SEM.ap_epd_low[1]
+  CZ_SEM.ap_epd_high[0]: CZ_SEM.ap_epd_high[0]
+  CZ_SEM.ap_epd_high[1]: CZ_SEM.ap_epd_high[1]
+  CZ_SEM.ap_vac_ready_at[0]: CZ_SEM.ap_vac_ready_at[0]
+  CZ_SEM.ap_vac_ready_at[1]: CZ_SEM.ap_vac_ready_at[1]
+  CZ_SEM.ap_vac_ready_at[2]: CZ_SEM.ap_vac_ready_at[2]
+  CZ_SEM.ap_fib_tilt_comp[0]: CZ_SEM.ap_fib_tilt_comp[0]
+  CZ_SEM.ap_fib_tilt_comp[1]: CZ_SEM.ap_fib_tilt_comp[1]
+  CZ_SEM.ap_fib_tilt_comp[2]: CZ_SEM.ap_fib_tilt_comp[2]
+  CZ_SEM.ap_mill_list_elapsed_time[0]: CZ_SEM.ap_mill_list_elapsed_time[0]
+  CZ_SEM.ap_mill_list_elapsed_time[1]: CZ_SEM.ap_mill_list_elapsed_time[1]
+  CZ_SEM.ap_mill_list_elapsed_time[2]: CZ_SEM.ap_mill_list_elapsed_time[2]
+  CZ_SEM.ap_mill_list_total_time[0]: CZ_SEM.ap_mill_list_total_time[0]
+  CZ_SEM.ap_mill_list_total_time[1]: CZ_SEM.ap_mill_list_total_time[1]
+  CZ_SEM.ap_mill_list_total_time[2]: CZ_SEM.ap_mill_list_total_time[2]
+  CZ_SEM.ap_fib_pixel_size[0]: CZ_SEM.ap_fib_pixel_size[0]
+  CZ_SEM.ap_fib_pixel_size[1]: CZ_SEM.ap_fib_pixel_size[1]
+  CZ_SEM.ap_fib_pixel_size[2]: CZ_SEM.ap_fib_pixel_size[2]
+  CZ_SEM.ap_line_counter[0]: CZ_SEM.ap_line_counter[0]
+  CZ_SEM.ap_line_counter[1]: CZ_SEM.ap_line_counter[1]
+  CZ_SEM.ap_fib_slice_angle[0]: CZ_SEM.ap_fib_slice_angle[0]
+  CZ_SEM.ap_fib_slice_angle[1]: CZ_SEM.ap_fib_slice_angle[1]
+  CZ_SEM.ap_fib_slice_angle[2]: CZ_SEM.ap_fib_slice_angle[2]
+  CZ_SEM.ap_fib_slice_height[0]: CZ_SEM.ap_fib_slice_height[0]
+  CZ_SEM.ap_fib_slice_height[1]: CZ_SEM.ap_fib_slice_height[1]
+  CZ_SEM.ap_fib_slice_height[2]: CZ_SEM.ap_fib_slice_height[2]
+  CZ_SEM.ap_fib_slice_width[0]: CZ_SEM.ap_fib_slice_width[0]
+  CZ_SEM.ap_fib_slice_width[1]: CZ_SEM.ap_fib_slice_width[1]
+  CZ_SEM.ap_fib_slice_width[2]: CZ_SEM.ap_fib_slice_width[2]
+  CZ_SEM.ap_fib_slice_y[0]: CZ_SEM.ap_fib_slice_y[0]
+  CZ_SEM.ap_fib_slice_y[1]: CZ_SEM.ap_fib_slice_y[1]
+  CZ_SEM.ap_fib_slice_y[2]: CZ_SEM.ap_fib_slice_y[2]
+  CZ_SEM.ap_fib_slice_x[0]: CZ_SEM.ap_fib_slice_x[0]
+  CZ_SEM.ap_fib_slice_x[1]: CZ_SEM.ap_fib_slice_x[1]
+  CZ_SEM.ap_fib_slice_x[2]: CZ_SEM.ap_fib_slice_x[2]
+  CZ_SEM.ap_fib_slice_index[0]: CZ_SEM.ap_fib_slice_index[0]
+  CZ_SEM.ap_fib_slice_index[1]: CZ_SEM.ap_fib_slice_index[1]
+  CZ_SEM.ap_fisheye_quadriture[0]: CZ_SEM.ap_fisheye_quadriture[0]
+  CZ_SEM.ap_fisheye_quadriture[1]: CZ_SEM.ap_fisheye_quadriture[1]
+  CZ_SEM.ap_fisheye_orthog[0]: CZ_SEM.ap_fisheye_orthog[0]
+  CZ_SEM.ap_fisheye_orthog[1]: CZ_SEM.ap_fisheye_orthog[1]
+  CZ_SEM.ap_fisheye_orthog[2]: CZ_SEM.ap_fisheye_orthog[2]
+  CZ_SEM.ap_fisheye_angle[0]: CZ_SEM.ap_fisheye_angle[0]
+  CZ_SEM.ap_fisheye_angle[1]: CZ_SEM.ap_fisheye_angle[1]
+  CZ_SEM.ap_fisheye_angle[2]: CZ_SEM.ap_fisheye_angle[2]
+  CZ_SEM.ap_contrastz1[0]: CZ_SEM.ap_contrastz1[0]
+  CZ_SEM.ap_contrastz1[1]: CZ_SEM.ap_contrastz1[1]
+  CZ_SEM.ap_contrastz1[2]: CZ_SEM.ap_contrastz1[2]
+  CZ_SEM.ap_contrastz0[0]: CZ_SEM.ap_contrastz0[0]
+  CZ_SEM.ap_contrastz0[1]: CZ_SEM.ap_contrastz0[1]
+  CZ_SEM.ap_contrastz0[2]: CZ_SEM.ap_contrastz0[2]
+  CZ_SEM.ap_brightnessz1[0]: CZ_SEM.ap_brightnessz1[0]
+  CZ_SEM.ap_brightnessz1[1]: CZ_SEM.ap_brightnessz1[1]
+  CZ_SEM.ap_brightnessz1[2]: CZ_SEM.ap_brightnessz1[2]
+  CZ_SEM.ap_brightnessz0[0]: CZ_SEM.ap_brightnessz0[0]
+  CZ_SEM.ap_brightnessz0[1]: CZ_SEM.ap_brightnessz0[1]
+  CZ_SEM.ap_brightnessz0[2]: CZ_SEM.ap_brightnessz0[2]
+  CZ_SEM.ap_defect_id[0]: CZ_SEM.ap_defect_id[0]
+  CZ_SEM.ap_defect_id[1]: CZ_SEM.ap_defect_id[1]
+  CZ_SEM.ap_fib_gun_pressure[0]: CZ_SEM.ap_fib_gun_pressure[0]
+  CZ_SEM.ap_fib_gun_pressure[1]: CZ_SEM.ap_fib_gun_pressure[1]
+  CZ_SEM.ap_fib_gun_pressure[2]: CZ_SEM.ap_fib_gun_pressure[2]
+  CZ_SEM.ap_stage_xm_angle[0]: CZ_SEM.ap_stage_xm_angle[0]
+  CZ_SEM.ap_stage_xm_angle[1]: CZ_SEM.ap_stage_xm_angle[1]
+  CZ_SEM.ap_stage_xm_angle[2]: CZ_SEM.ap_stage_xm_angle[2]
+  CZ_SEM.ap_mill_item_elapsed_time[0]: CZ_SEM.ap_mill_item_elapsed_time[0]
+  CZ_SEM.ap_mill_item_elapsed_time[1]: CZ_SEM.ap_mill_item_elapsed_time[1]
+  CZ_SEM.ap_mill_item_elapsed_time[2]: CZ_SEM.ap_mill_item_elapsed_time[2]
+  CZ_SEM.ap_mill_item_total_time[0]: CZ_SEM.ap_mill_item_total_time[0]
+  CZ_SEM.ap_mill_item_total_time[1]: CZ_SEM.ap_mill_item_total_time[1]
+  CZ_SEM.ap_mill_item_total_time[2]: CZ_SEM.ap_mill_item_total_time[2]
+  CZ_SEM.ap_fib_min_autoheat_current[0]: CZ_SEM.ap_fib_min_autoheat_current[0]
+  CZ_SEM.ap_fib_min_autoheat_current[1]: CZ_SEM.ap_fib_min_autoheat_current[1]
+  CZ_SEM.ap_fib_min_autoheat_current[2]: CZ_SEM.ap_fib_min_autoheat_current[2]
+  CZ_SEM.ap_stage_xm_r[0]: CZ_SEM.ap_stage_xm_r[0]
+  CZ_SEM.ap_stage_xm_r[1]: CZ_SEM.ap_stage_xm_r[1]
+  CZ_SEM.ap_stage_xm_r[2]: CZ_SEM.ap_stage_xm_r[2]
+  CZ_SEM.ap_fib_nudge_step[0]: CZ_SEM.ap_fib_nudge_step[0]
+  CZ_SEM.ap_fib_nudge_step[1]: CZ_SEM.ap_fib_nudge_step[1]
+  CZ_SEM.ap_fib_nudge_step[2]: CZ_SEM.ap_fib_nudge_step[2]
+  CZ_SEM.ap_holder_height[0]: CZ_SEM.ap_holder_height[0]
+  CZ_SEM.ap_holder_height[1]: CZ_SEM.ap_holder_height[1]
+  CZ_SEM.ap_holder_height[2]: CZ_SEM.ap_holder_height[2]
+  CZ_SEM.ap_holder_length[0]: CZ_SEM.ap_holder_length[0]
+  CZ_SEM.ap_holder_length[1]: CZ_SEM.ap_holder_length[1]
+  CZ_SEM.ap_holder_length[2]: CZ_SEM.ap_holder_length[2]
+  CZ_SEM.ap_holder_width[0]: CZ_SEM.ap_holder_width[0]
+  CZ_SEM.ap_holder_width[1]: CZ_SEM.ap_holder_width[1]
+  CZ_SEM.ap_holder_width[2]: CZ_SEM.ap_holder_width[2]
+  CZ_SEM.ap_holder_diameter[0]: CZ_SEM.ap_holder_diameter[0]
+  CZ_SEM.ap_holder_diameter[1]: CZ_SEM.ap_holder_diameter[1]
+  CZ_SEM.ap_holder_diameter[2]: CZ_SEM.ap_holder_diameter[2]
+  CZ_SEM.ap_si_factor[0]: CZ_SEM.ap_si_factor[0]
+  CZ_SEM.ap_si_factor[1]: CZ_SEM.ap_si_factor[1]
+  CZ_SEM.ap_si_factor[2]: CZ_SEM.ap_si_factor[2]
+  CZ_SEM.ap_si_threshold[0]: CZ_SEM.ap_si_threshold[0]
+  CZ_SEM.ap_si_threshold[1]: CZ_SEM.ap_si_threshold[1]
+  CZ_SEM.ap_si_threshold[2]: CZ_SEM.ap_si_threshold[2]
+  CZ_SEM.ap_si_enhancement[0]: CZ_SEM.ap_si_enhancement[0]
+  CZ_SEM.ap_si_enhancement[1]: CZ_SEM.ap_si_enhancement[1]
+  CZ_SEM.ap_si_enhancement[2]: CZ_SEM.ap_si_enhancement[2]
+  CZ_SEM.ap_compu_tilt_offset[0]: CZ_SEM.ap_compu_tilt_offset[0]
+  CZ_SEM.ap_compu_tilt_offset[1]: CZ_SEM.ap_compu_tilt_offset[1]
+  CZ_SEM.ap_compu_tilt_offset[2]: CZ_SEM.ap_compu_tilt_offset[2]
+  CZ_SEM.ap_laser_finder_illum[0]: CZ_SEM.ap_laser_finder_illum[0]
+  CZ_SEM.ap_laser_finder_illum[1]: CZ_SEM.ap_laser_finder_illum[1]
+  CZ_SEM.ap_laser_finder_illum[2]: CZ_SEM.ap_laser_finder_illum[2]
+  CZ_SEM.ap_fib_condenser_actual[0]: CZ_SEM.ap_fib_condenser_actual[0]
+  CZ_SEM.ap_fib_condenser_actual[1]: CZ_SEM.ap_fib_condenser_actual[1]
+  CZ_SEM.ap_fib_condenser_actual[2]: CZ_SEM.ap_fib_condenser_actual[2]
+  CZ_SEM.ap_vpse2_bias[0]: CZ_SEM.ap_vpse2_bias[0]
+  CZ_SEM.ap_vpse2_bias[1]: CZ_SEM.ap_vpse2_bias[1]
+  CZ_SEM.ap_vpse2_bias[2]: CZ_SEM.ap_vpse2_bias[2]
+  CZ_SEM.ap_epse_bias[0]: CZ_SEM.ap_epse_bias[0]
+  CZ_SEM.ap_epse_bias[1]: CZ_SEM.ap_epse_bias[1]
+  CZ_SEM.ap_epse_bias[2]: CZ_SEM.ap_epse_bias[2]
+  CZ_SEM.ap_esb_grid_is[0]: CZ_SEM.ap_esb_grid_is[0]
+  CZ_SEM.ap_esb_grid_is[1]: CZ_SEM.ap_esb_grid_is[1]
+  CZ_SEM.ap_esb_grid_is[2]: CZ_SEM.ap_esb_grid_is[2]
+  CZ_SEM.ap_liner_cal_at_10kv[0]: CZ_SEM.ap_liner_cal_at_10kv[0]
+  CZ_SEM.ap_liner_cal_at_10kv[1]: CZ_SEM.ap_liner_cal_at_10kv[1]
+  CZ_SEM.ap_liner_cal_at_10kv[2]: CZ_SEM.ap_liner_cal_at_10kv[2]
+  CZ_SEM.ap_liner_cal_at_100v[0]: CZ_SEM.ap_liner_cal_at_100v[0]
+  CZ_SEM.ap_liner_cal_at_100v[1]: CZ_SEM.ap_liner_cal_at_100v[1]
+  CZ_SEM.ap_liner_cal_at_100v[2]: CZ_SEM.ap_liner_cal_at_100v[2]
+  CZ_SEM.ap_si_topography[0]: CZ_SEM.ap_si_topography[0]
+  CZ_SEM.ap_si_topography[1]: CZ_SEM.ap_si_topography[1]
+  CZ_SEM.ap_si_topography[2]: CZ_SEM.ap_si_topography[2]
+  CZ_SEM.ap_piezo_exchange_y[0]: CZ_SEM.ap_piezo_exchange_y[0]
+  CZ_SEM.ap_piezo_exchange_y[1]: CZ_SEM.ap_piezo_exchange_y[1]
+  CZ_SEM.ap_piezo_exchange_y[2]: CZ_SEM.ap_piezo_exchange_y[2]
+  CZ_SEM.ap_piezo_exchange_x[0]: CZ_SEM.ap_piezo_exchange_x[0]
+  CZ_SEM.ap_piezo_exchange_x[1]: CZ_SEM.ap_piezo_exchange_x[1]
+  CZ_SEM.ap_piezo_exchange_x[2]: CZ_SEM.ap_piezo_exchange_x[2]
+  CZ_SEM.ap_specimen_diameter[0]: CZ_SEM.ap_specimen_diameter[0]
+  CZ_SEM.ap_specimen_diameter[1]: CZ_SEM.ap_specimen_diameter[1]
+  CZ_SEM.ap_specimen_diameter[2]: CZ_SEM.ap_specimen_diameter[2]
+  CZ_SEM.ap_fib_track_wd_delta[0]: CZ_SEM.ap_fib_track_wd_delta[0]
+  CZ_SEM.ap_fib_track_wd_delta[1]: CZ_SEM.ap_fib_track_wd_delta[1]
+  CZ_SEM.ap_fib_track_wd_delta[2]: CZ_SEM.ap_fib_track_wd_delta[2]
+  CZ_SEM.ap_ion_convertor_voltage[0]: CZ_SEM.ap_ion_convertor_voltage[0]
+  CZ_SEM.ap_ion_convertor_voltage[1]: CZ_SEM.ap_ion_convertor_voltage[1]
+  CZ_SEM.ap_ion_convertor_voltage[2]: CZ_SEM.ap_ion_convertor_voltage[2]
+  CZ_SEM.ap_ion_collector_voltage[0]: CZ_SEM.ap_ion_collector_voltage[0]
+  CZ_SEM.ap_ion_collector_voltage[1]: CZ_SEM.ap_ion_collector_voltage[1]
+  CZ_SEM.ap_ion_collector_voltage[2]: CZ_SEM.ap_ion_collector_voltage[2]
+  CZ_SEM.ap_fib_source_lifetime[0]: CZ_SEM.ap_fib_source_lifetime[0]
+  CZ_SEM.ap_fib_source_lifetime[1]: CZ_SEM.ap_fib_source_lifetime[1]
+  CZ_SEM.ap_fib_source_lifetime[2]: CZ_SEM.ap_fib_source_lifetime[2]
+  CZ_SEM.ap_fib_probe_current_actual[0]: CZ_SEM.ap_fib_probe_current_actual[0]
+  CZ_SEM.ap_fib_probe_current_actual[1]: CZ_SEM.ap_fib_probe_current_actual[1]
+  CZ_SEM.ap_fib_probe_current_actual[2]: CZ_SEM.ap_fib_probe_current_actual[2]
+  CZ_SEM.ap_fib_objective_actual[0]: CZ_SEM.ap_fib_objective_actual[0]
+  CZ_SEM.ap_fib_objective_actual[1]: CZ_SEM.ap_fib_objective_actual[1]
+  CZ_SEM.ap_fib_objective_actual[2]: CZ_SEM.ap_fib_objective_actual[2]
+  CZ_SEM.ap_ar_v_int_actual[0]: CZ_SEM.ap_ar_v_int_actual[0]
+  CZ_SEM.ap_ar_v_int_actual[1]: CZ_SEM.ap_ar_v_int_actual[1]
+  CZ_SEM.ap_ar_v_int_actual[2]: CZ_SEM.ap_ar_v_int_actual[2]
+  CZ_SEM.ap_ar_v_int[0]: CZ_SEM.ap_ar_v_int[0]
+  CZ_SEM.ap_ar_v_int[1]: CZ_SEM.ap_ar_v_int[1]
+  CZ_SEM.ap_ar_v_int[2]: CZ_SEM.ap_ar_v_int[2]
+  CZ_SEM.ap_ar_gas_flow_actual[0]: CZ_SEM.ap_ar_gas_flow_actual[0]
+  CZ_SEM.ap_ar_gas_flow_actual[1]: CZ_SEM.ap_ar_gas_flow_actual[1]
+  CZ_SEM.ap_ar_gas_flow_actual[2]: CZ_SEM.ap_ar_gas_flow_actual[2]
+  CZ_SEM.ap_ar_gas_flow[0]: CZ_SEM.ap_ar_gas_flow[0]
+  CZ_SEM.ap_ar_gas_flow[1]: CZ_SEM.ap_ar_gas_flow[1]
+  CZ_SEM.ap_ar_gas_flow[2]: CZ_SEM.ap_ar_gas_flow[2]
+  CZ_SEM.ap_ar_objective_actual[0]: CZ_SEM.ap_ar_objective_actual[0]
+  CZ_SEM.ap_ar_objective_actual[1]: CZ_SEM.ap_ar_objective_actual[1]
+  CZ_SEM.ap_ar_objective_actual[2]: CZ_SEM.ap_ar_objective_actual[2]
+  CZ_SEM.ap_ar_objective[0]: CZ_SEM.ap_ar_objective[0]
+  CZ_SEM.ap_ar_objective[1]: CZ_SEM.ap_ar_objective[1]
+  CZ_SEM.ap_ar_objective[2]: CZ_SEM.ap_ar_objective[2]
+  CZ_SEM.ap_ar_condenser_actual[0]: CZ_SEM.ap_ar_condenser_actual[0]
+  CZ_SEM.ap_ar_condenser_actual[1]: CZ_SEM.ap_ar_condenser_actual[1]
+  CZ_SEM.ap_ar_condenser_actual[2]: CZ_SEM.ap_ar_condenser_actual[2]
+  CZ_SEM.ap_ar_condenser[0]: CZ_SEM.ap_ar_condenser[0]
+  CZ_SEM.ap_ar_condenser[1]: CZ_SEM.ap_ar_condenser[1]
+  CZ_SEM.ap_ar_condenser[2]: CZ_SEM.ap_ar_condenser[2]
+  CZ_SEM.ap_ar_discharge_current[0]: CZ_SEM.ap_ar_discharge_current[0]
+  CZ_SEM.ap_ar_discharge_current[1]: CZ_SEM.ap_ar_discharge_current[1]
+  CZ_SEM.ap_ar_discharge_current[2]: CZ_SEM.ap_ar_discharge_current[2]
+  CZ_SEM.ap_ar_discharge_actual[0]: CZ_SEM.ap_ar_discharge_actual[0]
+  CZ_SEM.ap_ar_discharge_actual[1]: CZ_SEM.ap_ar_discharge_actual[1]
+  CZ_SEM.ap_ar_discharge_actual[2]: CZ_SEM.ap_ar_discharge_actual[2]
+  CZ_SEM.ap_ar_discharge[0]: CZ_SEM.ap_ar_discharge[0]
+  CZ_SEM.ap_ar_discharge[1]: CZ_SEM.ap_ar_discharge[1]
+  CZ_SEM.ap_ar_discharge[2]: CZ_SEM.ap_ar_discharge[2]
+  CZ_SEM.ap_ar_acc_actual[0]: CZ_SEM.ap_ar_acc_actual[0]
+  CZ_SEM.ap_ar_acc_actual[1]: CZ_SEM.ap_ar_acc_actual[1]
+  CZ_SEM.ap_ar_acc_actual[2]: CZ_SEM.ap_ar_acc_actual[2]
+  CZ_SEM.ap_ar_acc[0]: CZ_SEM.ap_ar_acc[0]
+  CZ_SEM.ap_ar_acc[1]: CZ_SEM.ap_ar_acc[1]
+  CZ_SEM.ap_ar_acc[2]: CZ_SEM.ap_ar_acc[2]
+  CZ_SEM.ap_ar_mag[0]: CZ_SEM.ap_ar_mag[0]
+  CZ_SEM.ap_ar_mag[1]: CZ_SEM.ap_ar_mag[1]
+  CZ_SEM.ap_ar_mag[2]: CZ_SEM.ap_ar_mag[2]
+  CZ_SEM.ap_ar_beam_shift_y[0]: CZ_SEM.ap_ar_beam_shift_y[0]
+  CZ_SEM.ap_ar_beam_shift_y[1]: CZ_SEM.ap_ar_beam_shift_y[1]
+  CZ_SEM.ap_ar_beam_shift_y[2]: CZ_SEM.ap_ar_beam_shift_y[2]
+  CZ_SEM.ap_ar_beam_shift_x[0]: CZ_SEM.ap_ar_beam_shift_x[0]
+  CZ_SEM.ap_ar_beam_shift_x[1]: CZ_SEM.ap_ar_beam_shift_x[1]
+  CZ_SEM.ap_ar_beam_shift_x[2]: CZ_SEM.ap_ar_beam_shift_x[2]
+  CZ_SEM.ap_ar_shift_ratio_y[0]: CZ_SEM.ap_ar_shift_ratio_y[0]
+  CZ_SEM.ap_ar_shift_ratio_y[1]: CZ_SEM.ap_ar_shift_ratio_y[1]
+  CZ_SEM.ap_ar_shift_ratio_x[0]: CZ_SEM.ap_ar_shift_ratio_x[0]
+  CZ_SEM.ap_ar_shift_ratio_x[1]: CZ_SEM.ap_ar_shift_ratio_x[1]
+  CZ_SEM.ap_ar_xy_ratio[0]: CZ_SEM.ap_ar_xy_ratio[0]
+  CZ_SEM.ap_ar_xy_ratio[1]: CZ_SEM.ap_ar_xy_ratio[1]
+  CZ_SEM.ap_ar_mag_factor[0]: CZ_SEM.ap_ar_mag_factor[0]
+  CZ_SEM.ap_ar_mag_factor[1]: CZ_SEM.ap_ar_mag_factor[1]
+  CZ_SEM.ap_ar_mag_factor[2]: CZ_SEM.ap_ar_mag_factor[2]
+  CZ_SEM.ap_ar_pixel_size[0]: CZ_SEM.ap_ar_pixel_size[0]
+  CZ_SEM.ap_ar_pixel_size[1]: CZ_SEM.ap_ar_pixel_size[1]
+  CZ_SEM.ap_ar_pixel_size[2]: CZ_SEM.ap_ar_pixel_size[2]
+  CZ_SEM.ap_ar_angle[0]: CZ_SEM.ap_ar_angle[0]
+  CZ_SEM.ap_ar_angle[1]: CZ_SEM.ap_ar_angle[1]
+  CZ_SEM.ap_ar_angle[2]: CZ_SEM.ap_ar_angle[2]
+  CZ_SEM.ap_ar_acc_i[0]: CZ_SEM.ap_ar_acc_i[0]
+  CZ_SEM.ap_ar_acc_i[1]: CZ_SEM.ap_ar_acc_i[1]
+  CZ_SEM.ap_ar_acc_i[2]: CZ_SEM.ap_ar_acc_i[2]
+  CZ_SEM.ap_ar_extractor_actual[0]: CZ_SEM.ap_ar_extractor_actual[0]
+  CZ_SEM.ap_ar_extractor_actual[1]: CZ_SEM.ap_ar_extractor_actual[1]
+  CZ_SEM.ap_ar_extractor_actual[2]: CZ_SEM.ap_ar_extractor_actual[2]
+  CZ_SEM.ap_ar_extractor[0]: CZ_SEM.ap_ar_extractor[0]
+  CZ_SEM.ap_ar_extractor[1]: CZ_SEM.ap_ar_extractor[1]
+  CZ_SEM.ap_ar_extractor[2]: CZ_SEM.ap_ar_extractor[2]
+  CZ_SEM.ap_ar_mill_progress[0]: CZ_SEM.ap_ar_mill_progress[0]
+  CZ_SEM.ap_ar_mill_progress[1]: CZ_SEM.ap_ar_mill_progress[1]
+  CZ_SEM.ap_ar_mill_progress[2]: CZ_SEM.ap_ar_mill_progress[2]
+  CZ_SEM.ap_align1_y[0]: CZ_SEM.ap_align1_y[0]
+  CZ_SEM.ap_align1_y[1]: CZ_SEM.ap_align1_y[1]
+  CZ_SEM.ap_align1_y[2]: CZ_SEM.ap_align1_y[2]
+  CZ_SEM.ap_align1_x[0]: CZ_SEM.ap_align1_x[0]
+  CZ_SEM.ap_align1_x[1]: CZ_SEM.ap_align1_x[1]
+  CZ_SEM.ap_align1_x[2]: CZ_SEM.ap_align1_x[2]
+  Instrument.Vacuum.ChargeCompensation.Pressure.Value: CZ_SEM.ap_cc_pressure[1]
+  Instrument.Vacuum.ChargeCompensation.Pressure.Unit: CZ_SEM.ap_cc_pressure[2]
+  CZ_SEM.ap_cc_pressure[0]: CZ_SEM.ap_cc_pressure[0]
+  CZ_SEM.ap_pirani_pressure[0]: CZ_SEM.ap_pirani_pressure[0]
+  CZ_SEM.ap_pirani_pressure[1]: CZ_SEM.ap_pirani_pressure[1]
+  CZ_SEM.ap_pirani_pressure[2]: CZ_SEM.ap_pirani_pressure[2]
+  CZ_SEM.ap_jazz_back_grid[0]: CZ_SEM.ap_jazz_back_grid[0]
+  CZ_SEM.ap_jazz_back_grid[1]: CZ_SEM.ap_jazz_back_grid[1]
+  CZ_SEM.ap_jazz_back_grid[2]: CZ_SEM.ap_jazz_back_grid[2]
+  CZ_SEM.ap_jazz_front_grid[0]: CZ_SEM.ap_jazz_front_grid[0]
+  CZ_SEM.ap_jazz_front_grid[1]: CZ_SEM.ap_jazz_front_grid[1]
+  CZ_SEM.ap_jazz_front_grid[2]: CZ_SEM.ap_jazz_front_grid[2]
+  CZ_SEM.ap_stage_bias_voltage[0]: CZ_SEM.ap_stage_bias_voltage[0]
+  CZ_SEM.ap_stage_bias_voltage[1]: CZ_SEM.ap_stage_bias_voltage[1]
+  CZ_SEM.ap_stage_bias_voltage[2]: CZ_SEM.ap_stage_bias_voltage[2]
+  CZ_SEM.ap_fib_abs_delta_beam_shift_y[0]: CZ_SEM.ap_fib_abs_delta_beam_shift_y[0]
+  CZ_SEM.ap_fib_abs_delta_beam_shift_y[1]: CZ_SEM.ap_fib_abs_delta_beam_shift_y[1]
+  CZ_SEM.ap_fib_abs_delta_beam_shift_y[2]: CZ_SEM.ap_fib_abs_delta_beam_shift_y[2]
+  CZ_SEM.ap_fib_abs_delta_beam_shift_x[0]: CZ_SEM.ap_fib_abs_delta_beam_shift_x[0]
+  CZ_SEM.ap_fib_abs_delta_beam_shift_x[1]: CZ_SEM.ap_fib_abs_delta_beam_shift_x[1]
+  CZ_SEM.ap_fib_abs_delta_beam_shift_x[2]: CZ_SEM.ap_fib_abs_delta_beam_shift_x[2]
+  CZ_SEM.ap_piezo_goto_y[0]: CZ_SEM.ap_piezo_goto_y[0]
+  CZ_SEM.ap_piezo_goto_y[1]: CZ_SEM.ap_piezo_goto_y[1]
+  CZ_SEM.ap_piezo_goto_y[2]: CZ_SEM.ap_piezo_goto_y[2]
+  CZ_SEM.ap_piezo_goto_x[0]: CZ_SEM.ap_piezo_goto_x[0]
+  CZ_SEM.ap_piezo_goto_x[1]: CZ_SEM.ap_piezo_goto_x[1]
+  CZ_SEM.ap_piezo_goto_x[2]: CZ_SEM.ap_piezo_goto_x[2]
+  Plane.RawStage.PositionZ: CZ_SEM.ap_stage_at_z[1]
+  Plane.RawStage.PositionZUnit: CZ_SEM.ap_stage_at_z[2]
+  CZ_SEM.ap_stage_at_z[0]: CZ_SEM.ap_stage_at_z[0]
+  Plane.RawStage.PositionY: CZ_SEM.ap_stage_at_y[1]
+  Plane.RawStage.PositionYUnit: CZ_SEM.ap_stage_at_y[2]
+  CZ_SEM.ap_stage_at_y[0]: CZ_SEM.ap_stage_at_y[0]
+  Plane.RawStage.PositionX: CZ_SEM.ap_stage_at_x[1]
+  Plane.RawStage.PositionXUnit: CZ_SEM.ap_stage_at_x[2]
+  CZ_SEM.ap_stage_at_x[0]: CZ_SEM.ap_stage_at_x[0]
+  CZ_SEM.ap_sample_at_y[0]: CZ_SEM.ap_sample_at_y[0]
+  CZ_SEM.ap_sample_at_y[1]: CZ_SEM.ap_sample_at_y[1]
+  CZ_SEM.ap_sample_at_x[0]: CZ_SEM.ap_sample_at_x[0]
+  CZ_SEM.ap_sample_at_x[1]: CZ_SEM.ap_sample_at_x[1]
+  Plane.RawStage.Tilt: CZ_SEM.ap_stage_at_t[1]
+  CZ_SEM.ap_stage_at_t[0]: CZ_SEM.ap_stage_at_t[0]
+  CZ_SEM.ap_stage_at_t[1]: CZ_SEM.ap_stage_at_t[2]
+  Plane.RawStage.Rotation: CZ_SEM.ap_stage_at_r[1]
+  CZ_SEM.ap_stage_at_r[0]: CZ_SEM.ap_stage_at_r[0]
+  CZ_SEM.ap_stage_at_r[1]: CZ_SEM.ap_stage_at_r[2]
+  CZ_SEM.ap_actualcurrent[0]: CZ_SEM.ap_actualcurrent[0]
+  CZ_SEM.ap_actualcurrent[1]: CZ_SEM.ap_actualcurrent[1]
+  CZ_SEM.ap_actualcurrent[2]: CZ_SEM.ap_actualcurrent[2]
+  Image.ElectronBeamSettings.AccelerationVoltage.Value: CZ_SEM.ap_actualkv[1]
+  Image.ElectronBeamSettings.AccelerationVoltage.Unit: CZ_SEM.ap_actualkv[2]
+  CZ_SEM.ap_actualkv[0]: CZ_SEM.ap_actualkv[0]
+  Plane.RawStage.PositionM: CZ_SEM.ap_stage_at_m[1]
+  Plane.RawStage.PositionMUnit: CZ_SEM.ap_stage_at_m[2]
+  CZ_SEM.ap_stage_at_m[0]: CZ_SEM.ap_stage_at_m[0]
+  CZ_SEM.ap_date[0]: CZ_SEM.ap_date[0]
+  CZ_SEM.ap_date[1]: CZ_SEM.ap_date[1]
+  CZ_SEM.ap_time[0]: CZ_SEM.ap_time[0]
+  CZ_SEM.ap_time[1]: CZ_SEM.ap_time[1]
+  CZ_SEM.sv_sample_id[0]: CZ_SEM.sv_sample_id[0]
+  CZ_SEM.sv_sample_id[1]: CZ_SEM.sv_sample_id[1]
+  CZ_SEM.sv_image_path[0]: CZ_SEM.sv_image_path[0]
+  CZ_SEM.sv_image_path[1]: CZ_SEM.sv_image_path[1]
+  CZ_SEM.sv_version[0]: CZ_SEM.sv_version[0]
+  CZ_SEM.sv_version[1]: CZ_SEM.sv_version[1]
+  CZ_SEM.sv_serial_number[0]: CZ_SEM.sv_serial_number[0]
+  CZ_SEM.sv_serial_number[1]: CZ_SEM.sv_serial_number[1]
+  CZ_SEM.sv_user_text[0]: CZ_SEM.sv_user_text[0]
+  CZ_SEM.sv_user_text[1]: CZ_SEM.sv_user_text[1]
+  CZ_SEM.sv_operator[0]: CZ_SEM.sv_operator[0]
+  CZ_SEM.sv_operator[1]: CZ_SEM.sv_operator[1]
+  Experimenter.UserName: CZ_SEM.sv_user_name[1]
+  CZ_SEM.sv_user_name[0]: CZ_SEM.sv_user_name[0]
+  CZ_SEM.sv_file_name[0]: CZ_SEM.sv_file_name[0]
+  CZ_SEM.sv_file_name[1]: CZ_SEM.sv_file_name[1]
+  Image.BeamScanSettings.RotationUnit:
+  - CZ_SEM.ap_scanrotation[1]
+  Plane.RawStage.TiltUnit:
+  - CZ_SEM.ap_stage_at_t[1]
+  Plane.RawStage.RotationUnit:
+  - CZ_SEM.ap_stage_at_r[1]
+  GenericDetector.ID:
+  - CZ_SEM.dp_detector_channel[1]
+  LightPath.GenericDetectorSettings.ID:
+  - CZ_SEM.dp_detector_channel[1]
+  XResolution:
+  - XResolution[0]
+  - XResolution[1]
+  YResolution:
+  - YResolution[0]
+  - YResolution[1]
+  Image.AcquisitionDate:
+  - CZ_SEM.ap_date[1]
+  - CZ_SEM.ap_time[1]
+  AcquisitionSoftware.Version:
+  - CZ_SEM.sv_version[1]
+  AcquisitionSoftware.Name:
+  - CZ_SEM.sv_version[1]

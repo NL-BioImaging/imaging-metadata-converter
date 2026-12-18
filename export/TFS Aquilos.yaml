@@ -29,7 +29,7 @@ Image:
       Field: Instrument[0].ElectronSource[0].Type
       Source: FEI_HELIOS.System.Source
     - ID: SourceMapping:7
-      Field: Image[0].ElectronBeamSettings.SpotSize
+      Field: Image[0].ElectronBeamSettings.SpotIndex
       Source: FEI_HELIOS.Beam.Spot
     - ID: SourceMapping:8
       Field: Image[0].ElectronBeamSettings.AccelerationVoltage.Value
@@ -294,7 +294,7 @@ Image:
       DerivedFrom:
       - FEI_HELIOS.System.Software
   ElectronBeamSettings:
-    SpotSize: 7
+    SpotIndex: 7
     AccelerationVoltage:
       Value: 5000
       Unit: V

@@ -142,11 +142,15 @@
     "Instrument.InstrumentId": "Instrument.ID",
     "Instrument.InstrumentModel": "Instrument.Model",
     "Instrument.ControlSoftwareVersion": "AcquisitionSoftware.Version",
-    "Acquisition.BeamType": "Image.ElectronBeamSettings.Type",
+    "Acquisition.BeamType": {
+        "target": "Image.ElectronBeamSettings.Type",
+        "target_by": {"Acquisition.BeamType": {"Ion": null}}
+    },
     "Acquisition.SourceType": "ElectronSource.Type",
     "Optics.AccelerationVoltage": {
         "target": "Image.ElectronBeamSettings.AccelerationVoltage.Value",
-        "unit": "V"
+        "unit": "V",
+        "target_by": {"Acquisition.BeamType": {"Ion": "Image.IonBeamSettings.AccelerationVoltage.Value"}}
     },
     "Optics.CameraLength": {
         "target": "Image.ElectronOpticsSettings.CameraLength.Value",
@@ -351,7 +355,10 @@
     "System.Dnumber": "Instrument.CatalogNumber",
     "System.Source": "ElectronSource.Type",
     "User.User": "Experimenter.UserName",
-    "Beam.Spot": "Image.ElectronBeamSettings.SpotSize",
+    "Beam.Spot": {
+        "target": "Image.ElectronBeamSettings.SpotIndex",
+        "target_by": {"Beam.Beam": {"IBeam": null}}
+    },
     "EBeam.HV": {
         "target": "Image.ElectronBeamSettings.AccelerationVoltage.Value",
         "unit": "V"
@@ -413,24 +420,177 @@
     "Image.Detector": "GenericDetector.Name",
     "Image.Aperture": "Image.ElectronOpticsSettings.Aperture[0].Name",
     "ATLAS3D.Slice.FIBAperture": "Image.IonBeamSettings.Aperture",
+    "ATLAS3D.Slice.ZPos": {
+        "target": "Plane.SliceDepth",
+        "unit": "um"
+    },
+    "ATLAS3D.Slice.NominalZPos": {
+        "target": "Plane.NominalSliceDepth",
+        "unit": "um"
+    },
+    "ImageTags.SBFSEM.Record.Slice thickness": {
+        "target": "Pixels.PhysicalSizeZ",
+        "unit": "nm"
+    },
+    "dp_cc_status[1]": "Instrument.Vacuum.ChargeCompensation.Enabled",
+    "dp_cc_type[1]": "Instrument.Vacuum.ChargeCompensation.Type",
+    "ap_cc_pressure[1]": "Instrument.Vacuum.ChargeCompensation.Pressure.Value",
+    "ap_cc_pressure[2]": "Instrument.Vacuum.ChargeCompensation.Pressure.Unit",
+    "dp_cc_on_gis_channel[1]": "Instrument.Vacuum.ChargeCompensation.GasInjectionChannel",
+    "dp_vac_mode[1]": "Instrument.Vacuum.VacuumMode",
+    "ap_chamber_pressure[1]": "Instrument.Vacuum.SampleVacuum",
+    "ap_system_vac[1]": "Instrument.Vacuum.SystemVacuum",
+    "ap_column_vac[1]": "Instrument.Vacuum.GunVacuum",
+    "ap_actualkv[1]": "Image.ElectronBeamSettings.AccelerationVoltage.Value",
+    "ap_actualkv[2]": "Image.ElectronBeamSettings.AccelerationVoltage.Unit",
+    "ap_iprobe[1]": "Image.ElectronBeamSettings.Current.Value",
+    "ap_iprobe[2]": "Image.ElectronBeamSettings.Current.Unit",
+    "ap_wd[1]": "Image.ElectronBeamSettings.WorkingDistance.Value",
+    "ap_wd[2]": "Image.ElectronBeamSettings.WorkingDistance.Unit",
+    "ap_stig_x[1]": "Image.ElectronBeamSettings.Stigmator.X",
+    "ap_stig_y[1]": "Image.ElectronBeamSettings.Stigmator.Y",
+    "ap_beamshift_x[1]": "Image.ElectronBeamSettings.Shift.X",
+    "ap_beamshift_y[1]": "Image.ElectronBeamSettings.Shift.Y",
+    "ap_aperturesize[1]": "Image.ElectronOpticsSettings.Aperture[0].Diameter.Value",
+    "ap_aperturesize[2]": "Image.ElectronOpticsSettings.Aperture[0].Diameter.Unit",
+    "dp_aperture[1]": "Image.ElectronOpticsSettings.Aperture[0].Number",
+    "ap_image_pixel_size[1]": ["Pixels.PhysicalSizeX", "Pixels.PhysicalSizeY"],
+    "ap_image_pixel_size[2]": ["Pixels.PhysicalSizeXUnit", "Pixels.PhysicalSizeYUnit"],
+    "ap_width[1]": "Image.BeamScanSettings.FieldOfView.X.Value",
+    "ap_width[2]": "Image.BeamScanSettings.FieldOfView.X.Unit",
+    "ap_height[1]": "Image.BeamScanSettings.FieldOfView.Y.Value",
+    "ap_height[2]": "Image.BeamScanSettings.FieldOfView.Y.Unit",
+    "ap_scanrotation[1]": {
+        "target": "Image.BeamScanSettings.Rotation",
+        "unit": "deg"
+    },
+    "dp_dwell_time[1]": "Plane.PixelDwellTime",
+    "dp_dwell_time[2]": "Plane.PixelDwellTimeUnit",
+    "ap_line_time[1]": "Image.BeamScanSettings.LineTime",
+    "ap_line_time[2]": "Image.BeamScanSettings.LineTimeUnit",
+    "ap_frame_average_count[1]": {
+        "target": "Image.BeamScanSettings.Integration[Unit=Frame,Method=Average].Number",
+        "minimum": 1
+    },
+    "ap_frame_int_count[1]": {
+        "target": "Image.BeamScanSettings.Integration[Unit=Frame,Method=Sum].Number",
+        "minimum": 1
+    },
+    "ap_line_average_count[1]": {
+        "target": "Image.BeamScanSettings.Integration[Unit=Line,Method=Average].Number",
+        "minimum": 1
+    },
+    "ap_line_int_count[1]": {
+        "target": "Image.BeamScanSettings.Integration[Unit=Line,Method=Sum].Number",
+        "minimum": 1
+    },
+    "ap_stage_at_x[1]": "Plane.RawStage.PositionX",
+    "ap_stage_at_x[2]": "Plane.RawStage.PositionXUnit",
+    "ap_stage_at_y[1]": "Plane.RawStage.PositionY",
+    "ap_stage_at_y[2]": "Plane.RawStage.PositionYUnit",
+    "ap_stage_at_z[1]": "Plane.RawStage.PositionZ",
+    "ap_stage_at_z[2]": "Plane.RawStage.PositionZUnit",
+    "ap_stage_at_m[1]": "Plane.RawStage.PositionM",
+    "ap_stage_at_m[2]": "Plane.RawStage.PositionMUnit",
+    "ap_stage_at_t[1]": {
+        "target": "Plane.RawStage.Tilt",
+        "unit": "deg"
+    },
+    "ap_stage_at_r[1]": {
+        "target": "Plane.RawStage.Rotation",
+        "unit": "deg"
+    },
+    "dp_detector_channel[1]": "GenericDetector.Name",
+    "ap_brightness[1]": "LightPath.GenericDetectorSettings.Brightness",
+    "ap_contrast[1]": "LightPath.GenericDetectorSettings.Contrast",
+    "sv_user_name[1]": "Experimenter.UserName",
+    "ImageData.Dimensions[0]": "Pixels.SizeX",
+    "ImageData.Dimensions[1]": "Pixels.SizeY",
+    "ImageData.Calibrations.Dimension[0].Scale": "Pixels.PhysicalSizeX",
+    "ImageData.Calibrations.Dimension[0].Units": "Pixels.PhysicalSizeXUnit",
+    "ImageData.Calibrations.Dimension[1].Scale": "Pixels.PhysicalSizeY",
+    "ImageData.Calibrations.Dimension[1].Units": "Pixels.PhysicalSizeYUnit",
+    "ImageTags.Microscope Info.Voltage": {
+        "target": "Image.ElectronBeamSettings.AccelerationVoltage.Value",
+        "unit": "V"
+    },
+    "ImageTags.Microscope Info.WD (mm)": {
+        "target": "Image.ElectronBeamSettings.WorkingDistance.Value",
+        "unit": "mm"
+    },
+    "ImageTags.Microscope Info.SEM Probe Current (nA)": {
+        "target": "Image.ElectronBeamSettings.Current.Value",
+        "unit": "nA"
+    },
+    "ImageTags.Microscope Info.SEM Aperture Size (um)": {
+        "target": "Image.ElectronOpticsSettings.Aperture[0].Diameter.Value",
+        "unit": "um"
+    },
+    "ImageTags.Microscope Info.Field of View (µm)": {
+        "target": "Image.BeamScanSettings.FieldOfView.X.Value",
+        "unit": "um"
+    },
+    "ImageTags.DigiScan.Sample Time": {
+        "target": "Plane.PixelDwellTime",
+        "unit": "us"
+    },
+    "ImageTags.DigiScan.Rotation": {
+        "target": "Image.BeamScanSettings.Rotation",
+        "unit": "deg"
+    },
+    "ImageTags.Session Info.Detector": "GenericDetector.Name",
     "EBeam.Aperture": "Image.ElectronOpticsSettings.Aperture[0].Name",
+    "IBeam.Source": "Image.IonBeamSettings.IonSpecies",
+    "IBeam.Aperture": "Image.IonBeamSettings.Aperture",
+    "IBeam.HV": {
+        "target": "Image.IonBeamSettings.AccelerationVoltage.Value",
+        "unit": "V"
+    },
+    "IBeam.BeamCurrent": {
+        "target": "Image.IonBeamSettings.Current.Value",
+        "unit": "A"
+    },
+    "IScan.LineTime": {
+        "target": "Image.BeamScanSettings.LineTime",
+        "unit": "s"
+    },
+    "IScan.LineIntegration": "Image.BeamScanSettings.Integration[Unit=Line].Number",
+    "IScan.ScanInterlacing": "Image.BeamScanSettings.LineInterlacing",
     "EBeam.ApertureDiameter": {
         "target": "Image.ElectronOpticsSettings.Aperture[0].Diameter.Value",
         "unit": "m"
     },
-    "Scan.Integrate": "Image.BeamScanSettings.Integration[Unit=Frame,Method=Sum].Number",
+    "Scan.Integrate": {
+        "target": "Image.BeamScanSettings.Integration[Unit=Frame,Method=Sum].Number",
+        "minimum": 1
+    },
     "multiStage.sampleHeight.unit": "Image.SamplePositioningSettings.SampleHeightUnit",
     "multiStage.sampleHeight.value": "Image.SamplePositioningSettings.SampleHeight",
     "multiStage.sampleRadius.unit": "Image.SamplePositioningSettings.SampleRadiusUnit",
     "multiStage.sampleRadius.value": "Image.SamplePositioningSettings.SampleRadius",
     "acquisition.scan.detectors.*": "GenericDetector[]",
     "Detectors.*": "GenericDetector[]",
-    "Optics.Apertures.*": "Image.ElectronOpticsSettings.Aperture[]",
+    "Optics.Apertures.Aperture.Number": {
+        "target": "Image.ElectronOpticsSettings.Aperture[0].Number",
+        "target_by": {"Acquisition.BeamType": {"Ion": null}}
+    },
+    "Optics.Apertures.Aperture.Diameter": {
+        "target": "Image.ElectronOpticsSettings.Aperture[0].Diameter.Value",
+        "unit": "m",
+        "target_by": {"Acquisition.BeamType": {"Ion": null}}
+    },
+    "Optics.Apertures.*": {
+        "target": "Image.ElectronOpticsSettings.Aperture[]",
+        "target_by": {"Core.ApplicationSoftware": {"xT": null}, "Acquisition.BeamType": {"Ion": null}}
+    },
     "CustomProperties.*": "OME.CustomProperties",
     "Operations": "OME.Operations",
     "Features": "OME.Features",
     "HV.*": "Image.ElectronBeamSettings.HighVoltage",
-    "Beam.*": "Image.ElectronBeamSettings",
+    "Beam.*": {
+        "target": "Image.ElectronBeamSettings",
+        "target_by": {"Beam.Beam": {"IBeam": "Image.IonBeamSettings"}}
+    },
     "User.*": "Experimenter",
     "Detector.*": "GenericDetector",
     "System.*": "Instrument",
@@ -440,7 +600,10 @@
     "instrument.*": "Instrument",
     "cropHint.*": "Image.CropHint",
     "PPI.*": "AcquisitionSoftware",
-    "Optics.*": "Image.ElectronOpticsSettings",
+    "Optics.*": {
+        "target": "Image.ElectronOpticsSettings",
+        "target_by": {"Acquisition.BeamType": {"Ion": "Image.IonBeamSettings"}}
+    },
     "BinaryResult.*": "Image.BinaryResult",
     "Core.*": "Instrument",
     "Sample.*": "Sample",

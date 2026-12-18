@@ -468,5 +468,36 @@
         ],
         "format": "constant",
         "value": "xT"
+    },
+    {
+        "target": "Image.AcquisitionDate",
+        "sources": [
+            "CZ_SEM.ap_date[1]",
+            "CZ_SEM.ap_time[1]"
+        ],
+        "format": "%d %b %Y %H:%M:%S"
+    },
+    {
+        "target": "Image.AcquisitionDate",
+        "sources": [
+            "ImageTags.DataBar.Acquisition Time (OS)"
+        ],
+        "format": "filetime"
+    },
+    {
+        "target": "AcquisitionSoftware.Version",
+        "sources": [
+            "CZ_SEM.sv_version[1]"
+        ],
+        "format": "pattern",
+        "pattern": "^\\s*V?(\\d+(?:\\.\\d+)+)"
+    },
+    {
+        "target": "AcquisitionSoftware.Name",
+        "sources": [
+            "CZ_SEM.sv_version[1]"
+        ],
+        "format": "constant",
+        "value": "SmartSEM"
     }
 ]
